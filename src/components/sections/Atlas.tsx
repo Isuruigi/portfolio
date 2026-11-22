@@ -11,6 +11,9 @@ import SystemDiagram, { talkAt } from "@/components/diagrams/SystemDiagram";
 import { Logo } from "@/components/diagrams/logos";
 import FieldClip from "@/components/sections/FieldClip";
 import FieldEmblem from "@/components/sections/FieldEmblem";
+import BrainSection from "@/components/brain/BrainSection";
+import DecodeText from "@/components/sections/DecodeText";
+import { NOTES_COUNT } from "@/lib/data/brain/counts";
 import { FIELD_CLIPS } from "@/lib/data/fieldClips";
 import { DIAGRAMS } from "@/lib/data/diagrams";
 import { CHAPTERS, type Chapter } from "@/lib/data/story";
@@ -106,7 +109,7 @@ function ChapterStory({ chapter, index }: { chapter: Chapter; index: number }) {
                         <p className="font-mono text-[12px] text-ember">
                             {String(index + 1).padStart(2, "0")} <span className="text-ash">/ {String(CHAPTERS.length).padStart(2, "0")}</span>
                         </p>
-                        <h3 className="fg-title mt-3 font-display text-[clamp(2rem,4vw,3.2rem)] font-light leading-[1.02] tracking-[-0.035em]">{chapter.title}</h3>
+                        <DecodeText as="h3" text={chapter.title} className="mt-3 block font-display text-[clamp(2rem,4vw,3.2rem)] font-light leading-[1.02] tracking-[-0.035em]" />
                         <p className="mt-2 text-lg text-ink/85">{chapter.kicker}</p>
                     </div>
                 </div>
@@ -240,7 +243,64 @@ function ChapterStory({ chapter, index }: { chapter: Chapter; index: number }) {
                     </li>
                 </ol>
             </div>
+            {chapter.id === "retrieval" && <BrainSearchExplainer />}
         </article>
+    );
+}
+
+/** The retrieval chapter shows how the second brain above finds notes by meaning */
+const SEARCH_STEPS = [
+    {
+        k: "Build time",
+        t: "Every note becomes a vector",
+        d: `Each of the ${NOTES_COUNT} notes is embedded with Gemini (gemini-embedding-001, 256 numbers, document mode), squeezed to one byte per number: about 20 KB for the whole brain.`,
+    },
+    {
+        k: "Your question",
+        t: "Embedded at the edge",
+        d: "A Cloudflare Pages Function embeds your question with the same model in query mode, rate-limited, with the key kept on the server.",
+    },
+    {
+        k: "In your browser",
+        t: "Cosine similarity, no database",
+        d: "The page compares your vector with every note's and ranks them. At this size a flat scan takes under a millisecond, so a vector database would only add a hop.",
+    },
+    {
+        k: "Fallback",
+        t: "Words, if meaning is offline",
+        d: "If the embed call fails or hits its limit, the same box ranks notes by shared words instead, and says so.",
+    },
+];
+
+function BrainSearchExplainer() {
+    return (
+        <div className="mt-10 rounded-3xl border border-fg/10 bg-surface p-5 sm:p-6">
+            <div className="flex flex-wrap items-end justify-between gap-3">
+                <div>
+                    <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-ember">Retrieval on this page</p>
+                    <DecodeText as="p" text="How the second brain’s search works" className="mt-2 font-display text-[1.4rem] font-light leading-tight tracking-[-0.02em]" />
+                </div>
+                <a href="#brain" className="inline-flex items-center gap-1 text-[13px] text-ink/85 underline decoration-fg/20 underline-offset-2 hover:text-ember">
+                    Try it
+                    <ArrowUpRight className="h-3 w-3" aria-hidden="true" />
+                </a>
+            </div>
+            <ol className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {SEARCH_STEPS.map((s, i) => (
+                    <li key={s.k} className="rounded-2xl border border-fg/10 p-4">
+                        <p className="font-mono text-[11px] text-ash">
+                            <span className="text-ember">{String(i + 1).padStart(2, "0")}</span> · {s.k}
+                        </p>
+                        <p className="mt-2 text-[15px] font-medium leading-tight">{s.t}</p>
+                        <p className="mt-2 text-[13px] leading-relaxed text-ash">{s.d}</p>
+                    </li>
+                ))}
+            </ol>
+            <p className="mt-4 border-l-2 border-ember/60 pl-3 text-[13px] leading-relaxed text-ink/85">
+                At a million chunks the flat scan stops being free: that is when an approximate index (HNSW in pgvector, Qdrant or a managed
+                store), hybrid keyword plus vector search and a reranker earn their place.
+            </p>
+        </div>
     );
 }
 
@@ -257,9 +317,12 @@ export default function Atlas() {
                 <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
                     <div>
                         <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ember">The field guide</p>
-                        <h2 id="atlas-title" className="mt-4 max-w-[48rem] font-display text-[clamp(2.4rem,5vw,4rem)] font-light leading-[1] tracking-[-0.04em]">
-                            Every layer of an AI system, one scroll at a time
-                        </h2>
+                        <DecodeText
+                            as="h2"
+                            id="atlas-title"
+                            text="Every layer of an AI system, one scroll at a time"
+                            className="mt-4 max-w-[48rem] font-display text-[clamp(2.4rem,5vw,4rem)] font-light leading-[1] tracking-[-0.04em]"
+                        />
                         <p className="mt-5 max-w-[42rem] text-lg leading-relaxed text-ash">
                             Six chapters, from retrieval to evals. Each one follows a real request through a real system as you scroll: patterns from the
                             teams at the frontier, told from their AI Engineer talks, next to the ones I built.
@@ -282,8 +345,13 @@ export default function Atlas() {
                     </dl>
                 </div>
 
+                {/* the second brain: the concepts first, then the chapters show them in real systems */}
+                <div className="mt-12">
+                    <BrainSection />
+                </div>
+
                 {/* chapter index */}
-                <nav ref={navRef} aria-label="Chapters" className="mt-10 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+                <nav ref={navRef} aria-label="Chapters" className="mt-14 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
                     {CHAPTERS.map((c, i) => (
                         <a
                             key={c.id}

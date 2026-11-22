@@ -10,12 +10,16 @@
     "lint": "eslint",
     "news": "node scripts/build-news.mjs",
     "seo": "node scripts/build-seo.mjs",
-    "deals": "node scripts/build-deals.mjs"
+    "deals": "node scripts/build-deals.mjs",
+    "brain": "node scripts/build-brain.mjs"
   },
   "dependencies": {
+    "@astryxdesign/core": "^0.7.17",
     "@google/genai": "^2.32.0",
+    "@stylexjs/stylex": "^0.19.2",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "d3-force": "^3.0.1",
     "framer-motion": "^12.23.25",
     "livekit-client": "^2.24.1",
     "lucide-react": "^0.555.0",
@@ -30,6 +34,7 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/d3-force": "^3.0.10",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",

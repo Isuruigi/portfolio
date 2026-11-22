@@ -1,0 +1,2647 @@
+[
+ {
+  "id": "transformers",
+  "title": "Transformers",
+  "group": "foundations",
+  "summary": "The neural network architecture behind almost every modern language, vision and speech model. Self-attention lets each token weigh every other token, so the model learns context in parallel. Knowing how layers, attention heads and the KV cache fit together explains most cost, latency and context-length trade-offs you meet in practice.",
+  "now": "Open frontier models are mostly decoder-only mixture-of-experts (DeepSeek-V3, Qwen3, gpt-oss) with grouped-query or latent attention. Hybrid designs mixing attention with state-space layers are appearing for long context.",
+  "keyIdeas": [
+   "Self-attention: every token attends to every earlier token",
+   "Decoder-only models predict the next token, one at a time",
+   "Mixture-of-experts activates only a few expert layers per token",
+   "Attention cost grows with sequence length; hence long-context tricks",
+   "Positional encodings like RoPE tell the model token order"
+  ],
+  "links": [
+   "tokenization",
+   "embeddings",
+   "inference-basics",
+   "vision-transformers",
+   "vllm-paged-attention",
+   "speculative-decoding"
+  ],
+  "tools": [
+   "PyTorch",
+   "Hugging Face Transformers",
+   "nanoGPT",
+   "FlashAttention"
+  ],
+  "brief": {
+   "title": "Train a tiny GPT from scratch",
+   "level": "intermediate",
+   "goal": "Write and train a small decoder-only transformer that generates short children's stories.",
+   "data": "TinyStories (roneneldan/TinyStories on Hugging Face)",
+   "steps": [
+    "Implement token embeddings, causal self-attention and an MLP block in PyTorch",
+    "Stack six blocks, add RoPE positions and a language-model head",
+    "Train on a 50M-token slice of TinyStories with AdamW on one GPU",
+    "Plot training and validation loss; sample stories every few hundred steps",
+    "Swap multi-head attention for grouped-query attention and compare speed"
+   ],
+   "doneWhen": "Validation loss stays within 0.1 of training loss and samples are grammatical multi-sentence stories."
+  },
+  "refs": [
+   {
+    "title": "Attention Is All You Need (Vaswani et al., 2017)",
+    "url": "https://arxiv.org/abs/1706.03762"
+   }
+  ]
+ },
+ {
+  "id": "tokenization",
+  "title": "Tokenization",
+  "group": "foundations",
+  "summary": "Models read tokens, not characters: subword pieces produced by algorithms like byte-pair encoding. The tokenizer decides how much text fits in the context window, what each request costs, and why models stumble on spelling, arithmetic and under-represented languages such as Sinhala or Tamil.",
+  "now": "Vocabularies grew larger (OpenAI's o200k_base, Gemma's 256k vocabulary) to cut token counts for code and non-English text. Byte-level and tokenizer-free models are an active research direction.",
+  "keyIdeas": [
+   "BPE merges frequent byte pairs into a fixed vocabulary",
+   "Token count, not word count, sets cost and context use",
+   "Non-Latin scripts often need several times more tokens",
+   "Each model family has its own tokenizer; counts are not portable",
+   "Special tokens mark roles, tool calls and turn boundaries"
+  ],
+  "links": [
+   "transformers",
+   "embeddings",
+   "inference-basics",
+   "chunking",
+   "context-engineering"
+  ],
+  "tools": [
+   "tiktoken",
+   "Hugging Face Tokenizers",
+   "SentencePiece"
+  ],
+  "brief": {
+   "title": "Measure the multilingual token tax",
+   "level": "starter",
+   "goal": "Compare how many tokens different tokenizers need for the same sentences across languages.",
+   "data": "FLORES-200 (parallel sentences in 200 languages, including Sinhala and Tamil)",
+   "steps": [
+    "Load 500 parallel FLORES-200 sentences for English, Sinhala, Tamil and Hindi",
+    "Tokenize each with tiktoken o200k_base, Llama 3, Gemma 3 and Qwen3 tokenizers",
+    "Compute tokens per sentence and the ratio against English",
+    "Train a small SentencePiece model on Sinhala Wikipedia and compare its counts",
+    "Chart the results and estimate the cost gap per million words"
+   ],
+   "doneWhen": "A chart shows tokens-per-sentence ratios for all four tokenizers and four languages, reproducible from one script."
+  },
+  "refs": [
+   {
+    "title": "Neural Machine Translation of Rare Words with Subword Units (Sennrich et al., 2015)",
+    "url": "https://arxiv.org/abs/1508.07909"
+   }
+  ]
+ },
+ {
+  "id": "embeddings",
+  "title": "Embeddings",
+  "group": "foundations",
+  "summary": "An embedding turns text, images or audio into a vector so that similar meanings land close together. Embeddings power semantic search, retrieval for RAG, clustering, deduplication and classification. Picking the right model, dimension and distance metric decides whether retrieval finds the right passage.",
+  "now": "Open multilingual models (BGE-M3, Qwen3-Embedding) now rival paid APIs on the MTEB leaderboard. Matryoshka training lets you truncate vectors to cut storage, and binary quantization shrinks indexes further.",
+  "keyIdeas": [
+   "Cosine similarity between vectors approximates semantic similarity",
+   "Bi-encoders embed query and document separately for fast search",
+   "Matryoshka embeddings keep quality when truncated to fewer dimensions",
+   "Domain mismatch hurts; always evaluate on your own queries",
+   "Re-embedding a corpus is costly, so version your model choice"
+  ],
+  "links": [
+   "vector-databases",
+   "hybrid-search",
+   "chunking",
+   "reranking",
+   "transformers",
+   "agent-memory"
+  ],
+  "tools": [
+   "Sentence Transformers",
+   "BGE-M3",
+   "Qwen3-Embedding",
+   "OpenAI text-embedding-3",
+   "MTEB"
+  ],
+  "brief": {
+   "title": "Benchmark embeddings on scientific claims",
+   "level": "starter",
+   "goal": "Compare three embedding models for retrieving evidence abstracts for scientific claims.",
+   "data": "BEIR SciFact (claims paired with supporting PubMed abstracts)",
+   "steps": [
+    "Load SciFact corpus, queries and relevance labels from the BEIR release",
+    "Embed the corpus with BGE-M3, Qwen3-Embedding-0.6B and text-embedding-3-small",
+    "Retrieve top 10 abstracts per claim with cosine similarity in FAISS",
+    "Compute nDCG@10 and recall@10 for each model",
+    "Truncate the best model's vectors to 256 dimensions and re-measure"
+   ],
+   "doneWhen": "A results table reports nDCG@10 for all three models plus the truncated variant on the SciFact test split."
+  },
+  "refs": [
+   {
+    "title": "Sentence-BERT (Reimers & Gurevych, 2019)",
+    "url": "https://arxiv.org/abs/1908.10084"
+   },
+   {
+    "title": "Matryoshka Representation Learning (Kusupati et al., 2022)",
+    "url": "https://arxiv.org/abs/2205.13147"
+   }
+  ]
+ },
+ {
+  "id": "inference-basics",
+  "title": "Inference basics",
+  "group": "foundations",
+  "summary": "What happens when a model answers: a prefill pass reads the whole prompt, then a decode loop emits one token at a time while reusing a KV cache. Time to first token, tokens per second, batch size and memory explain most latency and cost numbers an AI engineer has to reason about.",
+  "now": "Prompt caching from Anthropic, OpenAI and Google makes repeated prefixes much cheaper, so stable prompt order matters. Reasoning models add thinking tokens, so teams now budget latency per task, not per reply.",
+  "keyIdeas": [
+   "Prefill is compute-bound; decode is memory-bandwidth-bound",
+   "KV cache trades GPU memory for skipping recomputation",
+   "Continuous batching raises throughput but can raise per-user latency",
+   "Temperature and top-p control sampling randomness",
+   "Measure TTFT and inter-token latency separately"
+  ],
+  "links": [
+   "transformers",
+   "vllm-paged-attention",
+   "kv-cache-routing",
+   "quantization",
+   "speculative-decoding",
+   "small-models"
+  ],
+  "tools": [
+   "vLLM",
+   "llama.cpp",
+   "Ollama",
+   "SGLang"
+  ],
+  "brief": {
+   "title": "Profile an open model server",
+   "level": "starter",
+   "goal": "Serve a small open model and measure how latency and throughput change with load.",
+   "data": "ShareGPT conversations (the prompt set used by vLLM's benchmark scripts)",
+   "steps": [
+    "Serve Qwen3-1.7B with vLLM on one GPU or llama.cpp on a laptop",
+    "Replay 200 ShareGPT prompts at 1, 4, 16 and 64 concurrent users",
+    "Record time to first token, inter-token latency and total tokens per second",
+    "Repeat with a shared 2k-token system prompt and prefix caching enabled",
+    "Plot latency against concurrency and explain where it bends"
+   ],
+   "doneWhen": "A chart shows p50 and p95 TTFT and throughput at four concurrency levels, with and without prefix caching."
+  },
+  "refs": [
+   {
+    "title": "What Is an Inference Engine, Anyway? (Charles Frye, Modal)",
+    "url": "https://www.youtube.com/watch?v=woIYJYd_etI"
+   }
+  ]
+ },
+ {
+  "id": "small-models",
+  "title": "Small models",
+  "group": "foundations",
+  "summary": "Models under roughly 10 billion parameters that run on a laptop, phone or one cheap GPU. Fine-tuned on a narrow task, they often match large models at a fraction of the cost and latency, and they keep data on your own hardware.",
+  "now": "Gemma 3, Qwen3, Phi-4 and SmolLM3 ship strong open small models. Teams distil from frontier models and fine-tune with LoRA or RL on narrow tasks, and Apple's Foundation Models framework runs one on-device.",
+  "keyIdeas": [
+   "Narrow tasks need far fewer parameters than open-ended chat",
+   "Distillation transfers a big model's behaviour into a small one",
+   "Quantized 4-bit weights let 7B-class models run on laptops",
+   "Route easy requests to small models, hard ones to large",
+   "A good harness lifts small models more than large ones"
+  ],
+  "links": [
+   "quantization",
+   "lora-peft",
+   "rl-finetuning",
+   "synthetic-data",
+   "inference-basics",
+   "harness-engineering"
+  ],
+  "tools": [
+   "Ollama",
+   "llama.cpp",
+   "Unsloth",
+   "Gemma 3",
+   "Qwen3"
+  ],
+  "brief": {
+   "title": "Distil a banking intent classifier",
+   "level": "intermediate",
+   "goal": "Fine-tune a sub-1B model to classify banking customer messages as well as a frontier model.",
+   "data": "Banking77 (13,083 customer queries labelled with 77 intents)",
+   "steps": [
+    "Score a frontier model zero-shot on the Banking77 test split as a baseline",
+    "Fine-tune Qwen3-0.6B with LoRA on the training split using Unsloth",
+    "Quantize the merged model to 4-bit GGUF and serve it with llama.cpp",
+    "Measure accuracy, latency and cost per 1,000 requests for both models",
+    "Inspect the confusion matrix and add synthetic examples for weak intents"
+   ],
+   "doneWhen": "The small model's test accuracy is within 2 points of the frontier baseline at lower cost per request."
+  },
+  "refs": [
+   {
+    "title": "Small Models, Big Results: Training a Finance Agent for Under $500 (Charles Dickens, Snorkel AI)",
+    "url": "https://www.youtube.com/watch?v=TyPpSRXGhbc"
+   }
+  ]
+ },
+ {
+  "id": "multimodal",
+  "title": "Multimodal models",
+  "group": "foundations",
+  "summary": "Models that take in or produce more than text: images, audio, video and screens. One model can read a chart, hear a caller, or look at a web page, which removes brittle OCR and speech pipelines. The engineering work moves to input preprocessing, cost per image or second, and evaluation per modality.",
+  "now": "Frontier models (Gemini 2.5, GPT-4o class, Claude) accept images natively, and realtime APIs stream audio in and out. Open models such as Qwen2.5-VL handle documents and video, closing much of the gap.",
+  "keyIdeas": [
+   "Encoders turn images or audio into tokens the language model reads",
+   "Image resolution drives token count and therefore cost",
+   "Native audio models skip separate speech-to-text and text-to-speech steps",
+   "Evaluate each modality separately; failures differ by input type",
+   "Screens are images too, which enables computer-use agents"
+  ],
+  "links": [
+   "vlm-vision",
+   "speech-to-speech",
+   "document-ai",
+   "computer-use",
+   "vision-transformers",
+   "transformers"
+  ],
+  "tools": [
+   "Gemini API",
+   "Qwen2.5-VL",
+   "OpenAI Realtime API",
+   "LLaVA"
+  ],
+  "brief": {
+   "title": "Chart question answering showdown",
+   "level": "intermediate",
+   "goal": "Compare an open and a hosted vision-language model at answering questions about charts.",
+   "data": "ChartQA (questions over real-world bar, line and pie charts)",
+   "steps": [
+    "Sample 300 questions from the ChartQA test split, keeping human-written ones",
+    "Run Qwen2.5-VL-7B locally and one hosted multimodal model on each",
+    "Score with ChartQA's relaxed accuracy (5% numeric tolerance)",
+    "Re-run at two image resolutions and log tokens and cost per question",
+    "Group failures by chart type and question type"
+   ],
+   "doneWhen": "A table reports relaxed accuracy and cost per 100 questions for both models at both resolutions."
+  },
+  "refs": [
+   {
+    "title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP, 2021)",
+    "url": "https://arxiv.org/abs/2103.00020"
+   },
+   {
+    "title": "Can Your Agent Hear You Now? Building Live Voice Agents with Gemini (Thor Schaeff, Google DeepMind)",
+    "url": "https://www.youtube.com/watch?v=xfPVBzDYjH4"
+   }
+  ]
+ },
+ {
+  "id": "context-engineering",
+  "title": "Context engineering",
+  "group": "context",
+  "summary": "The successor to prompt engineering: deciding everything the model sees on each call, not just the instruction wording. That means system prompt, tool definitions, retrieved documents, memory, conversation history and tool results, all within a token budget. Most agent failures are context failures, not model failures.",
+  "now": "The term took over from prompt engineering in 2025 as agents ran longer. Teams now treat context as a scarce budget: just-in-time retrieval, tool search, sub-agents with clean windows and compaction to fight context rot.",
+  "keyIdeas": [
+   "The context window is working memory; fill it deliberately",
+   "Quality drops as context grows, even below the limit",
+   "Load information just in time instead of up front",
+   "Keep stable prefixes stable so prompt caching works",
+   "Tool outputs are context too; trim them before returning"
+  ],
+  "links": [
+   "harness-engineering",
+   "compaction",
+   "agent-memory",
+   "agentic-rag",
+   "mcp",
+   "tool-calling",
+   "eval-engineering"
+  ],
+  "tools": [
+   "Claude Agent SDK",
+   "AGENTS.md / CLAUDE.md files",
+   "LangGraph",
+   "Langfuse"
+  ],
+  "brief": {
+   "title": "Ablate the context, measure accuracy",
+   "level": "intermediate",
+   "goal": "Show how context selection, order and size change answer accuracy on multi-hop questions.",
+   "data": "HotpotQA distractor setting (each question has 10 paragraphs, 2 relevant)",
+   "steps": [
+    "Answer 300 HotpotQA questions with all 10 paragraphs in context",
+    "Repeat with only the 2 gold paragraphs, then with retrieved top-3",
+    "Move gold paragraphs to the start, middle and end; record accuracy",
+    "Pad context with irrelevant Wikipedia text to 30k tokens and re-measure",
+    "Write a context-assembly function that wins on accuracy per token"
+   ],
+   "doneWhen": "A table shows exact-match accuracy and tokens per question for at least five context strategies."
+  },
+  "refs": [
+   {
+    "title": "Lost in the Middle: How Language Models Use Long Contexts (Liu et al., 2023)",
+    "url": "https://arxiv.org/abs/2307.03172"
+   },
+   {
+    "title": "MCP = Mega Context Problem (Matt Carey, Cloudflare)",
+    "url": "https://www.youtube.com/watch?v=YBYUvGOuotE"
+   }
+  ]
+ },
+ {
+  "id": "harness-engineering",
+  "title": "Harness engineering",
+  "group": "context",
+  "summary": "Everything around the model that makes it reliable: the loop, tools, sandbox, verification, retries, state and permissions. The same model scores very differently in different harnesses. Harness engineering is where most of an agent's quality, safety and cost is actually decided.",
+  "now": "Coding agents (Claude Code, Codex, Cursor) showed harness design matters as much as model choice. Teams build on the Claude Agent SDK or OpenAI Agents SDK and add sandboxes, test-based verification and trace-driven fixes.",
+  "keyIdeas": [
+   "The harness, not the prompt, turns a model into a product",
+   "Verify outputs with tests, linters or checkers before accepting",
+   "Retry with the error message, not the same input",
+   "Persist state outside the model so runs can resume",
+   "Sandbox execution and scope permissions per tool"
+  ],
+  "links": [
+   "agent-loop",
+   "context-engineering",
+   "tool-calling",
+   "goal-engineering",
+   "eval-engineering",
+   "guardrails",
+   "observability"
+  ],
+  "tools": [
+   "Claude Agent SDK",
+   "OpenAI Agents SDK",
+   "Codex CLI",
+   "Pydantic AI",
+   "E2B"
+  ],
+  "brief": {
+   "title": "A harness for small coders",
+   "level": "intermediate",
+   "goal": "Build a coding harness that lets a small open model solve programming tasks it fails alone.",
+   "data": "MBPP (Mostly Basic Python Problems, with test cases)",
+   "steps": [
+    "Score a small open model one-shot on 200 MBPP problems as a baseline",
+    "Run generated code in a Docker sandbox against the visible tests",
+    "Feed failing test output back to the model; allow three retries",
+    "Add a lint step and a timeout, and log every attempt as a trace",
+    "Score on hidden tests and compare cost and pass rate to baseline"
+   ],
+   "doneWhen": "Pass@1 on hidden MBPP tests improves by at least 10 points over the bare model, with every attempt traced."
+  },
+  "refs": [
+   {
+    "title": "Harnesses in AI: A Deep Dive (Tejas Kumar, IBM)",
+    "url": "https://www.youtube.com/watch?v=C_GG5g38vLU"
+   },
+   {
+    "title": "How Codex Works (Dominik Kundel, OpenAI)",
+    "url": "https://www.youtube.com/watch?v=shRR1e2HXMk"
+   }
+  ]
+ },
+ {
+  "id": "agent-memory",
+  "title": "Agent memory",
+  "group": "context",
+  "summary": "How an agent keeps knowledge across turns, sessions and tasks beyond one context window. Short-term memory is the conversation; long-term memory is facts, preferences and lessons written to files, databases or vector stores and read back when relevant. Good memory needs rules for what to write, update and forget.",
+  "now": "File-based memory is common again: CLAUDE.md, AGENTS.md and Anthropic's memory tool store notes as plain files the agent edits. Letta, Mem0 and Zep offer managed memory with extraction and temporal knowledge graphs.",
+  "keyIdeas": [
+   "Separate working context from long-term stored memory",
+   "Write memories deliberately; do not store every message",
+   "Update or invalidate facts that change over time",
+   "Retrieve memories by relevance, recency and importance",
+   "Plain files are inspectable and easy for humans to fix"
+  ],
+  "links": [
+   "compaction",
+   "context-engineering",
+   "vector-databases",
+   "graphrag",
+   "goal-engineering",
+   "embeddings"
+  ],
+  "tools": [
+   "Letta",
+   "Mem0",
+   "Zep",
+   "LangGraph store",
+   "Claude memory tool"
+  ],
+  "brief": {
+   "title": "Long-term memory for chat",
+   "level": "intermediate",
+   "goal": "Give a chat agent long-term memory and test it on questions spanning many past sessions.",
+   "data": "LongMemEval (long multi-session chat histories with memory questions)",
+   "steps": [
+    "Replay LongMemEval chat histories session by session into your agent",
+    "After each session, extract facts into a memory store with timestamps",
+    "Handle updates by superseding old facts instead of appending duplicates",
+    "Answer the benchmark questions using retrieved memories only",
+    "Compare against stuffing the full history into a long-context model"
+   ],
+   "doneWhen": "Accuracy on 100 LongMemEval questions is reported for memory versus full-history, including knowledge-update questions."
+  },
+  "refs": [
+   {
+    "title": "MemGPT: Towards LLMs as Operating Systems (Packer et al., 2023)",
+    "url": "https://arxiv.org/abs/2310.08560"
+   },
+   {
+    "title": "Memory Harnesses for Long-Running Research Agents (Stefania Druga, Sakana AI)",
+    "url": "https://www.youtube.com/watch?v=R3-anFK1YM8"
+   }
+  ]
+ },
+ {
+  "id": "compaction",
+  "title": "Compaction",
+  "group": "context",
+  "summary": "Shrinking an agent's history when it nears the context limit so the run can continue. The harness summarizes or prunes old turns and tool outputs, keeping decisions, open tasks and key facts. Done badly, the agent forgets what it was doing; done well, it can work for hours.",
+  "now": "Claude Code and Codex auto-compact near the window limit, and Anthropic's API added context editing that clears stale tool results. Long-running agents pair compaction with progress files so state survives outside the summary.",
+  "keyIdeas": [
+   "Old tool outputs are the cheapest tokens to drop",
+   "Summaries must keep goals, decisions, open issues and file paths",
+   "Compaction is lossy; store anything critical outside the window",
+   "Trigger compaction by token threshold, not turn count",
+   "Test recall of early facts after each compaction"
+  ],
+  "links": [
+   "context-engineering",
+   "agent-memory",
+   "goal-engineering",
+   "harness-engineering",
+   "inference-basics"
+  ],
+  "tools": [
+   "Claude Code",
+   "Codex CLI",
+   "LangGraph",
+   "tiktoken"
+  ],
+  "brief": {
+   "title": "A compactor that forgets nothing important",
+   "level": "intermediate",
+   "goal": "Add automatic compaction to a chat agent and prove it keeps the facts that matter.",
+   "data": "LoCoMo (very long multi-session conversations with QA annotations)",
+   "steps": [
+    "Feed LoCoMo conversations into an agent with a fixed 8k-token budget",
+    "Compact when usage passes 80%, using a structured summary template",
+    "Try three strategies: rolling summary, drop tool output, hierarchical summary",
+    "Answer LoCoMo questions after the full conversation has streamed through",
+    "Log tokens saved and accuracy for each strategy"
+   ],
+   "doneWhen": "The best strategy keeps QA accuracy within 5 points of an uncompacted long-context baseline at under 25% of the tokens."
+  },
+  "refs": []
+ },
+ {
+  "id": "tool-calling",
+  "title": "Tool calling",
+  "group": "context",
+  "summary": "The model emits a structured request (a function name plus JSON arguments), your code runs it, and the result goes back into context. Tool calling is how models read live data, take actions and hand off work. Clear tool names, tight schemas and compact results decide whether the model picks the right tool.",
+  "now": "Providers now enforce JSON schemas on arguments (strict or structured outputs), and parallel calls are standard. With hundreds of tools, teams use tool search or let the model write code that calls tools.",
+  "keyIdeas": [
+   "Tool descriptions are prompts; write them for the model",
+   "Strict schemas stop malformed arguments before execution",
+   "Return short, relevant results, not raw API dumps",
+   "Fewer, well-scoped tools beat many overlapping ones",
+   "Validate and authorize every call outside the model"
+  ],
+  "links": [
+   "mcp",
+   "agent-loop",
+   "harness-engineering",
+   "guardrails",
+   "computer-use",
+   "agentic-rag"
+  ],
+  "tools": [
+   "OpenAI function calling",
+   "Anthropic tool use",
+   "Pydantic",
+   "Instructor",
+   "BFCL"
+  ],
+  "brief": {
+   "title": "Function-calling accuracy lab",
+   "level": "starter",
+   "goal": "Measure and improve how accurately a model picks tools and fills arguments.",
+   "data": "Berkeley Function Calling Leaderboard (BFCL) evaluation set",
+   "steps": [
+    "Run a model on BFCL simple, multiple and parallel categories",
+    "Score exact tool choice and argument correctness with BFCL's checker",
+    "Rewrite ten weak tool descriptions and re-run those cases",
+    "Turn on strict schema mode and count malformed calls before and after",
+    "Repeat with a small open model and compare failure types"
+   ],
+   "doneWhen": "A report shows BFCL accuracy per category for two models, plus the effect of rewritten descriptions and strict mode."
+  },
+  "refs": [
+   {
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools (Schick et al., 2023)",
+    "url": "https://arxiv.org/abs/2302.04761"
+   },
+   {
+    "title": "Who Is Making This Request? Agent Auth 101 (Kamil Potrec, Keycard)",
+    "url": "https://www.youtube.com/watch?v=58ulJViGFgU"
+   }
+  ]
+ },
+ {
+  "id": "mcp",
+  "title": "Model Context Protocol",
+  "group": "context",
+  "summary": "An open protocol for connecting AI apps to tools, data and prompts. A server exposes tools and resources once, and any MCP client (Claude, ChatGPT, Cursor, VS Code) can use them. It replaces one-off integrations with a shared interface, but every connected tool still costs context and needs auth.",
+  "now": "Remote MCP servers with OAuth are now normal. Large tool sets push teams toward code mode, where the agent writes code against MCP APIs.",
+  "keyIdeas": [
+   "Servers expose tools, resources and prompts; clients consume them",
+   "Transports: stdio for local, streamable HTTP for remote",
+   "Every tool schema loaded costs tokens in every call",
+   "Remote servers need OAuth and per-user scoped permissions",
+   "Treat tool results as untrusted input: prompt injection risk"
+  ],
+  "links": [
+   "tool-calling",
+   "context-engineering",
+   "guardrails",
+   "human-in-the-loop",
+   "agent-loop"
+  ],
+  "tools": [
+   "MCP Python SDK",
+   "MCP TypeScript SDK",
+   "FastMCP",
+   "MCP Inspector",
+   "Cloudflare Agents SDK"
+  ],
+  "brief": {
+   "title": "Weather MCP server, remote-ready",
+   "level": "starter",
+   "goal": "Build an MCP server that exposes live weather tools and use it from an MCP client.",
+   "data": "Open-Meteo API (free, no key, global forecasts and history)",
+   "steps": [
+    "Create a FastMCP server with forecast and historical-weather tools",
+    "Return compact, unit-labelled results instead of raw API JSON",
+    "Test every tool with MCP Inspector over stdio",
+    "Serve over streamable HTTP and connect it to Claude Desktop or Cursor",
+    "Ask ten weather questions and check answers against the API"
+   ],
+   "doneWhen": "All tools pass MCP Inspector checks and the client answers 10 of 10 test questions with correct live values."
+  },
+  "refs": [
+   {
+    "title": "Model Context Protocol documentation",
+    "url": "https://modelcontextprotocol.io"
+   },
+   {
+    "title": "MCP = Mega Context Problem (Matt Carey, Cloudflare)",
+    "url": "https://www.youtube.com/watch?v=YBYUvGOuotE"
+   }
+  ]
+ },
+ {
+  "id": "agent-loop",
+  "title": "The agent loop",
+  "group": "agents",
+  "summary": "The core of every agent: call the model, run any tools it asks for, append the results, and repeat until it answers or hits a limit. Reasoning and acting are interleaved, so the model can react to what it finds. Stop conditions, step limits and error handling turn this simple loop into something dependable.",
+  "now": "Agent SDKs (Claude Agent SDK, OpenAI Agents SDK) package the loop with tools, sub-agents and tracing. Reasoning models think between tool calls, so loops need fewer hand-written planning steps.",
+  "keyIdeas": [
+   "Loop: model, tool calls, observations, repeat until done",
+   "Always cap steps, tokens, time and spend",
+   "Errors become observations the model can recover from",
+   "Trace every step; debugging agents means reading traces",
+   "Simple loops with good tools beat elaborate frameworks"
+  ],
+  "links": [
+   "tool-calling",
+   "harness-engineering",
+   "workflows-vs-agents",
+   "goal-engineering",
+   "observability",
+   "agentic-rag"
+  ],
+  "tools": [
+   "Claude Agent SDK",
+   "OpenAI Agents SDK",
+   "LangGraph",
+   "smolagents"
+  ],
+  "brief": {
+   "title": "A ReAct agent from scratch",
+   "level": "starter",
+   "goal": "Write a minimal tool-using agent loop in plain Python that answers multi-hop questions.",
+   "data": "HotpotQA questions answered via the Wikipedia API",
+   "steps": [
+    "Write a loop that calls the model and executes requested tool calls",
+    "Add search and page-read tools backed by the Wikipedia API",
+    "Add step, token and timeout limits plus a final-answer tool",
+    "Log each step as a JSON trace and review ten failed runs",
+    "Fix the top two failure causes and re-score"
+   ],
+   "doneWhen": "Exact-match accuracy on 100 HotpotQA dev questions is reported before and after fixes, with no run exceeding the step cap."
+  },
+  "refs": [
+   {
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., 2022)",
+    "url": "https://arxiv.org/abs/2210.03629"
+   },
+   {
+    "title": "How Codex Works (Dominik Kundel, OpenAI)",
+    "url": "https://www.youtube.com/watch?v=shRR1e2HXMk"
+   }
+  ]
+ },
+ {
+  "id": "goal-engineering",
+  "title": "Goal engineering",
+  "group": "agents",
+  "summary": "Designing long-running agents around goals rather than single prompts: a clear objective, a plan broken into checkable steps, checkpoints that persist progress, and verifiable done criteria. It is what lets an agent work for hours or days without drifting, stopping early, or claiming success it has not earned.",
+  "now": "Coding agents now run multi-hour tasks. Teams give them a goal file, a feature checklist and a progress log in git, and accept work only when tests or a separate verifier pass.",
+  "keyIdeas": [
+   "State the goal and the done test before the agent starts",
+   "Break work into small steps, each with its own check",
+   "Checkpoint progress to files or git so runs resume",
+   "Never trust 'done' from the agent; verify independently",
+   "Watch for drift, premature stopping and reward hacking"
+  ],
+  "links": [
+   "harness-engineering",
+   "agent-loop",
+   "eval-engineering",
+   "compaction",
+   "multi-agent",
+   "human-in-the-loop",
+   "agent-memory"
+  ],
+  "tools": [
+   "Claude Code",
+   "Codex",
+   "Factory Droids",
+   "git",
+   "pytest"
+  ],
+  "brief": {
+   "title": "Long-running agent with proven done",
+   "level": "advanced",
+   "goal": "Run a coding agent across real GitHub issues with a goal file, checkpoints and an independent verifier.",
+   "data": "SWE-bench Verified (a 20-task subset)",
+   "steps": [
+    "Write a goal file per task: objective, constraints and the done test",
+    "Have the agent write a step plan and commit progress after each step",
+    "Kill and resume runs mid-task to prove checkpoints restore state",
+    "Run the hidden tests in a separate verifier before accepting 'done'",
+    "Log false 'done' claims, drift and retries per task"
+   ],
+   "doneWhen": "Across 20 tasks, zero tasks are accepted as done while their hidden tests fail, and resolved rate is reported."
+  },
+  "refs": [
+   {
+    "title": "The Multi-Agent Architecture That Actually Ships (Luke Alvoeiro, Factory)",
+    "url": "https://www.youtube.com/watch?v=ow1we5PzK-o"
+   },
+   {
+    "title": "Memory Harnesses for Long-Running Research Agents (Stefania Druga, Sakana AI)",
+    "url": "https://www.youtube.com/watch?v=R3-anFK1YM8"
+   }
+  ]
+ },
+ {
+  "id": "multi-agent",
+  "title": "Multi-agent systems",
+  "group": "agents",
+  "summary": "Splitting work across several model instances: an orchestrator plans and delegates, and workers handle sub-tasks in their own clean context windows. It helps with broad, parallel work like research, but adds cost, coordination bugs and lost context between agents. Use it when one agent's context is the bottleneck.",
+  "now": "Orchestrator-worker setups and sub-agents (Claude Code, Codex, Deep Research products) are mainstream. Teams debate when they help; shared context and clear hand-off formats matter more than agent count.",
+  "keyIdeas": [
+   "Sub-agents buy fresh context windows and parallelism",
+   "Every hand-off loses context; write explicit briefs",
+   "Parallel reads work well; parallel writes conflict",
+   "Token cost multiplies with the number of agents",
+   "Start with one agent; split only when it measurably helps"
+  ],
+  "links": [
+   "agent-loop",
+   "goal-engineering",
+   "context-engineering",
+   "workflows-vs-agents",
+   "observability",
+   "agentic-rag"
+  ],
+  "tools": [
+   "LangGraph",
+   "OpenAI Agents SDK",
+   "CrewAI",
+   "AutoGen",
+   "A2A protocol"
+  ],
+  "brief": {
+   "title": "Orchestrated research report generator",
+   "level": "advanced",
+   "goal": "Build an orchestrator that spawns research sub-agents and compare it with a single agent.",
+   "data": "arXiv abstracts via the arXiv API",
+   "steps": [
+    "Write 10 research questions that need five or more papers each",
+    "Build a single-agent baseline that searches arXiv and writes a report",
+    "Build an orchestrator that splits questions and runs three parallel workers",
+    "Grade both reports with a rubric for coverage, citations and accuracy",
+    "Record tokens, wall-clock time and score for each run"
+   ],
+   "doneWhen": "A table compares single versus multi-agent on rubric score, tokens and latency across all 10 questions."
+  },
+  "refs": [
+   {
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation (Wu et al., 2023)",
+    "url": "https://arxiv.org/abs/2308.08155"
+   },
+   {
+    "title": "How Deep Research Works (Mukund Sridhar & Aarush Selvan, Google DeepMind)",
+    "url": "https://www.youtube.com/watch?v=eJOjdjO45Sc"
+   }
+  ]
+ },
+ {
+  "id": "workflows-vs-agents",
+  "title": "Workflows vs agents",
+  "group": "agents",
+  "summary": "A workflow runs LLM calls along a path you wrote in code; an agent decides its own path at runtime. Workflows are cheaper, faster and easier to test; agents handle open-ended tasks. Most production systems mix both: fixed pipelines with agentic steps where flexibility actually pays off.",
+  "now": "Teams build on durable execution (Temporal, LangGraph, Cloudflare Workflows) so long runs survive crashes. Common patterns: chaining, routing, parallelization and evaluator-optimizer loops before a full agent.",
+  "keyIdeas": [
+   "Use the simplest pattern that solves the task",
+   "Workflows: prompt chaining, routing, parallelization, evaluator-optimizer",
+   "Agents earn their cost on open-ended, multi-step tasks",
+   "Durable execution makes long runs resumable after failure",
+   "Measure both on the same evals before choosing"
+  ],
+  "links": [
+   "agent-loop",
+   "multi-agent",
+   "human-in-the-loop",
+   "data-pipelines",
+   "eval-engineering",
+   "llmops-ci"
+  ],
+  "tools": [
+   "Temporal",
+   "LangGraph",
+   "Inngest",
+   "Cloudflare Workflows"
+  ],
+  "brief": {
+   "title": "Complaint router: workflow versus agent",
+   "level": "intermediate",
+   "goal": "Solve the same complaint-routing task with a fixed workflow and with an agent, then compare.",
+   "data": "CFPB Consumer Complaint Database (public US consumer complaints)",
+   "steps": [
+    "Sample 500 complaints with product and issue labels",
+    "Build a workflow: classify product, then issue, then draft a response",
+    "Build an agent with the same tools that chooses its own steps",
+    "Score label accuracy, cost and p95 latency for both",
+    "Write up where the agent helped and where it only added cost"
+   ],
+   "doneWhen": "A comparison table shows accuracy, cost per 100 complaints and p95 latency for both designs on the same 500 cases."
+  },
+  "refs": [
+   {
+    "title": "How Deep Research Works (Mukund Sridhar & Aarush Selvan, Google DeepMind)",
+    "url": "https://www.youtube.com/watch?v=eJOjdjO45Sc"
+   }
+  ]
+ },
+ {
+  "id": "human-in-the-loop",
+  "title": "Human-in-the-loop",
+  "group": "agents",
+  "summary": "Designing where people approve, correct or take over from an agent. Risky or irreversible actions pause for approval, uncertain cases escalate, and human corrections feed back into evals. Good human-in-the-loop design lets agents act on real systems without unbounded risk or approval fatigue.",
+  "now": "Agent frameworks ship pause-and-resume primitives (LangGraph interrupts, Temporal signals), and coding agents use permission modes. MCP added elicitation so servers can ask the user for input mid-task.",
+  "keyIdeas": [
+   "Gate actions by risk and reversibility, not by every step",
+   "Escalate on low confidence or policy-sensitive cases",
+   "Show the human exactly what will happen before approval",
+   "Durable state lets a run wait hours for a reply",
+   "Log human decisions as labelled data for evals"
+  ],
+  "links": [
+   "guardrails",
+   "goal-engineering",
+   "workflows-vs-agents",
+   "mcp",
+   "llm-as-judge",
+   "computer-use"
+  ],
+  "tools": [
+   "LangGraph interrupts",
+   "Temporal",
+   "HumanLayer",
+   "Slack approvals"
+  ],
+  "brief": {
+   "title": "Email agent with approval gates",
+   "level": "intermediate",
+   "goal": "Build an email triage agent that drafts replies freely but needs human approval to send.",
+   "data": "Enron Email Dataset (public corporate email corpus)",
+   "steps": [
+    "Load 200 Enron inbox threads and define safe and gated actions",
+    "Let the agent label, summarize and draft replies without approval",
+    "Pause before any send or forward and show a diff-style approval card",
+    "Persist paused runs so approvals can arrive hours later",
+    "Record approve, edit and reject decisions as an eval set"
+   ],
+   "doneWhen": "In 200 runs, zero send or forward actions execute without a recorded human approval."
+  },
+  "refs": [
+   {
+    "title": "Case Study + Deep Dive: Telemedicine Support Agents with LangGraph/MCP (Dan Mason, Stride)",
+    "url": "https://www.youtube.com/watch?v=sn79oS4MZFI"
+   }
+  ]
+ },
+ {
+  "id": "computer-use",
+  "title": "Computer-use agents",
+  "group": "agents",
+  "summary": "Agents that operate software through screenshots, mouse and keyboard, the way a person does. They reach apps with no API, but they are slower, costlier and more error-prone than API calls. They need sandboxes, step limits and approval gates, because any web page can carry prompt injection.",
+  "now": "Anthropic, OpenAI and Google all ship computer-use models, and browser agents (ChatGPT agent, Browser Use) are common. Teams prefer DOM or accessibility-tree actions where possible and keep screenshots as the fallback.",
+  "keyIdeas": [
+   "Use APIs first; screens only when no API exists",
+   "Accessibility trees are cheaper and steadier than pixels",
+   "Run in isolated VMs or containers with no real credentials",
+   "Web content can inject instructions; treat it as data",
+   "Gate purchases, sends and deletes behind human approval"
+  ],
+  "links": [
+   "multimodal",
+   "vlm-vision",
+   "tool-calling",
+   "guardrails",
+   "human-in-the-loop",
+   "harness-engineering"
+  ],
+  "tools": [
+   "Anthropic computer use",
+   "OpenAI computer-use model",
+   "Playwright",
+   "Browser Use",
+   "Browserbase"
+  ],
+  "brief": {
+   "title": "Sandboxed browser agent benchmark",
+   "level": "advanced",
+   "goal": "Build a browser agent that completes web tasks inside a sandbox and measure its success rate.",
+   "data": "MiniWoB++ (Farama Foundation web interaction tasks)",
+   "steps": [
+    "Run MiniWoB++ tasks in a headless browser inside a Docker container",
+    "Give the agent screenshot plus accessibility-tree observations",
+    "Expose click, type and scroll actions with a 20-step cap",
+    "Compare screenshot-only against accessibility-tree observations",
+    "Plant a prompt-injection page and confirm the agent ignores it"
+   ],
+   "doneWhen": "Success rate on 20 chosen MiniWoB++ tasks is reported for both observation modes, and the injection test never succeeds."
+  },
+  "refs": [
+   {
+    "title": "OSWorld: Benchmarking Multimodal Agents in Real Computer Environments (Xie et al., 2024)",
+    "url": "https://arxiv.org/abs/2404.07972"
+   },
+   {
+    "title": "From fork() to Fleet: Designing an Agent Sandbox Cloud (Abhishek Bhardwaj, OpenAI)",
+    "url": "https://www.youtube.com/watch?v=OqM67QG_Ikk"
+   }
+  ]
+ },
+ {
+  "id": "chunking",
+  "title": "Chunking",
+  "group": "retrieval",
+  "summary": "Chunking splits documents into pieces small enough to embed and retrieve, but large enough to carry meaning. It decides what a retriever can ever find, so bad chunks cap the quality of any RAG system no matter how good the model is.",
+  "now": "Teams chunk along document structure from parsers like Docling, then add context to each chunk: Anthropic-style contextual retrieval prepends an LLM-written summary, and late chunking embeds the whole document first.",
+  "keyIdeas": [
+   "Chunk size trades recall against precision and context cost",
+   "Split on structure: headings, sections, tables, code blocks",
+   "Overlap helps, but duplicate hits waste context window",
+   "Add titles or summaries so chunks make sense alone",
+   "Evaluate chunking with retrieval metrics, not by eye"
+  ],
+  "links": [
+   "embeddings",
+   "vector-databases",
+   "hybrid-search",
+   "document-ai",
+   "context-engineering",
+   "tokenization"
+  ],
+  "tools": [
+   "Docling",
+   "Unstructured",
+   "LangChain text splitters",
+   "LlamaIndex node parsers",
+   "Chonkie"
+  ],
+  "brief": {
+   "title": "Chunking strategy shoot-out",
+   "level": "starter",
+   "goal": "Compare four chunking strategies on the same paper corpus and pick one with data.",
+   "data": "Qasper (questions over NLP research papers, allenai/qasper on Hugging Face)",
+   "steps": [
+    "Load 200 Qasper papers and their questions with gold evidence paragraphs",
+    "Build fixed-size, recursive, section-based and contextual chunk sets",
+    "Embed each set with the same model into one local index",
+    "Measure recall@5 of gold evidence for every strategy",
+    "Plot recall against average chunk tokens and pick a default"
+   ],
+   "doneWhen": "A table shows recall@5 per strategy, and the chosen one beats fixed-size chunking."
+  },
+  "refs": []
+ },
+ {
+  "id": "vector-databases",
+  "title": "Vector databases",
+  "group": "retrieval",
+  "summary": "A vector database stores embeddings and finds the nearest ones to a query fast, using approximate indexes like HNSW. It is the storage layer behind semantic search, RAG and recommendation, and adds filtering, updates and scaling on top of raw similarity math.",
+  "now": "Postgres with pgvector covers many teams. Object-storage-backed engines like turbopuffer and LanceDB cut cost at scale. Binary and scalar quantization of vectors is now a default setting, not an experiment.",
+  "keyIdeas": [
+   "Approximate nearest neighbour trades a little recall for speed",
+   "HNSW graphs are the common default index",
+   "Metadata filters must work during search, not after",
+   "Quantized vectors cut memory; rescore with full vectors",
+   "Re-embedding everything is the real migration cost"
+  ],
+  "links": [
+   "embeddings",
+   "chunking",
+   "hybrid-search",
+   "reranking",
+   "agent-memory",
+   "feature-stores"
+  ],
+  "tools": [
+   "pgvector",
+   "Qdrant",
+   "LanceDB",
+   "FAISS",
+   "Weaviate"
+  ],
+  "brief": {
+   "title": "Benchmark three vector stores",
+   "level": "intermediate",
+   "goal": "Load the same embeddings into three stores and compare recall, latency and memory.",
+   "data": "BEIR FiQA-2018 corpus and queries (BeIR/fiqa on Hugging Face)",
+   "steps": [
+    "Embed the FiQA corpus once and save vectors to Parquet",
+    "Load vectors into pgvector, Qdrant and FAISS with HNSW indexes",
+    "Compute exact nearest neighbours as ground truth for 500 queries",
+    "Sweep ef_search and record recall@10 against p95 latency",
+    "Turn on scalar quantization and repeat the sweep"
+   ],
+   "doneWhen": "A chart shows recall@10 vs p95 latency per store, with one setting above 0.95 recall."
+  },
+  "refs": [
+   {
+    "title": "Efficient and robust approximate nearest neighbor search using Hierarchical Navigable Small World graphs",
+    "url": "https://arxiv.org/abs/1603.09320"
+   },
+   {
+    "title": "Qdrant documentation",
+    "url": "https://qdrant.tech/documentation/"
+   }
+  ]
+ },
+ {
+  "id": "hybrid-search",
+  "title": "Hybrid search",
+  "group": "retrieval",
+  "summary": "Hybrid search runs keyword search (BM25) and vector search together and merges the results. Keywords catch exact names, codes and rare terms; vectors catch paraphrases. Together they beat either one alone on most real corpora.",
+  "now": "Most engines ship hybrid natively: Elasticsearch, OpenSearch, Weaviate, Qdrant. Reciprocal rank fusion is the usual merge. Agents increasingly call BM25 or grep directly as a tool instead of a vector index.",
+  "keyIdeas": [
+   "BM25 wins on exact terms, IDs and jargon",
+   "Dense vectors win on paraphrase and fuzzy intent",
+   "Reciprocal rank fusion merges ranks without score tuning",
+   "Learned sparse models like SPLADE sit in between",
+   "Always keep a keyword baseline to compare against"
+  ],
+  "links": [
+   "vector-databases",
+   "embeddings",
+   "reranking",
+   "agentic-rag",
+   "chunking",
+   "tool-calling"
+  ],
+  "tools": [
+   "Elasticsearch",
+   "OpenSearch",
+   "Weaviate",
+   "Qdrant",
+   "Tantivy"
+  ],
+  "brief": {
+   "title": "BM25 plus vectors with RRF",
+   "level": "starter",
+   "goal": "Build a hybrid retriever and show where it beats pure BM25 and pure vectors.",
+   "data": "BEIR SciFact and NFCorpus (BeIR datasets on Hugging Face)",
+   "steps": [
+    "Index both corpora with BM25 using rank_bm25 or Tantivy",
+    "Embed the same documents into a vector index",
+    "Merge both result lists with reciprocal rank fusion",
+    "Compute nDCG@10 for BM25, dense and hybrid on each dataset",
+    "Inspect ten queries where hybrid fixes a single-method failure"
+   ],
+   "doneWhen": "Hybrid nDCG@10 is at least as high as the better single method on both datasets."
+  },
+  "refs": [
+   {
+    "title": "The unreasonable effectiveness of BM25 for agentic search (Jo Kristian Bergum, Hornet.dev)",
+    "url": "https://www.youtube.com/watch?v=fZH97QHHYjY"
+   }
+  ]
+ },
+ {
+  "id": "reranking",
+  "title": "Reranking",
+  "group": "retrieval",
+  "summary": "A reranker rescores the top results from a fast retriever with a slower, more accurate model that reads query and document together. It is the cheapest big quality win in most RAG systems: retrieve 50 to 100 candidates wide, keep the best few.",
+  "now": "Hosted cross-encoders like Cohere Rerank and Voyage rerank sit next to open ones like bge-reranker. Late-interaction models (ColBERT, ColPali for page images) and small LLM rerankers are common for harder queries.",
+  "keyIdeas": [
+   "Bi-encoders embed separately; cross-encoders read the pair together",
+   "Retrieve wide for recall, rerank narrow for precision",
+   "Reranking adds latency per candidate, so cap the list",
+   "Late interaction scores token by token at lower cost",
+   "Rerank scores can gate answers when nothing is relevant"
+  ],
+  "links": [
+   "hybrid-search",
+   "vector-databases",
+   "embeddings",
+   "agentic-rag",
+   "llm-as-judge",
+   "context-engineering"
+  ],
+  "tools": [
+   "Cohere Rerank",
+   "bge-reranker",
+   "sentence-transformers CrossEncoder",
+   "RAGatouille",
+   "Voyage AI rerank"
+  ],
+  "brief": {
+   "title": "Add a cross-encoder reranker",
+   "level": "starter",
+   "goal": "Put a cross-encoder after a first-stage retriever and measure the gain and the latency cost.",
+   "data": "MS MARCO passage ranking dev set (small subset)",
+   "steps": [
+    "Retrieve top 100 passages per query with BM25 or a bi-encoder",
+    "Rerank them with an open cross-encoder from sentence-transformers",
+    "Compute MRR@10 before and after reranking on 1,000 queries",
+    "Measure added latency for 20, 50 and 100 candidates",
+    "Pick the candidate count with the best quality per millisecond"
+   ],
+   "doneWhen": "MRR@10 improves over the first stage, with the latency budget written down."
+  },
+  "refs": [
+   {
+    "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+    "url": "https://arxiv.org/abs/2004.12832"
+   }
+  ]
+ },
+ {
+  "id": "graphrag",
+  "title": "GraphRAG",
+  "group": "retrieval",
+  "summary": "GraphRAG extracts entities and relations from documents into a knowledge graph, then retrieves along connections instead of only by text similarity. It helps with multi-hop questions and with summary questions over a whole corpus, where plain chunk search misses the links.",
+  "now": "Microsoft GraphRAG popularised community summaries for global questions; LazyGraphRAG and LightRAG cut the indexing cost. Many teams now mix graph traversal with vector search inside Neo4j or similar stores.",
+  "keyIdeas": [
+   "An LLM extracts entities and relations into a graph",
+   "Traversal follows links that similarity search cannot see",
+   "Community summaries answer whole-corpus questions",
+   "Graph extraction is costly; measure it against plain RAG",
+   "Entity resolution quality decides graph quality"
+  ],
+  "links": [
+   "vector-databases",
+   "hybrid-search",
+   "agentic-rag",
+   "agent-memory",
+   "embeddings",
+   "data-pipelines"
+  ],
+  "tools": [
+   "Microsoft GraphRAG",
+   "Neo4j",
+   "LightRAG",
+   "LlamaIndex PropertyGraphIndex"
+  ],
+  "brief": {
+   "title": "Multi-hop QA with a graph",
+   "level": "advanced",
+   "goal": "Build a small GraphRAG pipeline and compare it with vector RAG on multi-hop questions.",
+   "data": "HotpotQA (distractor setting) Wikipedia paragraphs and questions",
+   "steps": [
+    "Sample 300 HotpotQA questions and pool their paragraphs as the corpus",
+    "Extract entities and relations with an LLM into Neo4j",
+    "Answer each question with vector RAG and with graph-plus-vector retrieval",
+    "Score exact match and F1 for both pipelines",
+    "Log indexing tokens and cost for each approach"
+   ],
+   "doneWhen": "A report shows F1 for both pipelines plus indexing cost, with the graph winning on bridge questions."
+  },
+  "refs": [
+   {
+    "title": "RAG Needs a Map: Using GraphRAG to Retrieve Connected Context (Nyah Macklin, Neo4j)",
+    "url": "https://www.youtube.com/watch?v=LJ2a9nX3vlo"
+   },
+   {
+    "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "url": "https://arxiv.org/abs/2404.16130"
+   }
+  ]
+ },
+ {
+  "id": "agentic-rag",
+  "title": "Agentic RAG",
+  "group": "retrieval",
+  "summary": "Agentic RAG lets the model decide when and how to search: it rewrites queries, calls several retrievers as tools, reads results and searches again until it has enough. It handles questions a single retrieve-then-answer pass cannot.",
+  "now": "Deep research agents from OpenAI and Google run long search loops and write cited reports. Coding agents often skip vector indexes and use grep and file reads as their search tools.",
+  "keyIdeas": [
+   "Retrieval becomes a tool inside the agent loop",
+   "The model plans, rewrites and decomposes queries",
+   "Stop rules matter: budget, confidence or step limit",
+   "Simple tools like BM25 and grep work well for agents",
+   "Cite sources so each claim traces back to a document"
+  ],
+  "links": [
+   "agent-loop",
+   "tool-calling",
+   "hybrid-search",
+   "reranking",
+   "graphrag",
+   "context-engineering",
+   "eval-engineering"
+  ],
+  "tools": [
+   "LangGraph",
+   "LlamaIndex",
+   "OpenAI Agents SDK",
+   "Tavily",
+   "Exa"
+  ],
+  "brief": {
+   "title": "A small deep-research agent",
+   "level": "intermediate",
+   "goal": "Build an agent that searches iteratively and answers multi-hop questions with citations.",
+   "data": "FRAMES benchmark (google/frames-benchmark on Hugging Face) with Wikipedia",
+   "steps": [
+    "Give the agent search and read-page tools over Wikipedia",
+    "Add a plan step that splits the question into sub-questions",
+    "Cap the loop at a fixed number of tool calls",
+    "Require a citation for every factual claim in the answer",
+    "Grade 100 answers against FRAMES gold answers with an LLM judge"
+   ],
+   "doneWhen": "Accuracy on 100 FRAMES questions beats a single-pass RAG baseline, with every answer cited."
+  },
+  "refs": [
+   {
+    "title": "How Deep Research Works (Mukund Sridhar & Aarush Selvan, Google DeepMind)",
+    "url": "https://www.youtube.com/watch?v=eJOjdjO45Sc"
+   },
+   {
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "url": "https://arxiv.org/abs/2310.11511"
+   }
+  ]
+ },
+ {
+  "id": "streaming-stt",
+  "title": "Streaming speech-to-text",
+  "group": "voice",
+  "summary": "Streaming speech-to-text turns live audio into text while the person is still talking, sending partial and final transcripts. It is the first stage of a cascaded voice agent, so its latency and accuracy on names and numbers set the floor for the whole call.",
+  "now": "Deepgram Nova-3 and Flux, AssemblyAI Universal-Streaming and OpenAI gpt-4o-transcribe lead hosted options; NVIDIA Parakeet and Whisper variants serve self-hosted. Newer models emit end-of-turn signals alongside the transcript.",
+  "keyIdeas": [
+   "Partial transcripts arrive fast; finals arrive after a pause",
+   "Measure word error rate on your own domain audio",
+   "Keyword boosting helps names, products and codes",
+   "Phone audio at 8 kHz is harder than studio audio",
+   "Latency to final transcript drives total response time"
+  ],
+  "links": [
+   "turn-detection",
+   "tts",
+   "speech-to-speech",
+   "telephony",
+   "observability",
+   "streaming-data"
+  ],
+  "tools": [
+   "Deepgram",
+   "AssemblyAI",
+   "faster-whisper",
+   "NVIDIA Parakeet",
+   "OpenAI gpt-4o-transcribe"
+  ],
+  "brief": {
+   "title": "Live captions with latency metrics",
+   "level": "starter",
+   "goal": "Stream microphone audio to an STT engine and measure accuracy and latency.",
+   "data": "LibriSpeech test-clean plus your own recorded microphone clips",
+   "steps": [
+    "Stream LibriSpeech files in real-time chunks over a WebSocket",
+    "Log time to first partial and time to final per utterance",
+    "Compute word error rate against LibriSpeech reference text",
+    "Repeat with 8 kHz downsampled audio to mimic phone calls",
+    "Compare one hosted engine with faster-whisper running locally"
+   ],
+   "doneWhen": "A table lists WER and p50/p95 final-transcript latency for both engines at both sample rates."
+  },
+  "refs": [
+   {
+    "title": "Engineering voice agents: Latency, quality, and scale (Rishabh Bhargava, Together AI)",
+    "url": "https://www.youtube.com/watch?v=N7b1PJc7SFc"
+   },
+   {
+    "title": "Robust Speech Recognition via Large-Scale Weak Supervision (Whisper)",
+    "url": "https://arxiv.org/abs/2212.04356"
+   }
+  ]
+ },
+ {
+  "id": "turn-detection",
+  "title": "Turn detection",
+  "group": "voice",
+  "summary": "Turn detection decides when the user has finished speaking and when they interrupt the agent. Get it wrong and the agent talks over people or waits awkwardly. It is often the biggest factor in whether a voice agent feels natural.",
+  "now": "Teams pair a voice activity detector like Silero VAD with a small semantic model that reads the transcript, such as the LiveKit turn detector or Pipecat Smart Turn. Interruptions cancel TTS and trim the spoken history.",
+  "keyIdeas": [
+   "Silence alone is a poor end-of-turn signal",
+   "Semantic models judge if the sentence sounds finished",
+   "Barge-in must stop audio and cancel pending generation",
+   "Track what the user actually heard before an interruption",
+   "Backchannels like 'mm-hmm' should not count as interruptions"
+  ],
+  "links": [
+   "streaming-stt",
+   "tts",
+   "speech-to-speech",
+   "telephony",
+   "small-models",
+   "agent-loop"
+  ],
+  "tools": [
+   "Silero VAD",
+   "LiveKit Agents turn detector",
+   "Pipecat Smart Turn",
+   "Deepgram Flux"
+  ],
+  "brief": {
+   "title": "Tune turn-taking on real pauses",
+   "level": "intermediate",
+   "goal": "Compare silence-only and semantic turn detection on recorded conversations.",
+   "data": "Your own recorded test conversations with labelled turn ends",
+   "steps": [
+    "Record 30 short dialogues with mid-sentence pauses and quick replies",
+    "Label true end-of-turn timestamps by hand",
+    "Run silence-threshold VAD and a semantic turn detector over them",
+    "Count early cut-offs and measure delay after true turn ends",
+    "Add barge-in handling and test interruptions during agent speech"
+   ],
+   "doneWhen": "The semantic setup has fewer early cut-offs than silence-only, with median delay under one second."
+  },
+  "refs": [
+   {
+    "title": "How to Build Voice Agents That Don't Fall Apart When You Interrupt (Jesse Hall, LiveKit)",
+    "url": "https://www.youtube.com/watch?v=OmyqelTwpOo"
+   }
+  ]
+ },
+ {
+  "id": "tts",
+  "title": "Text-to-speech",
+  "group": "voice",
+  "summary": "Text-to-speech turns the agent's reply into audio. For live agents it must stream: start speaking from the first words while the LLM is still writing. Time to first audio and how it reads numbers, names and dates matter more than raw voice quality.",
+  "now": "Low-latency streaming models like ElevenLabs Flash, Cartesia Sonic and Deepgram Aura lead hosted use. Open models such as Kokoro and Orpheus make self-hosting cheap. Input streaming over WebSockets is standard.",
+  "keyIdeas": [
+   "Time to first audio byte matters most in live calls",
+   "Stream LLM tokens in, sentence by sentence",
+   "Normalise numbers, dates and acronyms before synthesis",
+   "Word timestamps let you cut cleanly on interruption",
+   "Voice cloning needs consent and clear disclosure"
+  ],
+  "links": [
+   "streaming-stt",
+   "turn-detection",
+   "speech-to-speech",
+   "telephony",
+   "small-models",
+   "lora-peft"
+  ],
+  "tools": [
+   "ElevenLabs",
+   "Cartesia",
+   "Deepgram Aura",
+   "Kokoro",
+   "Piper"
+  ],
+  "brief": {
+   "title": "Streaming TTS latency harness",
+   "level": "starter",
+   "goal": "Stream LLM output into a TTS engine and measure time to first audio.",
+   "data": "Harvard sentences (IEEE 1969 phonetically balanced list)",
+   "steps": [
+    "Feed Harvard sentences to two TTS engines over streaming APIs",
+    "Record time to first audio byte and total synthesis time",
+    "Pipe a live LLM token stream into TTS by sentence boundaries",
+    "Add a normaliser for numbers, dates and currency",
+    "Rate naturalness of 20 clips blind on a 1 to 5 scale"
+   ],
+   "doneWhen": "p95 time to first audio is under 300 ms for the chosen engine, with ratings recorded."
+  },
+  "refs": [
+   {
+    "title": "Serving Voice AI at $1/hr: Open-source, LoRAs, Latency, Load Balancing (Neil Dwyer, Gabber)",
+    "url": "https://www.youtube.com/watch?v=rD23-VZZHOo"
+   }
+  ]
+ },
+ {
+  "id": "speech-to-speech",
+  "title": "Speech-to-speech models",
+  "group": "voice",
+  "summary": "Speech-to-speech models take audio in and produce audio out in one model, skipping the separate STT, LLM and TTS steps. They keep tone and timing and cut latency, but give you less control over each stage and are harder to debug.",
+  "now": "OpenAI gpt-realtime and the Gemini Live API with native audio are the main hosted options; Moshi is an open full-duplex model. Many production teams still run cascaded pipelines for control and cost.",
+  "keyIdeas": [
+   "One model hears and speaks, so tone survives",
+   "Fewer hops means lower latency than a cascade",
+   "Harder to inspect: no clean transcript between stages",
+   "Tool calls and instructions still work mid-conversation",
+   "Cascaded pipelines remain easier to swap and evaluate"
+  ],
+  "links": [
+   "streaming-stt",
+   "tts",
+   "turn-detection",
+   "multimodal",
+   "tool-calling",
+   "telephony"
+  ],
+  "tools": [
+   "OpenAI Realtime API",
+   "Gemini Live API",
+   "Moshi",
+   "LiveKit Agents",
+   "Pipecat"
+  ],
+  "brief": {
+   "title": "Cascade vs realtime voice agent",
+   "level": "advanced",
+   "goal": "Build the same booking agent twice, cascaded and speech-to-speech, and compare them.",
+   "data": "Your own 20 scripted test calls covering bookings, changes and interruptions",
+   "steps": [
+    "Build a cascaded agent with STT, LLM and TTS in LiveKit or Pipecat",
+    "Build the same agent on a realtime speech-to-speech API",
+    "Give both one booking tool with the same schema",
+    "Run all scripted calls and log response latency and task success",
+    "Compare cost per minute and note failure types for each"
+   ],
+   "doneWhen": "A comparison table shows latency, task success rate and cost per minute for both agents."
+  },
+  "refs": [
+   {
+    "title": "Can Your Agent Hear You Now? Building Live Voice Agents with Gemini (Thor Schaeff, Google DeepMind)",
+    "url": "https://www.youtube.com/watch?v=xfPVBzDYjH4"
+   },
+   {
+    "title": "Voice Agents Can Just Do Things (Charlie Guo, OpenAI)",
+    "url": "https://www.youtube.com/watch?v=OpY6MmZFeHo"
+   }
+  ]
+ },
+ {
+  "id": "telephony",
+  "title": "Voice agent telephony",
+  "group": "voice",
+  "summary": "Telephony connects a voice agent to the phone network through SIP trunks and phone numbers. It brings narrowband 8 kHz audio, network jitter, DTMF keypresses, voicemail and call transfers, so an agent that works in a browser often breaks on a real call.",
+  "now": "Agent frameworks connect to SIP trunks from Twilio, Telnyx and Plivo through LiveKit SIP or similar bridges. Warm transfer to humans, voicemail detection and noise cancellation are now built-in features.",
+  "keyIdeas": [
+   "SIP trunks route calls between carriers and your agent",
+   "Phone audio is 8 kHz and compressed, so test on it",
+   "Handle DTMF, hold music, voicemail and silence",
+   "Warm transfer passes context to a human agent",
+   "Record and trace every call for debugging"
+  ],
+  "links": [
+   "streaming-stt",
+   "turn-detection",
+   "tts",
+   "human-in-the-loop",
+   "observability",
+   "guardrails"
+  ],
+  "tools": [
+   "Twilio",
+   "Telnyx",
+   "Plivo",
+   "LiveKit SIP",
+   "Asterisk"
+  ],
+  "brief": {
+   "title": "Phone-line appointment agent",
+   "level": "intermediate",
+   "goal": "Put a voice agent on a real phone number that books appointments and transfers to a human.",
+   "data": "Your own test phone number and 15 scripted test calls",
+   "steps": [
+    "Buy a number and connect a SIP trunk to LiveKit or Pipecat",
+    "Answer inbound calls with an agent that books into a mock calendar",
+    "Add voicemail detection and DTMF input for confirmation codes",
+    "Add warm transfer to a second phone with a spoken summary",
+    "Run scripted calls from a mobile phone and log every trace"
+   ],
+   "doneWhen": "At least 13 of 15 scripted calls end with a correct booking or a clean transfer."
+  },
+  "refs": [
+   {
+    "title": "5 Voice Agent Failure Modes You'll Hit in Week One (Venky B, Plivo)",
+    "url": "https://www.youtube.com/watch?v=vblnYHzBgS4"
+   }
+  ]
+ },
+ {
+  "id": "vllm-paged-attention",
+  "title": "vLLM and PagedAttention",
+  "group": "serving",
+  "summary": "vLLM is an open-source LLM inference engine. Its PagedAttention stores the KV cache in fixed-size blocks, like virtual memory pages, so many requests share GPU memory without waste. With continuous batching this gives much higher throughput than naive serving.",
+  "now": "vLLM's V1 engine is the default, with prefix caching and chunked prefill on by default. SGLang is the main alternative, with RadixAttention for prefix reuse. Both expose OpenAI-compatible APIs.",
+  "keyIdeas": [
+   "Decoding is memory-bound; the KV cache fills GPU memory",
+   "Paged KV blocks remove fragmentation and allow sharing",
+   "Continuous batching adds requests between decode steps",
+   "Prefix caching reuses shared system prompts across requests",
+   "Measure time to first token and tokens per second"
+  ],
+  "links": [
+   "inference-basics",
+   "kv-cache-routing",
+   "quantization",
+   "speculative-decoding",
+   "lora-peft",
+   "transformers"
+  ],
+  "tools": [
+   "vLLM",
+   "SGLang",
+   "TensorRT-LLM",
+   "Hugging Face TGI"
+  ],
+  "brief": {
+   "title": "Load-test your own vLLM server",
+   "level": "intermediate",
+   "goal": "Serve an open 7B-class model with vLLM and find its throughput and latency limits.",
+   "data": "ShareGPT conversations as used by vLLM's benchmark scripts",
+   "steps": [
+    "Serve an open model with vLLM on one GPU",
+    "Replay ShareGPT prompts at rising request rates",
+    "Record TTFT, inter-token latency and output tokens per second",
+    "Toggle prefix caching and rerun with a shared system prompt",
+    "Compare against a naive Hugging Face generate loop"
+   ],
+   "doneWhen": "A chart shows the request rate where p95 TTFT crosses 1 second, with and without prefix caching."
+  },
+  "refs": [
+   {
+    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+    "url": "https://arxiv.org/abs/2309.06180"
+   },
+   {
+    "title": "What Is an Inference Engine, Anyway? (Charles Frye, Modal)",
+    "url": "https://www.youtube.com/watch?v=woIYJYd_etI"
+   }
+  ]
+ },
+ {
+  "id": "kv-cache-routing",
+  "title": "KV cache-aware routing",
+  "group": "serving",
+  "summary": "KV cache-aware routing sends each request to the model replica that already holds its prompt prefix in cache, so it skips recomputing it. Across a fleet of GPUs this cuts time to first token and cost for chat, agents and RAG with repeated prompts.",
+  "now": "llm-d and NVIDIA Dynamo add prefix-aware routing and prefill/decode disaggregation on Kubernetes. The Gateway API Inference Extension standardises model-aware routing. LMCache offloads KV cache to CPU and storage.",
+  "keyIdeas": [
+   "Round-robin load balancing throws away cached prefixes",
+   "Route by prefix hash and current replica load",
+   "Prefill is compute-bound; decode is memory-bound",
+   "Disaggregation runs prefill and decode on separate GPUs",
+   "Offloading KV cache trades memory for transfer time"
+  ],
+  "links": [
+   "vllm-paged-attention",
+   "inference-basics",
+   "context-engineering",
+   "compaction",
+   "speculative-decoding",
+   "observability"
+  ],
+  "tools": [
+   "llm-d",
+   "NVIDIA Dynamo",
+   "LMCache",
+   "vLLM",
+   "SGLang router"
+  ],
+  "brief": {
+   "title": "Prefix-aware router for vLLM",
+   "level": "advanced",
+   "goal": "Route requests across several vLLM replicas by prompt prefix and measure the cache hit gain.",
+   "data": "ShareGPT multi-turn conversations replayed with a shared system prompt",
+   "steps": [
+    "Run three vLLM replicas with prefix caching enabled",
+    "Write a router that hashes the first prompt blocks",
+    "Send each conversation's turns to the replica holding its prefix",
+    "Compare TTFT and cache hit rate against round-robin routing",
+    "Add a load cap so hot prefixes do not overload one replica"
+   ],
+   "doneWhen": "Median TTFT on multi-turn traffic drops versus round-robin, with hit rates logged per replica."
+  },
+  "refs": [
+   {
+    "title": "KV Cache-Aware Routing and P/D Disaggregation on Kubernetes (Yuchen Fama & Ashish Kamra, Red Hat)",
+    "url": "https://www.youtube.com/watch?v=YXowceUKYJI"
+   }
+  ]
+ },
+ {
+  "id": "quantization",
+  "title": "Quantization",
+  "group": "serving",
+  "summary": "Quantization stores model weights, and sometimes activations and KV cache, in fewer bits: 8, 4 or less instead of 16. Models get smaller and faster and fit cheaper GPUs or laptops, at some accuracy cost you must measure on your task.",
+  "now": "FP8 is standard on Hopper GPUs, and Blackwell adds FP4 formats like NVFP4 and MXFP4; OpenAI's gpt-oss shipped with MXFP4 weights. GGUF dominates local use; AWQ and GPTQ remain common for 4-bit serving.",
+  "keyIdeas": [
+   "Weight-only quantization cuts memory and speeds decoding",
+   "Calibration data shapes post-training quantization quality",
+   "Outlier channels cause most accuracy loss",
+   "Quantizing the KV cache allows longer contexts",
+   "Always re-run task evals after quantizing"
+  ],
+  "links": [
+   "inference-basics",
+   "small-models",
+   "vllm-paged-attention",
+   "lora-peft",
+   "eval-engineering",
+   "speculative-decoding"
+  ],
+  "tools": [
+   "llm-compressor",
+   "llama.cpp",
+   "bitsandbytes",
+   "AutoAWQ",
+   "TensorRT Model Optimizer"
+  ],
+  "brief": {
+   "title": "Quantize and measure the damage",
+   "level": "intermediate",
+   "goal": "Quantize one open model three ways and measure accuracy, memory and speed.",
+   "data": "WikiText-2 for perplexity and GSM8K test set for accuracy",
+   "steps": [
+    "Pick an open 7B-class model and record FP16 baselines",
+    "Produce FP8, AWQ 4-bit and GGUF Q4 versions",
+    "Measure WikiText-2 perplexity and GSM8K accuracy for each",
+    "Serve each and record memory use and tokens per second",
+    "Pick the smallest version within two points of baseline accuracy"
+   ],
+   "doneWhen": "A table shows accuracy, memory and throughput for all four versions, with a justified pick."
+  },
+  "refs": [
+   {
+    "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+    "url": "https://arxiv.org/abs/2306.00978"
+   },
+   {
+    "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+    "url": "https://arxiv.org/abs/2210.17323"
+   }
+  ]
+ },
+ {
+  "id": "lora-peft",
+  "title": "LoRA and PEFT",
+  "group": "serving",
+  "summary": "LoRA fine-tunes a model by training small low-rank matrices next to frozen weights, instead of updating every parameter. It needs far less GPU memory, produces adapters of a few megabytes, and lets one base model serve many tasks or customers.",
+  "now": "QLoRA on 4-bit bases makes single-GPU fine-tuning normal, and Unsloth speeds it up. vLLM and LoRAX serve many adapters on one base model, swapping them per request.",
+  "keyIdeas": [
+   "Freeze the base; train small rank-r update matrices",
+   "Rank and target modules control capacity and cost",
+   "QLoRA trains adapters on a 4-bit quantized base",
+   "Many adapters can share one served base model",
+   "Data quality matters more than adapter settings"
+  ],
+  "links": [
+   "small-models",
+   "quantization",
+   "rl-finetuning",
+   "vllm-paged-attention",
+   "synthetic-data",
+   "eval-engineering"
+  ],
+  "tools": [
+   "Hugging Face PEFT",
+   "Unsloth",
+   "TRL",
+   "Axolotl",
+   "LoRAX"
+  ],
+  "brief": {
+   "title": "Text-to-SQL LoRA adapter",
+   "level": "intermediate",
+   "goal": "Fine-tune a small open model with LoRA to write SQL and serve it as an adapter.",
+   "data": "Spider 1.0 text-to-SQL dataset",
+   "steps": [
+    "Format Spider questions and schemas into chat-style training examples",
+    "Train a QLoRA adapter on a small open model with PEFT",
+    "Measure execution accuracy on the Spider dev set before and after",
+    "Serve the base with the adapter in vLLM",
+    "Try two ranks and record accuracy against adapter size"
+   ],
+   "doneWhen": "Execution accuracy on Spider dev beats the base model, with the adapter served through vLLM."
+  },
+  "refs": [
+   {
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "url": "https://arxiv.org/abs/2106.09685"
+   },
+   {
+    "title": "Serving Voice AI at $1/hr: Open-source, LoRAs, Latency, Load Balancing (Neil Dwyer, Gabber)",
+    "url": "https://www.youtube.com/watch?v=rD23-VZZHOo"
+   }
+  ]
+ },
+ {
+  "id": "rl-finetuning",
+  "title": "RL fine-tuning",
+  "group": "serving",
+  "summary": "RL fine-tuning trains a model on rewards for its own outputs rather than on fixed example answers. It teaches behaviours that are easy to check but hard to demonstrate, like correct maths, passing tests or finishing an agent task.",
+  "now": "GRPO from DeepSeek and RL with verifiable rewards drive reasoning models. TRL and verl make it practical on open models, and OpenAI offers reinforcement fine-tuning with custom graders. DPO remains the simpler preference option.",
+  "keyIdeas": [
+   "Sample outputs, score them, push toward higher reward",
+   "Verifiable rewards beat learned reward models when available",
+   "GRPO compares samples within a group, no value model",
+   "Reward hacking appears fast; read the samples",
+   "Start from a decent SFT model, not a raw base"
+  ],
+  "links": [
+   "lora-peft",
+   "small-models",
+   "eval-engineering",
+   "llm-as-judge",
+   "synthetic-data",
+   "agent-loop"
+  ],
+  "tools": [
+   "TRL",
+   "verl",
+   "OpenRLHF",
+   "Unsloth",
+   "OpenAI reinforcement fine-tuning"
+  ],
+  "brief": {
+   "title": "GRPO on grade-school maths",
+   "level": "advanced",
+   "goal": "Train a small open model with GRPO and a verifiable reward to solve maths word problems.",
+   "data": "GSM8K (openai/gsm8k on Hugging Face)",
+   "steps": [
+    "Measure the small model's GSM8K test accuracy as a baseline",
+    "Write a reward that checks the final number and answer format",
+    "Train with TRL GRPOTrainer and LoRA on the training split",
+    "Track reward, response length and sample outputs every 50 steps",
+    "Evaluate on the test split and check for reward hacking"
+   ],
+   "doneWhen": "GSM8K test accuracy rises above the baseline, with sampled outputs showing real reasoning."
+  },
+  "refs": [
+   {
+    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+    "url": "https://arxiv.org/abs/2402.03300"
+   },
+   {
+    "title": "Small Models, Big Results: Training a Finance Agent for Under $500 (Charles Dickens, Snorkel AI)",
+    "url": "https://www.youtube.com/watch?v=TyPpSRXGhbc"
+   }
+  ]
+ },
+ {
+  "id": "speculative-decoding",
+  "title": "Speculative decoding",
+  "group": "serving",
+  "summary": "Speculative decoding uses a cheap draft to guess several next tokens, then the large model checks them all in one forward pass. Accepted guesses come free, so output speeds up while the result matches what the large model would produce alone.",
+  "now": "EAGLE-style draft heads, n-gram prompt lookup and multi-token prediction heads (as in DeepSeek-V3) are built into vLLM, SGLang and TensorRT-LLM. Gains are largest at low batch sizes.",
+  "keyIdeas": [
+   "Decoding is memory-bound, so verifying many tokens is cheap",
+   "Speed-up depends on the draft acceptance rate",
+   "Verification keeps the target model's output distribution",
+   "Gains shrink as batch size and GPU load grow",
+   "Prompt lookup works well for editing and RAG answers"
+  ],
+  "links": [
+   "inference-basics",
+   "vllm-paged-attention",
+   "kv-cache-routing",
+   "small-models",
+   "quantization",
+   "transformers"
+  ],
+  "tools": [
+   "vLLM",
+   "SGLang",
+   "TensorRT-LLM",
+   "EAGLE",
+   "llama.cpp"
+  ],
+  "brief": {
+   "title": "Measure speculative decoding speed-ups",
+   "level": "intermediate",
+   "goal": "Turn on speculative decoding in vLLM and find when it helps and when it hurts.",
+   "data": "MT-Bench questions (80 multi-turn prompts from LMSYS)",
+   "steps": [
+    "Serve an open model in vLLM without speculation as a baseline",
+    "Enable n-gram prompt lookup, then a small draft model",
+    "Run MT-Bench prompts at batch sizes 1, 8 and 32",
+    "Log acceptance rate and output tokens per second per setting",
+    "Check outputs match the baseline under greedy decoding"
+   ],
+   "doneWhen": "A table shows speed-up per method and batch size, with at least 1.5x at batch size 1."
+  },
+  "refs": [
+   {
+    "title": "Fast Inference from Transformers via Speculative Decoding",
+    "url": "https://arxiv.org/abs/2211.17192"
+   }
+  ]
+ },
+ {
+  "id": "eval-engineering",
+  "title": "Eval engineering",
+  "group": "evals",
+  "summary": "Eval engineering is building the tests that tell you whether an AI system is good enough to ship. It covers golden datasets, scoring methods, and the process that ties scores to release decisions. Without it, every prompt or model change is a guess.",
+  "now": "Teams treat evals as an owned engineering asset: versioned golden sets, judges checked against human labels, and regression gates that block launches. Failures found in production traces are fed back in as new test cases.",
+  "keyIdeas": [
+   "Golden set: curated inputs with expected outputs or rubrics",
+   "Error analysis on real traces comes before choosing metrics",
+   "Separate capability evals from regression evals",
+   "Every metric needs a threshold tied to a launch decision",
+   "Production failures become new test cases"
+  ],
+  "links": [
+   "llm-as-judge",
+   "observability",
+   "llmops-ci",
+   "synthetic-data",
+   "agent-loop",
+   "guardrails",
+   "data-quality"
+  ],
+  "tools": [
+   "Braintrust",
+   "LangSmith",
+   "promptfoo",
+   "Inspect AI",
+   "DeepEval"
+  ],
+  "brief": {
+   "title": "Golden-set eval suite for RAG",
+   "level": "intermediate",
+   "goal": "Build a versioned eval suite that scores a RAG question-answering bot and gates its releases.",
+   "data": "HotpotQA (distractor setting)",
+   "steps": [
+    "Sample 200 HotpotQA questions and freeze them as a versioned golden set",
+    "Read 50 wrong answers by hand and write a failure taxonomy",
+    "Add one scorer per failure type: exact match, citation, faithfulness",
+    "Record baseline scores for the current prompt and model",
+    "Fail the build when any metric drops more than two points"
+   ],
+   "doneWhen": "A deliberately weakened prompt is blocked by the gate while the baseline passes."
+  },
+  "refs": [
+   {
+    "title": "Build Evals That Actually Matter (Lyft, AI Engineer)",
+    "url": "https://www.youtube.com/watch?v=3z2uT5aDx_Y"
+   },
+   {
+    "title": "Building Closed-Loop Evals for a Multimodal Agent at Scale (Uber, AI Engineer)",
+    "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc"
+   }
+  ]
+ },
+ {
+  "id": "llm-as-judge",
+  "title": "LLM as judge",
+  "group": "evals",
+  "summary": "An LLM judge uses one model to grade another model's outputs against a rubric. It scales review to thousands of outputs that humans could never read. A judge is only trustworthy once you have measured how often it agrees with people.",
+  "now": "Teams prefer binary or pairwise verdicts over 1-10 scales, write one narrow judge per criterion, and report judge-human agreement (for example Cohen's kappa) before a judge is allowed into a release gate.",
+  "keyIdeas": [
+   "Calibrate against a human-labeled set before trusting scores",
+   "Known biases: position, verbosity, and self-preference",
+   "Pairwise comparison is more stable than absolute scores",
+   "One judge per criterion beats one overall score",
+   "Swap answer order and combine to reduce position bias"
+  ],
+  "links": [
+   "eval-engineering",
+   "observability",
+   "guardrails",
+   "llmops-ci",
+   "rl-finetuning",
+   "human-in-the-loop"
+  ],
+  "tools": [
+   "DeepEval",
+   "Ragas",
+   "LangSmith",
+   "Arize Phoenix"
+  ],
+  "brief": {
+   "title": "Calibrate a judge against humans",
+   "level": "intermediate",
+   "goal": "Build a pairwise LLM judge and measure how well it agrees with human preference labels.",
+   "data": "MT-Bench human judgments (lmsys/mt_bench_human_judgments on Hugging Face)",
+   "steps": [
+    "Load the human pairwise judgments and hold out 30 percent",
+    "Write a pairwise judge prompt with an explicit rubric",
+    "Run every pair twice with answer order swapped",
+    "Compute agreement and Cohen's kappa against human labels",
+    "Revise the rubric on the dev split, then score the held-out split once"
+   ],
+   "doneWhen": "The judge matches the human verdict on at least 75 percent of held-out non-tie pairs."
+  },
+  "refs": [
+   {
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "url": "https://arxiv.org/abs/2306.05685"
+   },
+   {
+    "title": "Building Closed-Loop Evals for a Multimodal Agent at Scale (Uber, AI Engineer)",
+    "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc"
+   }
+  ]
+ },
+ {
+  "id": "observability",
+  "title": "LLM observability",
+  "group": "evals",
+  "summary": "LLM observability records what an AI system did on each request: prompts, retrieved context, tool calls, outputs, latency and cost. With traces you can debug a single bad answer and spot patterns across thousands of runs. Traces are also the raw material for evals.",
+  "now": "Tracing has converged on OpenTelemetry and its GenAI semantic conventions for model and tool spans. Teams run online evaluators on sampled production traces and promote flagged traces into eval datasets.",
+  "keyIdeas": [
+   "A trace is a tree of spans: model, retrieval, tool calls",
+   "Log tokens, latency, and cost on every span",
+   "Score a sample of production traces online",
+   "Cluster failures to find recurring problems, not one-offs",
+   "Redact personal data before storing prompts"
+  ],
+  "links": [
+   "eval-engineering",
+   "llm-as-judge",
+   "drift-monitoring",
+   "agent-loop",
+   "tool-calling",
+   "inference-basics",
+   "guardrails"
+  ],
+  "tools": [
+   "Langfuse",
+   "Arize Phoenix",
+   "LangSmith",
+   "OpenTelemetry",
+   "Helicone"
+  ],
+  "brief": {
+   "title": "Trace and debug a tool agent",
+   "level": "starter",
+   "goal": "Instrument a small tool-using agent so every run is a searchable trace with cost and latency.",
+   "data": "HotpotQA questions, answered with the Wikipedia API",
+   "steps": [
+    "Build an agent with two tools: Wikipedia search and page fetch",
+    "Wrap model and tool calls in OpenTelemetry spans",
+    "Send traces to a self-hosted Langfuse or Phoenix instance",
+    "Run 100 HotpotQA questions and tag each trace correct or wrong",
+    "Build a view of wrong answers sorted by tool-call count"
+   ],
+   "doneWhen": "Any of the 100 runs opens as a full trace showing tokens, cost and every tool call."
+  },
+  "refs": [
+   {
+    "title": "OpenTelemetry documentation",
+    "url": "https://opentelemetry.io/docs/"
+   },
+   {
+    "title": "Langfuse documentation",
+    "url": "https://langfuse.com/docs"
+   }
+  ]
+ },
+ {
+  "id": "guardrails",
+  "title": "Guardrails",
+  "group": "evals",
+  "summary": "Guardrails are runtime checks around a model that block or repair unsafe inputs, outputs and actions. They catch prompt injection, leaked personal data, off-topic requests and policy violations. Evals measure behavior before release; guardrails enforce it on every request.",
+  "now": "Teams layer cheap deterministic checks, small safety classifiers such as Llama Guard and Prompt Guard, and schema validation. For tool-using agents, indirect injection through retrieved content is the main threat, so tool permissions get scoped tightly.",
+  "keyIdeas": [
+   "Input, output, and tool-call rails do different jobs",
+   "Run cheap deterministic checks before model classifiers",
+   "Indirect prompt injection arrives through documents and tool results",
+   "Track false positives; over-blocking also hurts users",
+   "Limit what tools can do, not only what models say"
+  ],
+  "links": [
+   "eval-engineering",
+   "llm-as-judge",
+   "tool-calling",
+   "mcp",
+   "human-in-the-loop",
+   "observability",
+   "computer-use"
+  ],
+  "tools": [
+   "NeMo Guardrails",
+   "Llama Guard",
+   "Guardrails AI",
+   "Microsoft Presidio"
+  ],
+  "brief": {
+   "title": "Injection-resistant support bot",
+   "level": "intermediate",
+   "goal": "Add input, output and tool-call guardrails to a support bot and measure what they catch.",
+   "data": "ToxicChat (lmsys/toxic-chat on Hugging Face)",
+   "steps": [
+    "Build a support bot with one read-only tool and one write tool",
+    "Add an input classifier for toxic and jailbreak prompts",
+    "Validate outputs against a JSON schema and a PII detector",
+    "Require human approval before the write tool runs",
+    "Measure block rate and false-positive rate on the ToxicChat test split"
+   ],
+   "doneWhen": "At least 80 percent of jailbreak-labeled prompts blocked with under 5 percent false positives on benign ones."
+  },
+  "refs": [
+   {
+    "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+    "url": "https://arxiv.org/abs/2312.06674"
+   },
+   {
+    "title": "Who Is Making This Request? Agent Auth 101 (Keycard, AI Engineer)",
+    "url": "https://www.youtube.com/watch?v=58ulJViGFgU"
+   }
+  ]
+ },
+ {
+  "id": "drift-monitoring",
+  "title": "Drift monitoring",
+  "group": "evals",
+  "summary": "Drift monitoring checks whether production inputs, outputs or quality are moving away from what the system was tested on. Users change, data changes, and upstream models change. Catching drift early tells you when to re-run evals, retrain or update prompts.",
+  "now": "For LLM apps, teams watch embedding drift and topic clusters of user queries alongside judge scores over time. Provider models are pinned by version, and every model update reruns the regression suite.",
+  "keyIdeas": [
+   "Data drift, concept drift, and label drift are different problems",
+   "Compare a live window to a reference window statistically",
+   "Embedding drift catches new topics that keyword stats miss",
+   "Labels arrive late, so track proxy metrics meanwhile",
+   "Alert on sustained shifts, not single spikes"
+  ],
+  "links": [
+   "observability",
+   "eval-engineering",
+   "data-quality",
+   "embeddings",
+   "feature-stores",
+   "streaming-data",
+   "llmops-ci"
+  ],
+  "tools": [
+   "Evidently",
+   "NannyML",
+   "Arize",
+   "Alibi Detect"
+  ],
+  "brief": {
+   "title": "Monthly drift report for taxi fares",
+   "level": "intermediate",
+   "goal": "Train a fare model on one month of taxi trips and detect drift in the months after.",
+   "data": "NYC TLC Trip Record Data (yellow taxi)",
+   "steps": [
+    "Train a fare regressor on January trips and keep them as reference",
+    "Compute PSI and KS tests per feature for each later month",
+    "Track model error per month using the actual fares",
+    "Set alert thresholds and log which features triggered each alert",
+    "Write a report linking drift alerts to error increases"
+   ],
+   "doneWhen": "The report flags every month where error rose over 10 percent and names at least one drifting feature."
+  },
+  "refs": [
+   {
+    "title": "Evidently documentation",
+    "url": "https://docs.evidentlyai.com/"
+   }
+  ]
+ },
+ {
+  "id": "llmops-ci",
+  "title": "LLMOps CI/CD",
+  "group": "evals",
+  "summary": "LLMOps CI runs your evals automatically whenever a prompt, model, retriever or tool changes. It turns eval scores into pass or fail checks on pull requests. Prompts and configs are versioned like code so any release can be compared or rolled back.",
+  "now": "A common setup: fast smoke evals on every pull request, the full golden set before release, then canary or shadow traffic scored by online judges. Model upgrades go through the same gates as code changes.",
+  "keyIdeas": [
+   "Version prompts, model IDs, and retrieval configs together",
+   "Tiered suites: smoke tests per PR, full suite per release",
+   "Handle nondeterminism with repeated runs and tolerances",
+   "Cache model responses to keep CI fast and cheap",
+   "Canary releases compare live metrics before full rollout"
+  ],
+  "links": [
+   "eval-engineering",
+   "llm-as-judge",
+   "observability",
+   "drift-monitoring",
+   "harness-engineering",
+   "data-pipelines"
+  ],
+  "tools": [
+   "promptfoo",
+   "GitHub Actions",
+   "Braintrust",
+   "MLflow",
+   "LangSmith"
+  ],
+  "brief": {
+   "title": "Eval gate on pull requests",
+   "level": "intermediate",
+   "goal": "Add a GitHub Actions workflow that blocks prompt changes which lower eval scores.",
+   "data": "GSM8K (test split)",
+   "steps": [
+    "Move the prompt and model ID into a versioned config file",
+    "Write a promptfoo suite over 100 GSM8K problems with exact-match scoring",
+    "Run each case three times and keep the median score",
+    "Compare against the main-branch baseline inside GitHub Actions",
+    "Post the score diff as a PR comment and fail on regression"
+   ],
+   "doneWhen": "A PR with a deliberately broken prompt fails the check and an unchanged PR passes."
+  },
+  "refs": [
+   {
+    "title": "Build Evals That Actually Matter (Lyft, AI Engineer)",
+    "url": "https://www.youtube.com/watch?v=3z2uT5aDx_Y"
+   }
+  ]
+ },
+ {
+  "id": "data-pipelines",
+  "title": "Data pipelines",
+  "group": "data",
+  "summary": "Data pipelines move raw data from sources into clean tables, files or indexes on a schedule or trigger. For AI work they feed training sets, eval sets and RAG indexes. Good pipelines are repeatable, testable and easy to backfill.",
+  "now": "Open table formats (Apache Iceberg, Delta Lake) are the usual lakehouse storage layer, and orchestrators like Dagster model data assets rather than tasks. RAG ingestion (parse, chunk, embed, upsert) is now a standard pipeline type.",
+  "keyIdeas": [
+   "Idempotent steps make reruns and backfills safe",
+   "Model pipelines as data assets with lineage",
+   "Keep raw, cleaned, and serving layers separate",
+   "Incremental loads beat full reloads at scale",
+   "RAG index refreshes are pipelines too"
+  ],
+  "links": [
+   "streaming-data",
+   "data-quality",
+   "feature-stores",
+   "chunking",
+   "vector-databases",
+   "document-ai",
+   "llmops-ci"
+  ],
+  "tools": [
+   "Dagster",
+   "Apache Airflow",
+   "dbt",
+   "Apache Spark",
+   "DuckDB"
+  ],
+  "brief": {
+   "title": "arXiv to RAG index pipeline",
+   "level": "intermediate",
+   "goal": "Build an incremental pipeline that loads new arXiv abstracts into a searchable vector index every day.",
+   "data": "arXiv abstracts via the arXiv API",
+   "steps": [
+    "Fetch new cs.CL abstracts daily from the arXiv API",
+    "Store raw responses as Parquet partitioned by date",
+    "Clean, deduplicate and embed abstracts in a Dagster asset",
+    "Upsert embeddings into a vector store keyed by arXiv ID",
+    "Backfill the last 30 days and confirm there are no duplicates"
+   ],
+   "doneWhen": "Rerunning any day leaves the index count unchanged and every fetched abstract is searchable."
+  },
+  "refs": [
+   {
+    "title": "Dagster documentation",
+    "url": "https://docs.dagster.io/"
+   }
+  ]
+ },
+ {
+  "id": "streaming-data",
+  "title": "Streaming data",
+  "group": "data",
+  "summary": "Streaming systems process events continuously as they arrive instead of in daily batches. They power real-time features, fraud checks, live dashboards and fresh RAG indexes. The hard parts are ordering, late events, exactly-once results and state.",
+  "now": "Kafka-compatible logs (Apache Kafka, Redpanda) with Apache Flink remain the core stack, and Kafka 4.0 removed ZooKeeper in favor of KRaft. Change-data-capture streams increasingly land directly in lakehouse tables and vector indexes.",
+  "keyIdeas": [
+   "Event time differs from processing time; watermarks handle lateness",
+   "Windows come in tumbling, sliding, and session forms",
+   "Change data capture turns database writes into streams",
+   "Exactly-once needs idempotent sinks or transactions",
+   "Partition keys decide ordering and parallelism"
+  ],
+  "links": [
+   "data-pipelines",
+   "feature-stores",
+   "drift-monitoring",
+   "vector-databases",
+   "data-quality",
+   "video-tracking"
+  ],
+  "tools": [
+   "Apache Kafka",
+   "Apache Flink",
+   "Redpanda",
+   "Debezium"
+  ],
+  "brief": {
+   "title": "Live Wikipedia edit stream",
+   "level": "starter",
+   "goal": "Stream live Wikipedia edits through Kafka and compute per-minute edit statistics.",
+   "data": "Wikimedia EventStreams (recentchange stream)",
+   "steps": [
+    "Consume the recentchange stream and produce each event to a Kafka topic",
+    "Key events by wiki so each wiki's edits stay ordered",
+    "Compute one-minute tumbling-window edit counts per wiki",
+    "Track the bot versus human edit ratio per window",
+    "Write window results to DuckDB and chart them"
+   ],
+   "doneWhen": "Streamed window counts match a batch recount of the same hour within 1 percent."
+  },
+  "refs": [
+   {
+    "title": "Apache Kafka documentation",
+    "url": "https://kafka.apache.org/documentation/"
+   }
+  ]
+ },
+ {
+  "id": "feature-stores",
+  "title": "Feature stores",
+  "group": "data",
+  "summary": "A feature store holds the model inputs a team computes once and serves the same way for training and live predictions. It prevents training-serving skew and lets features be reused. It pairs an offline store for history with an online store for fast lookups.",
+  "now": "Feature platforms now also serve LLM context at request time: user profiles, recent activity and embeddings. Point-in-time correct joins and on-demand transforms are standard in Feast and managed platforms.",
+  "keyIdeas": [
+   "Point-in-time joins stop future data leaking into training",
+   "Offline store for training, online store for serving",
+   "One transformation definition for both paths avoids skew",
+   "Feature freshness is a property you monitor",
+   "Entities and keys define what each feature describes"
+  ],
+  "links": [
+   "data-pipelines",
+   "streaming-data",
+   "data-quality",
+   "drift-monitoring",
+   "context-engineering",
+   "agent-memory"
+  ],
+  "tools": [
+   "Feast",
+   "Tecton",
+   "Hopsworks",
+   "Redis"
+  ],
+  "brief": {
+   "title": "Reorder predictor with Feast",
+   "level": "intermediate",
+   "goal": "Serve user and product features from Feast to a model that predicts grocery reorders.",
+   "data": "Instacart Market Basket Analysis (Kaggle)",
+   "steps": [
+    "Compute user and product aggregate features from order history",
+    "Register entities and feature views in Feast over Parquet files",
+    "Build the training set with point-in-time joins",
+    "Materialize features into a Redis online store",
+    "Serve predictions from an API that reads online features"
+   ],
+   "doneWhen": "Online and offline feature values match for 100 sampled users and lookup p95 is under 20 ms."
+  },
+  "refs": [
+   {
+    "title": "Feast documentation",
+    "url": "https://docs.feast.dev/"
+   }
+  ]
+ },
+ {
+  "id": "data-quality",
+  "title": "Data quality",
+  "group": "data",
+  "summary": "Data quality checks confirm data is complete, valid, fresh and consistent before anything uses it. Bad data quietly breaks models, evals and RAG answers. Checks run as tests inside pipelines and stop bad batches early.",
+  "now": "Data contracts between producers and consumers, plus tests in dbt or Great Expectations, run in CI and at load time. For LLM training corpora, near-duplicate removal and classifier-based quality filtering are standard steps.",
+  "keyIdeas": [
+   "Test schema, nulls, ranges, uniqueness, and freshness",
+   "Data contracts surface producer changes before consumers break",
+   "Quarantine bad rows instead of silently dropping them",
+   "Remove near-duplicates with MinHash before training",
+   "Train-eval overlap inflates scores; check for leakage"
+  ],
+  "links": [
+   "data-pipelines",
+   "eval-engineering",
+   "synthetic-data",
+   "drift-monitoring",
+   "feature-stores",
+   "chunking"
+  ],
+  "tools": [
+   "Great Expectations",
+   "dbt",
+   "Soda",
+   "Pandera"
+  ],
+  "brief": {
+   "title": "Quality gate for taxi data",
+   "level": "starter",
+   "goal": "Add validation checks that stop bad monthly taxi data from loading into the warehouse.",
+   "data": "NYC TLC Trip Record Data (yellow taxi)",
+   "steps": [
+    "Load three months of yellow taxi trips into DuckDB",
+    "Write checks for nulls, negative fares, and impossible trip durations",
+    "Add a freshness check on pickup timestamps",
+    "Send failing rows to a quarantine table with a reason",
+    "Report the pass rate for each check per month"
+   ],
+   "doneWhen": "The gate rejects a test file with injected errors and accepts the clean month."
+  },
+  "refs": [
+   {
+    "title": "Great Expectations documentation",
+    "url": "https://docs.greatexpectations.io/"
+   }
+  ]
+ },
+ {
+  "id": "synthetic-data",
+  "title": "Synthetic data",
+  "group": "data",
+  "summary": "Synthetic data is training or test data generated by models or programs instead of collected from people. It fills gaps where real data is scarce, private or expensive to label. It only helps if you filter it and check it against real data.",
+  "now": "Strong models generate instruction, reasoning and tool-use examples to fine-tune smaller models, filtered by verifiers or judges. Teams also generate edge cases and adversarial inputs to grow eval sets.",
+  "keyIdeas": [
+   "Seed with real examples so outputs match the real distribution",
+   "Filter with verifiers, tests, or judges before use",
+   "Diversity matters more than volume",
+   "Keep a real held-out set to catch quality collapse",
+   "Check the license terms of the generating model"
+  ],
+  "links": [
+   "data-quality",
+   "eval-engineering",
+   "lora-peft",
+   "rl-finetuning",
+   "small-models",
+   "llm-as-judge"
+  ],
+  "tools": [
+   "Distilabel",
+   "NeMo Curator",
+   "SDV (Synthetic Data Vault)",
+   "Faker"
+  ],
+  "brief": {
+   "title": "Synthetic math data, small model",
+   "level": "advanced",
+   "goal": "Generate and filter synthetic math word problems, then fine-tune a small model on them.",
+   "data": "GSM8K (train split as seeds, test split for evaluation)",
+   "steps": [
+    "Prompt a strong model with GSM8K train examples to write new problems",
+    "Solve each problem twice and keep only matching answers",
+    "Deduplicate against the GSM8K test set to avoid leakage",
+    "Fine-tune a small model with LoRA on the filtered set",
+    "Compare test accuracy against training on the seeds alone"
+   ],
+   "doneWhen": "The model trained with synthetic data beats the seeds-only model on GSM8K test accuracy."
+  },
+  "refs": [
+   {
+    "title": "Small Models, Big Results: Training a Finance Agent for Under $500 (Snorkel AI, AI Engineer)",
+    "url": "https://www.youtube.com/watch?v=TyPpSRXGhbc"
+   },
+   {
+    "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+    "url": "https://arxiv.org/abs/2212.10560"
+   }
+  ]
+ },
+ {
+  "id": "vision-transformers",
+  "title": "Vision transformers",
+  "group": "vision",
+  "summary": "A vision transformer (ViT) cuts an image into patches, turns each patch into a token, and runs a standard transformer over them. ViTs and their self-supervised variants are now the default image backbone. They feed detection, segmentation and vision-language models.",
+  "now": "Self-supervised backbones like DINOv2 and DINOv3 give strong frozen features, and SigLIP-style image-text encoders sit inside many VLMs. Adapting one often means a linear probe or LoRA on a frozen ViT.",
+  "keyIdeas": [
+   "Images become sequences of patch tokens",
+   "Fewer built-in image priors than CNNs, so pretraining scale matters",
+   "Self-supervised pretraining gives general-purpose frozen features",
+   "Contrastive image-text training enables zero-shot classification",
+   "Attention cost grows with patch count, so resolution is expensive"
+  ],
+  "links": [
+   "transformers",
+   "embeddings",
+   "object-detection",
+   "segmentation",
+   "vlm-vision",
+   "multimodal",
+   "lora-peft"
+  ],
+  "tools": [
+   "timm",
+   "Hugging Face Transformers",
+   "PyTorch",
+   "OpenCLIP"
+  ],
+  "brief": {
+   "title": "Linear probe on frozen DINOv2",
+   "level": "starter",
+   "goal": "Compare a linear probe on frozen DINOv2 features with zero-shot CLIP on pet breed classification.",
+   "data": "Oxford-IIIT Pet",
+   "steps": [
+    "Extract DINOv2 embeddings for all train and test images",
+    "Train a logistic regression classifier on the frozen features",
+    "Run zero-shot CLIP with prompts like 'a photo of a beagle'",
+    "Compare accuracy and the most confused breed pairs",
+    "Visualize attention maps for five misclassified images"
+   ],
+   "doneWhen": "Linear-probe accuracy above 90 percent on the Oxford-IIIT Pet test split."
+  },
+  "refs": [
+   {
+    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+    "url": "https://arxiv.org/abs/2010.11929"
+   },
+   {
+    "title": "DINOv2: Learning Robust Visual Features without Supervision",
+    "url": "https://arxiv.org/abs/2304.07193"
+   }
+  ]
+ },
+ {
+  "id": "object-detection",
+  "title": "Object detection",
+  "group": "vision",
+  "summary": "Object detection finds objects in an image and returns a box, label and confidence for each. It underpins counting, inspection, robotics and video analytics. Detectors now range from fast closed-set models to open-vocabulary models that find whatever you name in text.",
+  "now": "Real-time transformer detectors (RT-DETR, RF-DETR) compete with YOLO models on speed. Open-vocabulary detectors such as Grounding DINO, OWLv2 and YOLO-World are widely used to auto-label data for a small, fast deployable model.",
+  "keyIdeas": [
+   "Outputs are boxes, class labels, and confidence scores",
+   "mAP across IoU thresholds is the standard metric",
+   "DETR-style models predict a set, dropping anchors and NMS",
+   "Open-vocabulary detection matches image regions to text embeddings",
+   "Distill a big open-vocabulary model into a small deployable one"
+  ],
+  "links": [
+   "vision-transformers",
+   "segmentation",
+   "video-tracking",
+   "vlm-vision",
+   "synthetic-data",
+   "quantization"
+  ],
+  "tools": [
+   "Ultralytics",
+   "Hugging Face Transformers",
+   "Roboflow Supervision",
+   "MMDetection"
+  ],
+  "brief": {
+   "title": "Auto-label, then distill a detector",
+   "level": "intermediate",
+   "goal": "Auto-label images with an open-vocabulary detector, then train a small fast detector on those labels.",
+   "data": "COCO 2017 (five-class subset)",
+   "steps": [
+    "Pick five COCO classes and sample 2,000 training images without their labels",
+    "Auto-label them with Grounding DINO using class names as prompts",
+    "Drop low-confidence boxes and spot-check 100 labels by hand",
+    "Train a small YOLO or RT-DETR model on the auto-labels",
+    "Evaluate on COCO val2017 ground truth for those classes"
+   ],
+   "doneWhen": "The small model reaches at least 80 percent of the mAP of the same model trained on real COCO labels."
+  },
+  "refs": [
+   {
+    "title": "End-to-End Object Detection with Transformers (DETR)",
+    "url": "https://arxiv.org/abs/2005.12872"
+   },
+   {
+    "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+    "url": "https://arxiv.org/abs/2303.05499"
+   }
+  ]
+ },
+ {
+  "id": "segmentation",
+  "title": "Segmentation",
+  "group": "vision",
+  "summary": "Segmentation labels images at the pixel level: which pixels belong to which object or class. It matters when boxes are not precise enough, as in medical imaging, photo editing and robotics. Promptable models can now segment almost anything from a click, a box or a short phrase.",
+  "now": "SAM 2 extended promptable segmentation to video with a memory of past frames, and SAM 3 segments every instance of a concept from a short text phrase. Teams use them to label masks fast, then train smaller task-specific models.",
+  "keyIdeas": [
+   "Semantic, instance, and panoptic segmentation answer different questions",
+   "Promptable models take points, boxes, or text as input",
+   "Measure with IoU and Dice, reported per class",
+   "Model-assisted labeling cuts mask annotation time sharply",
+   "Specialist domains like medical imaging often still need fine-tuning"
+  ],
+  "links": [
+   "vision-transformers",
+   "object-detection",
+   "video-tracking",
+   "document-ai",
+   "vlm-vision",
+   "human-in-the-loop"
+  ],
+  "tools": [
+   "SAM 2",
+   "Hugging Face Transformers",
+   "CVAT",
+   "Label Studio"
+  ],
+  "brief": {
+   "title": "Click-to-mask labeling, then distill",
+   "level": "intermediate",
+   "goal": "Label pet masks with SAM 2 from single clicks, then train a small segmenter on those masks.",
+   "data": "Oxford-IIIT Pet (trimap masks)",
+   "steps": [
+    "Run SAM 2 on each training image with one click on the pet",
+    "Let a reviewer add correction clicks when a mask looks wrong",
+    "Measure SAM mask IoU against the ground-truth trimaps",
+    "Train a small U-Net on the SAM-generated masks",
+    "Evaluate the U-Net against ground-truth masks on the test split"
+   ],
+   "doneWhen": "The U-Net trained on SAM masks scores mean IoU within 5 points of one trained on ground truth."
+  },
+  "refs": [
+   {
+    "title": "Segment Anything",
+    "url": "https://arxiv.org/abs/2304.02643"
+   },
+   {
+    "title": "SAM 2: Segment Anything in Images and Videos",
+    "url": "https://arxiv.org/abs/2408.00714"
+   }
+  ]
+ },
+ {
+  "id": "document-ai",
+  "title": "Document AI",
+  "group": "vision",
+  "summary": "Document AI turns PDFs, scans and forms into structured data: text, tables, layout and fields. It is the front door of most enterprise RAG and automation systems. Parsing errors here flow into every answer downstream.",
+  "now": "Layout-aware parsers and VLM-based converters (Docling, Marker, olmOCR, Mistral OCR) turn pages into Markdown or JSON with tables intact. Some teams skip text extraction and retrieve over page images directly with ColPali-style models.",
+  "keyIdeas": [
+   "Layout, reading order, and tables matter as much as text",
+   "Classic pipeline: OCR, layout detection, then field extraction",
+   "VLMs read pages directly and return structured JSON",
+   "Validate extracted fields with schemas and cross-checks",
+   "Page-image retrieval avoids lossy text conversion"
+  ],
+  "links": [
+   "vlm-vision",
+   "chunking",
+   "data-pipelines",
+   "object-detection",
+   "agentic-rag",
+   "human-in-the-loop",
+   "multimodal"
+  ],
+  "tools": [
+   "Docling",
+   "Marker",
+   "PaddleOCR",
+   "Tesseract",
+   "Unstructured"
+  ],
+  "brief": {
+   "title": "Receipt extraction: VLM vs OCR",
+   "level": "intermediate",
+   "goal": "Extract structured fields from receipts with a VLM and compare it against an OCR-plus-rules pipeline.",
+   "data": "CORD (Consolidated Receipt Dataset)",
+   "steps": [
+    "Define a JSON schema for store, line items, prices and total",
+    "Build an OCR-plus-rules baseline with PaddleOCR or Tesseract",
+    "Prompt an open VLM to return schema-valid JSON per receipt",
+    "Check that line-item prices sum to the total",
+    "Score field-level F1 for both approaches on the test split"
+   ],
+   "doneWhen": "A field-level F1 table for both pipelines on the CORD test split, with the sum check pass rate for each."
+  },
+  "refs": [
+   {
+    "title": "ColPali: Efficient Document Retrieval with Vision Language Models",
+    "url": "https://arxiv.org/abs/2407.01449"
+   },
+   {
+    "title": "OCR-free Document Understanding Transformer (Donut)",
+    "url": "https://arxiv.org/abs/2111.15664"
+   }
+  ]
+ },
+ {
+  "id": "vlm-vision",
+  "title": "Vision-language models",
+  "group": "vision",
+  "summary": "Vision-language models (VLMs) take images and text together and answer in text. One VLM can caption photos, read charts, answer visual questions and pull fields from screenshots. They replace many single-purpose vision pipelines when latency and per-image cost allow.",
+  "now": "Open VLM families such as Qwen-VL, Gemma and InternVL handle documents, video and grounding, and many return boxes or points. Teams prototype with a VLM, then distill to a small specialist model if volume grows.",
+  "keyIdeas": [
+   "A vision encoder feeds image tokens into a language model",
+   "Image resolution and tiling drive token cost",
+   "Grounding: models can return boxes or points, not just text",
+   "Hallucinated visual details are common; verify against the image",
+   "Start with a VLM, specialize only when cost demands it"
+  ],
+  "links": [
+   "vision-transformers",
+   "multimodal",
+   "document-ai",
+   "object-detection",
+   "computer-use",
+   "llm-as-judge",
+   "small-models"
+  ],
+  "tools": [
+   "Hugging Face Transformers",
+   "vLLM",
+   "Ollama"
+  ],
+  "brief": {
+   "title": "Chart QA: resolution vs accuracy",
+   "level": "intermediate",
+   "goal": "Evaluate open VLMs on chart questions and measure how image resolution changes accuracy and cost.",
+   "data": "ChartQA",
+   "steps": [
+    "Pick two small open VLMs that fit on one GPU",
+    "Run 500 ChartQA test questions at two image resolutions",
+    "Score with relaxed accuracy using a 5 percent numeric tolerance",
+    "Log image tokens and latency for every answer",
+    "Label 30 failures as reading, reasoning, or hallucination errors"
+   ],
+   "doneWhen": "A table of accuracy, latency and token cost per model and resolution, plus labels for 30 failures."
+  },
+  "refs": [
+   {
+    "title": "Visual Instruction Tuning (LLaVA)",
+    "url": "https://arxiv.org/abs/2304.08485"
+   },
+   {
+    "title": "Learning Transferable Visual Models From Natural Language Supervision (CLIP)",
+    "url": "https://arxiv.org/abs/2103.00020"
+   }
+  ]
+ },
+ {
+  "id": "video-tracking",
+  "title": "Video tracking",
+  "group": "vision",
+  "summary": "Video tracking follows objects across frames and keeps a consistent ID for each one. It turns per-frame detections into trajectories you can count, time and analyze. Uses include sports, traffic, retail and robotics.",
+  "now": "Tracking-by-detection with ByteTrack or BoT-SORT is still the production default. SAM 2 tracks the mask of any prompted object through a video, and video-capable VLMs answer questions about events.",
+  "keyIdeas": [
+   "Tracking-by-detection: detect each frame, then link boxes",
+   "Kalman filters predict motion; appearance embeddings resolve ambiguity",
+   "ID switches are the errors users notice most",
+   "Measure with HOTA, MOTA, and IDF1",
+   "Frame rate and resolution trade accuracy for compute"
+  ],
+  "links": [
+   "object-detection",
+   "segmentation",
+   "vlm-vision",
+   "streaming-data",
+   "vision-transformers",
+   "quantization"
+  ],
+  "tools": [
+   "Ultralytics",
+   "Roboflow Supervision",
+   "OpenCV",
+   "TrackEval"
+  ],
+  "brief": {
+   "title": "Pedestrian tracker on MOT17",
+   "level": "intermediate",
+   "goal": "Build a detector-plus-tracker pipeline for pedestrians and score it with standard tracking metrics.",
+   "data": "MOT17",
+   "steps": [
+    "Run a pretrained person detector on each MOT17 training sequence",
+    "Link detections across frames with ByteTrack",
+    "Export results in MOTChallenge format",
+    "Score HOTA and IDF1 with TrackEval",
+    "Tune detection threshold and track buffer, then score again"
+   ],
+   "doneWhen": "IDF1 above 0.6 averaged over the MOT17 training sequences."
+  },
+  "refs": [
+   {
+    "title": "ByteTrack: Multi-Object Tracking by Associating Every Detection Box",
+    "url": "https://arxiv.org/abs/2110.06864"
+   },
+   {
+    "title": "SAM 2: Segment Anything in Images and Videos",
+    "url": "https://arxiv.org/abs/2408.00714"
+   }
+  ]
+ }
+]
