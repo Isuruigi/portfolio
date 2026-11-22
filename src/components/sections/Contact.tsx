@@ -1,9 +1,10 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion } from "framer-motion";
-import { Send, Check, Copy, AlertCircle } from "lucide-react";
-import { socials } from "@/lib/socials";
+import { AnimatePresence, motion } from "framer-motion";
+import { Send, Check, Copy, AlertCircle, Coffee, Mail, MessageCircle } from "lucide-react";
+import { EMAIL, socials, whatsappLink } from "@/lib/socials";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 
 const contactInfo = [
     { label: "Email", value: "isuruigic@gmail.com", copyable: true },
@@ -22,7 +23,7 @@ const fieldClass = (invalid?: boolean) =>
 
 
 const subjectOptions = [
-    "Full-time Remote Role",
+    "A Role or Opportunity",
     "Freelance Project",
     "Collaboration Opportunity",
     "Open Source Discussion",
@@ -31,11 +32,87 @@ const subjectOptions = [
 ];
 
 // The three doors at the top of the section; each preselects a subject
-const doors = [
-    { id: "hire", title: "Hire me", line: "A full-time role, remote or in Colombo.", subject: "Full-time Remote Role" },
+interface Door {
+    id: string;
+    title: string;
+    line: string;
+    subject: string;
+    /** phrases the title cycles through */
+    rotate?: string[];
+    /** goes straight to WhatsApp or email instead of the form */
+    direct?: boolean;
+}
+
+const doors: Door[] = [
+    {
+        id: "hire",
+        // a casual invite rather than "hire me": Isuru is full time at Veracity, not job hunting.
+        // It goes straight to WhatsApp or email instead of the form.
+        title: "Let's grab a coffee",
+        rotate: ["Let's grab a coffee", "Coffee in Colombo?", "Up for a virtual coffee?", "Let's talk over coffee"],
+        line: "No pitch, no agenda. Say hi and we'll find a time.",
+        subject: "A Role or Opportunity",
+        direct: true,
+    },
     { id: "build", title: "Build with me", line: "A freelance project or a system that has to ship.", subject: "Freelance Project" },
     { id: "learn", title: "Learn with me", line: "Workshops, mentoring or a bootcamp session.", subject: "Teaching or Mentoring" },
 ];
+
+/** A door title that cycles through phrases, each one popping in. Screen readers get the steady label. */
+function RotatingTitle({ phrases, label }: { phrases: string[]; label: string }) {
+    const reduce = useReducedMotion();
+    const [i, setI] = useState(0);
+    useEffect(() => {
+        if (reduce) return;
+        const t = setInterval(() => setI((n) => (n + 1) % phrases.length), 2600);
+        return () => clearInterval(t);
+    }, [reduce, phrases.length]);
+    return (
+        <span className="relative block min-h-[2.1em] font-display text-2xl font-light leading-tight tracking-[-0.02em] text-ink">
+            <span className="sr-only">{label}</span>
+            <AnimatePresence mode="wait" initial={false}>
+                <motion.span
+                    key={i}
+                    aria-hidden="true"
+                    className="block"
+                    initial={{ opacity: 0, y: 14, scale: 0.92, filter: "blur(4px)" }}
+                    animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
+                    exit={{ opacity: 0, y: -12, scale: 1.04, filter: "blur(4px)" }}
+                    transition={{ type: "spring", stiffness: 420, damping: 22 }}
+                >
+                    {phrases[i]}
+                </motion.span>
+            </AnimatePresence>
+        </span>
+    );
+}
+
+const COFFEE_TEXT = "Hi Isuru, I came across your portfolio. Up for a coffee and a chat?";
+
+/** The coffee door: no form, straight to a chat on WhatsApp or an email */
+function CoffeeDoor({ phrases, label, line }: { phrases: string[]; label: string; line: string }) {
+    const link = "inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[13.5px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ember";
+    return (
+        <div className="relative overflow-hidden rounded-2xl border border-ember/40 bg-ember/[0.06] p-6 text-left">
+            <Coffee aria-hidden="true" className="pointer-events-none absolute -right-3 -top-3 h-20 w-20 rotate-12 text-ember/15" />
+            <RotatingTitle phrases={phrases} label={label} />
+            <span className="mt-2 block text-sm leading-relaxed text-ash">{line}</span>
+            <div className="mt-4 flex gap-2">
+                <a href={whatsappLink(COFFEE_TEXT)} target="_blank" rel="noopener noreferrer" className={`${link} bg-ember text-on-ember hover:opacity-90`}>
+                    <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                    WhatsApp
+                </a>
+                <a
+                    href={`mailto:${EMAIL}?subject=${encodeURIComponent("Coffee?")}&body=${encodeURIComponent(COFFEE_TEXT)}`}
+                    className={`${link} border border-fg/15 text-ink hover:border-ember/60`}
+                >
+                    <Mail className="h-4 w-4" aria-hidden="true" />
+                    Email
+                </a>
+            </div>
+        </div>
+    );
+}
 
 interface FormData {
     name: string;
@@ -210,11 +287,12 @@ export default function Contact() {
                         Pick a door
                     </h2>
                     <p className="mt-5 max-w-[36rem] text-lg leading-relaxed text-ash">
-                        Three ways to work together. Choose one and the form below is ready for you.
+                        Three ways to work together. Coffee goes straight to a chat; the other two get the form below ready for you.
                     </p>
                     <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
                         {doors.map((d) => {
                             const chosen = formData.subject === d.subject;
+                            if (d.direct) return <CoffeeDoor key={d.title} phrases={d.rotate ?? [d.title]} label={d.title} line={d.line} />;
                             return (
                                 <button
                                     key={d.title}
@@ -225,7 +303,11 @@ export default function Contact() {
                                         chosen ? "border-ember bg-ember/10" : "border-fg/10 hover:border-ember/50 hover:bg-fg/[0.03]"
                                     }`}
                                 >
-                                    <span className="block font-display text-2xl font-light tracking-[-0.02em] text-ink">{d.title}</span>
+                                    {d.rotate ? (
+                                        <RotatingTitle phrases={d.rotate} label={d.title} />
+                                    ) : (
+                                        <span className="block font-display text-2xl font-light tracking-[-0.02em] text-ink">{d.title}</span>
+                                    )}
                                     <span className="mt-2 block text-sm leading-relaxed text-ash">{d.line}</span>
                                 </button>
                             );

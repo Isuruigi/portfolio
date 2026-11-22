@@ -14,6 +14,7 @@ import Faq from "@/components/sections/Faq";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
 import Navbar from "@/components/Navbar";
+import ContactNudges from "@/components/contact/ContactNudges";
 
 export default function Home() {
   return (
@@ -34,6 +35,7 @@ export default function Home() {
       <Faq />
       <Contact />
       <Footer />
+      <ContactNudges />
     </main>
   );
 }

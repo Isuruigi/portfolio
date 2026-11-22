@@ -5,7 +5,7 @@
 // Everything runs in the browser. The workflows are simulations with illustrative numbers, except the
 // break-it input guard, which is the real checkMessage from axon/guard.js run on what the visitor types.
 import { useEffect, useRef, useState } from "react";
-import { useReducedMotion } from "framer-motion";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { Play, RotateCcw, ShieldCheck, ShieldAlert, UserRound, MessageSquare } from "lucide-react";
 import { Logo } from "@/components/diagrams/logos";
 import { WORKFLOWS, type NodeKind, type RunNode, type RunStep, type Scenario, type StepStatus, type Workflow } from "@/lib/data/runs";

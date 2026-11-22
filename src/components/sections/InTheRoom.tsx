@@ -1,188 +1,205 @@
 "use client";
 
-import { useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
-import { ScanFace } from "lucide-react";
-import detections from "@/lib/data/detections.json";
+// "In the room": teaching, labs and events as a drifting photo mosaic. The columns slide past each
+// other at different speeds as you scroll, captions rise on hover, and any photo opens full screen
+// with arrows, keyboard and swipe. Photos live in src/lib/data/gallery.ts; adding one is one line.
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import { motion, useScroll, useTransform, type MotionValue } from "framer-motion";
+import { ChevronLeft, ChevronRight, Expand, X } from "lucide-react";
+import { GALLERY, type GalleryPhoto } from "@/lib/data/gallery";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 
-// The three strongest photos from teaching and events: sharp, well lit, and Isuru clearly in frame.
-// Captions describe only what the photo shows; event names come from the album and the banners in shot.
-
-interface Photo {
-    id: keyof typeof detections;
-    src: string;
-    alt: string;
-    caption: string;
-    date: string;
-}
-
-interface Detection {
-    label: string;
-    score: number;
-    box: number[];
-}
-
-const feature: Photo = {
-    id: "lab-helping",
-    src: "/assets/room/lab-helping.webp",
-    alt: "Isuru standing beside learners at their laptops during a lab session",
-    caption: "Unblocking learners at their laptops, Agentic AI Bootcamp",
-    date: "31 Oct 2026",
+// how many columns the mosaic has at this width (phones 2, tablets 2, desktop 3)
+const WIDE = "(min-width: 1024px)";
+const subscribeWide = (cb: () => void) => {
+    const mq = matchMedia(WIDE);
+    mq.addEventListener("change", cb);
+    return () => mq.removeEventListener("change", cb);
 };
 
-const side: Photo[] = [
-    {
-        id: "lab-wide",
-        src: "/assets/room/lab-wide.webp",
-        alt: "Isuru presenting at a standing table to a room of learners working on laptops, code projected on the wall",
-        caption: "Saturday lab, Buildr Labs",
-        date: "31 Oct 2026",
-    },
-    {
-        id: "build-with-ai-2026",
-        src: "/assets/room/build-with-ai-2026.webp",
-        alt: "Group photo of attendees beside a large Google logo and a Buildr Labs banner",
-        caption: "Build with AI 2026, Colombo",
-        date: "25 Jul 2026",
-    },
-];
-
-const EASE = [0.22, 1, 0.36, 1] as const;
-
-function summary(boxes: Detection[]) {
-    const counts = new Map<string, number>();
-    boxes.forEach((b) => counts.set(b.label, (counts.get(b.label) ?? 0) + 1));
-    return [...counts].map(([label, n]) => `${n} ${label}${n > 1 ? "s" : ""}`).join(" · ");
+/** Deal photos into columns, each to the currently shortest one, so the columns end level */
+function balance(photos: GalleryPhoto[], cols: number) {
+    const out: { photo: GalleryPhoto; index: number }[][] = Array.from({ length: cols }, () => []);
+    const heights = new Array(cols).fill(0);
+    photos.forEach((photo, index) => {
+        const c = heights.indexOf(Math.min(...heights));
+        out[c].push({ photo, index });
+        heights[c] += photo.height / photo.width;
+    });
+    return out;
 }
 
-// Boxes come from scripts/detect-photos.py (OpenCV HOG people + Haar faces), drawn in the
-// photo's own pixel space. "slice" scaling matches the img's object-cover crop exactly.
-function DetectionLayer({ photoId, on }: { photoId: Photo["id"]; on: boolean }) {
-    const { width, height, boxes } = detections[photoId] as { width: number; height: number; boxes: Detection[] };
-    const stroke = Math.max(width, height) / 400;
-    const font = Math.max(width, height) / 55;
+function Column({ items, y, onOpen }: { items: { photo: GalleryPhoto; index: number }[]; y: MotionValue<number> | 0; onOpen: (i: number) => void }) {
     return (
-        <svg
-            viewBox={`0 0 ${width} ${height}`}
-            preserveAspectRatio="xMidYMid slice"
-            className={`pointer-events-none absolute inset-0 h-full w-full transition-opacity duration-300 ${on ? "opacity-100" : "opacity-0"}`}
-            aria-hidden="true"
-        >
-            {boxes.map((b, i) => {
-                const [x, y, w, h] = b.box;
-                const color = b.label === "person" ? "#fca50a" : "#fcffa4";
-                const delay = `${Math.min(i * 45, 900)}ms`;
-                const tag = b.label;
-                return (
-                    <g key={i}>
-                        <rect
-                            x={x}
-                            y={y}
-                            width={w}
-                            height={h}
-                            rx={stroke * 2}
-                            fill={b.label === "person" ? "rgba(252,165,10,0.06)" : "none"}
-                            stroke={color}
-                            strokeWidth={stroke}
-                            pathLength={1}
-                            strokeDasharray={1}
-                            style={{ strokeDashoffset: on ? 0 : 1, transition: `stroke-dashoffset 700ms cubic-bezier(.22,1,.36,1) ${delay}` }}
-                        />
-                        {(b.label === "person" || boxes.length < 6) && (
-                            <g style={{ opacity: on ? 1 : 0, transition: `opacity 300ms ease ${delay}` }}>
-                                <rect x={x} y={y - font * 1.5} width={font * (tag.length * 0.62 + 1)} height={font * 1.4} rx={stroke * 2} fill={color} />
-                                <text x={x + font * 0.5} y={y - font * 0.45} fontSize={font} fontFamily="ui-monospace, monospace" fill="#000004">
-                                    {tag}
-                                </text>
-                            </g>
-                        )}
-                    </g>
-                );
-            })}
-        </svg>
+        <motion.div style={{ y }} className="flex flex-col gap-4 md:gap-6">
+            {items.map(({ photo, index }) => (
+                <button
+                    key={photo.src}
+                    type="button"
+                    onClick={() => onOpen(index)}
+                    aria-label={`Open photo: ${photo.caption}`}
+                    className="group relative block cursor-zoom-in overflow-hidden rounded-2xl border border-fg/10 bg-surface text-left focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ember"
+                >
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                        src={photo.src}
+                        alt={photo.alt}
+                        width={photo.width}
+                        height={photo.height}
+                        loading="lazy"
+                        decoding="async"
+                        className="block h-auto w-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.04]"
+                    />
+                    <span className="absolute left-3 top-3 rounded-full bg-black/45 px-2 py-0.5 font-mono text-[10.5px] text-white/90 backdrop-blur">
+                        {String(index + 1).padStart(2, "0")}
+                    </span>
+                    <span
+                        aria-hidden="true"
+                        className="absolute right-3 top-3 grid h-7 w-7 place-items-center rounded-full bg-black/45 text-white/90 opacity-0 backdrop-blur transition-opacity group-hover:opacity-100"
+                    >
+                        <Expand className="h-3.5 w-3.5" />
+                    </span>
+                    {/* the caption rises on hover; on touch screens it is always shown */}
+                    <span className="absolute inset-x-0 bottom-0 translate-y-0 bg-gradient-to-t from-black/80 via-black/35 to-transparent px-4 pb-3.5 pt-10 text-white transition-transform duration-500 [@media(hover:hover)]:translate-y-full [@media(hover:hover)]:group-hover:translate-y-0 [@media(hover:hover)]:group-focus-visible:translate-y-0">
+                        <span className="block text-[14px] font-medium leading-snug">{photo.caption}</span>
+                        {photo.date && <span className="mt-0.5 block font-mono text-[11px] text-white/70">{photo.date}</span>}
+                    </span>
+                </button>
+            ))}
+        </motion.div>
     );
 }
 
-// Each photo opens like a shutter as it scrolls in, then settles from a slight zoom.
-// Hover (or the chip, on touch screens) runs the vision model's boxes over it.
-function Figure({ photo, className, delay = 0 }: { photo: Photo; className: string; delay?: number }) {
-    const reduce = useReducedMotion();
-    const [pinned, setPinned] = useState(false);
-    const [hover, setHover] = useState(false);
-    const on = pinned || hover;
-    const boxes = detections[photo.id].boxes as Detection[];
+function Viewer({ index, onClose, onStep }: { index: number; onClose: () => void; onStep: (d: number) => void }) {
+    const photo = GALLERY[index];
+    const closeRef = useRef<HTMLButtonElement>(null);
+    const swipe = useRef<number | null>(null);
+
+    useEffect(() => {
+        const back = document.activeElement as HTMLElement | null;
+        const overflow = document.body.style.overflow;
+        document.body.style.overflow = "hidden";
+        closeRef.current?.focus();
+        const onKey = (e: KeyboardEvent) => {
+            if (e.key === "Escape") onClose();
+            else if (e.key === "ArrowRight") onStep(1);
+            else if (e.key === "ArrowLeft") onStep(-1);
+        };
+        window.addEventListener("keydown", onKey);
+        return () => {
+            window.removeEventListener("keydown", onKey);
+            document.body.style.overflow = overflow;
+            back?.focus?.({ preventScroll: true });
+        };
+    }, [onClose, onStep]);
 
     return (
-        <figure className="group flex flex-col" onPointerEnter={(e) => e.pointerType === "mouse" && setHover(true)} onPointerLeave={() => setHover(false)}>
-            <motion.div
-                className="relative overflow-hidden rounded-2xl"
-                initial={reduce ? false : { clipPath: "inset(12% 8% 12% 8% round 24px)", opacity: 0.4 }}
-                whileInView={{ clipPath: "inset(0% 0% 0% 0% round 16px)", opacity: 1 }}
-                viewport={{ once: true, amount: 0.35 }}
-                transition={{ duration: 1.1, delay, ease: EASE }}
-            >
-                <motion.div
-                    className="relative"
-                    initial={reduce ? false : { scale: 1.12 }}
-                    whileInView={{ scale: 1 }}
-                    viewport={{ once: true, amount: 0.35 }}
-                    transition={{ duration: 1.6, delay, ease: EASE }}
-                >
-                    <div className="relative transition-transform duration-700 group-hover:scale-[1.03]">
-                        {/* eslint-disable-next-line @next/next/no-img-element -- static export serves images unoptimized */}
-                        <img
-                            src={photo.src}
-                            alt={photo.alt}
-                            width={detections[photo.id].width}
-                            height={detections[photo.id].height}
-                            loading="lazy"
-                            decoding="async"
-                            className={`w-full object-cover ${className}`}
-                        />
-                        <DetectionLayer photoId={photo.id} on={on} />
-                    </div>
-                </motion.div>
-
+        <div
+            role="dialog"
+            aria-modal="true"
+            aria-label={`Photo ${index + 1} of ${GALLERY.length}: ${photo.caption}`}
+            className="stay-dark fixed inset-0 z-[80] flex flex-col bg-black/92 backdrop-blur-sm"
+            onPointerDown={(e) => (swipe.current = e.clientX)}
+            onPointerUp={(e) => {
+                if (swipe.current === null) return;
+                const dx = e.clientX - swipe.current;
+                swipe.current = null;
+                if (Math.abs(dx) > 50) onStep(dx < 0 ? 1 : -1);
+            }}
+        >
+            <div className="flex items-center justify-between px-4 py-3 text-white/80 sm:px-6">
+                <p className="font-mono text-[12px]">
+                    {String(index + 1).padStart(2, "0")} <span className="text-white/45">/ {String(GALLERY.length).padStart(2, "0")}</span>
+                </p>
                 <button
+                    ref={closeRef}
                     type="button"
-                    onClick={() => setPinned((p) => !p)}
-                    aria-pressed={on}
-                    className={`absolute left-3 top-3 flex cursor-pointer items-center gap-1.5 rounded-full bg-void/60 px-2.5 py-1 font-mono text-[10px] text-ink backdrop-blur transition-opacity duration-300 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-ember group-hover:opacity-100 [@media(hover:none)]:opacity-100 ${on ? "opacity-100" : "opacity-0"}`}
+                    onClick={onClose}
+                    aria-label="Close"
+                    className="grid h-10 w-10 cursor-pointer place-items-center rounded-full text-white/85 hover:bg-white/10 hover:text-white"
                 >
-                    <ScanFace className="h-3 w-3 text-ember" aria-hidden="true" />
-                    {on ? summary(boxes) : "Detect"}
+                    <X className="h-5 w-5" />
                 </button>
-            </motion.div>
-            <figcaption className="mt-3 flex items-baseline justify-between gap-3 text-sm">
-                <span className="text-ink/90">{photo.caption}</span>
-                <span className="shrink-0 font-mono text-[11px] text-ash">{photo.date}</span>
-            </figcaption>
-        </figure>
+            </div>
+            <div className="relative flex min-h-0 flex-1 items-center justify-center px-4 sm:px-16" onClick={(e) => e.target === e.currentTarget && onClose()}>
+                <motion.img
+                    key={photo.src}
+                    src={photo.src}
+                    alt={photo.alt}
+                    initial={{ opacity: 0, scale: 0.97 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+                    className="max-h-full max-w-full select-none rounded-xl object-contain"
+                    draggable={false}
+                />
+                {GALLERY.length > 1 && (
+                    <>
+                        <button
+                            type="button"
+                            onClick={() => onStep(-1)}
+                            aria-label="Previous photo"
+                            className="absolute left-2 top-1/2 hidden h-11 w-11 -translate-y-1/2 cursor-pointer place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 sm:grid"
+                        >
+                            <ChevronLeft className="h-5 w-5" />
+                        </button>
+                        <button
+                            type="button"
+                            onClick={() => onStep(1)}
+                            aria-label="Next photo"
+                            className="absolute right-2 top-1/2 hidden h-11 w-11 -translate-y-1/2 cursor-pointer place-items-center rounded-full bg-white/10 text-white hover:bg-white/20 sm:grid"
+                        >
+                            <ChevronRight className="h-5 w-5" />
+                        </button>
+                    </>
+                )}
+            </div>
+            <div className="px-4 pb-6 pt-3 text-center text-white sm:px-6">
+                <p className="text-[15px] font-medium">{photo.caption}</p>
+                {photo.date && <p className="mt-0.5 font-mono text-[11.5px] text-white/60">{photo.date}</p>}
+                <p className="mt-2 text-[11.5px] text-white/45 sm:hidden">Swipe for more</p>
+            </div>
+        </div>
     );
 }
 
 export default function InTheRoom() {
-    return (
-        <section id="teaching" className="scroll-mt-16 bg-void py-28 text-ink">
-            <div className="mx-auto max-w-[1280px] px-5 lg:px-10">
-                <h2 className="font-display text-[clamp(2.4rem,5vw,4rem)] font-light leading-[1] tracking-[-0.04em]">In the room</h2>
-                <p className="mt-5 max-w-[36rem] text-lg leading-relaxed text-ash">
-                    Saturdays in the lab with the Buildr Labs Agentic AI Bootcamp, and the events in between.
-                </p>
+    const ref = useRef<HTMLDivElement>(null);
+    const reduce = useReducedMotion();
+    const wide = useSyncExternalStore(subscribeWide, () => matchMedia(WIDE).matches, () => true);
+    const cols = wide ? 3 : 2;
+    const columns = useMemo(() => balance(GALLERY, cols), [cols]);
+    const [open, setOpen] = useState<number | null>(null);
 
-                <div className="mt-14 grid grid-cols-1 gap-6 md:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)]">
-                    <Figure photo={feature} className="h-[30rem] md:h-[41rem]" />
-                    <div className="grid grid-cols-1 gap-6">
-                        {side.map((p, i) => (
-                            <Figure key={p.src} photo={p} className="h-64 md:h-[18.5rem]" delay={0.12 * (i + 1)} />
-                        ))}
+    // the columns drift against each other while the section scrolls past
+    const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
+    const drift = [useTransform(scrollYProgress, [0, 1], [60, -60]), useTransform(scrollYProgress, [0, 1], [-50, 70]), useTransform(scrollYProgress, [0, 1], [90, -40])];
+    const still = reduce || !wide;
+
+    const step = useCallback((d: number) => setOpen((i) => (i === null ? i : (i + d + GALLERY.length) % GALLERY.length)), []);
+    const close = useCallback(() => setOpen(null), []);
+
+    return (
+        <section id="teaching" className="scroll-mt-16 overflow-hidden bg-void py-28 text-ink">
+            <div className="mx-auto max-w-[1280px] px-5 lg:px-10">
+                <div className="flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <h2 className="font-display text-[clamp(2.4rem,5vw,4rem)] font-light leading-[1] tracking-[-0.04em]">In the room</h2>
+                        <p className="mt-5 max-w-[36rem] text-lg leading-relaxed text-ash">
+                            Saturdays in the lab with the Buildr Labs Agentic AI Bootcamp, and the events in between.
+                        </p>
                     </div>
+                    <p className="font-mono text-[12px] uppercase tracking-[0.14em] text-ash">
+                        <span className="text-ember">{String(GALLERY.length).padStart(2, "0")}</span> moments · tap one to open
+                    </p>
                 </div>
 
-                <p className="mt-6 text-xs leading-relaxed text-ash/80">
-                    The boxes are real output from classic OpenCV detectors (HOG people, Haar faces) run on these photos, confident detections only.
-                </p>
+                <div ref={ref} className="mt-14 grid gap-4 md:gap-6" style={{ gridTemplateColumns: `repeat(${cols}, minmax(0, 1fr))` }}>
+                    {columns.map((items, c) => (
+                        <Column key={c} items={items} y={still ? 0 : drift[c % drift.length]} onOpen={setOpen} />
+                    ))}
+                </div>
             </div>
+            {open !== null && <Viewer index={open} onClose={close} onStep={step} />}
         </section>
     );
 }

@@ -44,15 +44,26 @@ export function checkMessage(text, pasted = false) {
     return null;
 }
 
-// Per-visitor limits. With a KV namespace bound as AXON_KV the counts are shared across the
-// network; without one they live in this isolate's memory, which still stops a burst.
+// Two kinds of count.
+// - Per-visitor limits (requests a minute and a day) live in this isolate's memory. That stops a
+//   burst at no cost; writing them to KV would spend two KV writes on every chat message and voice
+//   sentence, and the free plan allows 1,000 writes a day.
+// - Site-wide spend caps (voice calls, avatar minutes, characters of paid speech) are shared across
+//   Cloudflare's network through the AXON_KV namespace, because each isolate keeping its own count
+//   would multiply the budget. They write only once per call or per spoken reply.
+// If AXON_KV isn't bound, or a KV call fails (e.g. the daily write quota is spent), the count falls
+// back to memory instead of failing the request.
 const memory = new Map();
 
-async function bump(env, key, ttl, amount = 1) {
-    if (env.AXON_KV) {
-        const n = Number((await env.AXON_KV.get(key)) || 0) + amount;
-        await env.AXON_KV.put(key, String(n), { expirationTtl: ttl });
-        return n;
+async function bump(env, key, ttl, amount = 1, shared = false) {
+    if (shared && env.AXON_KV) {
+        try {
+            const n = Number((await env.AXON_KV.get(key)) || 0) + amount;
+            await env.AXON_KV.put(key, String(n), { expirationTtl: Math.max(60, ttl) });
+            return n;
+        } catch (err) {
+            console.error("AXON_KV unavailable, counting in memory:", err?.message || err);
+        }
     }
     const now = Date.now();
     const hit = memory.get(key);
@@ -80,19 +91,19 @@ export async function checkRate(env, ip, limits = LIMITS) {
  */
 export async function dailyCapReached(env, name, cap) {
     const day = new Date().toISOString().slice(0, 10);
-    return (await bump(env, `cap:${name}:${day}`, 90000)) > cap;
+    return (await bump(env, `cap:${name}:${day}`, 90000, 1, true)) > cap;
 }
 
 /** Spend from a daily allowance measured in units (e.g. characters of speech). True once it's used up. */
 export async function spendDailyBudget(env, name, amount, cap) {
     const day = new Date().toISOString().slice(0, 10);
-    return (await bump(env, `budget:${name}:${day}`, 90000, amount)) > cap;
+    return (await bump(env, `budget:${name}:${day}`, 90000, amount, true)) > cap;
 }
 
 /** The same, per calendar month (UTC): for features with a monthly allowance, like free avatar minutes. */
 export async function monthlyCapReached(env, name, cap) {
     const month = new Date().toISOString().slice(0, 7);
-    return (await bump(env, `cap:${name}:${month}`, 32 * 86400)) > cap;
+    return (await bump(env, `cap:${name}:${month}`, 32 * 86400, 1, true)) > cap;
 }
 
 // Browsers allowed to call the API: the site itself, plus local development

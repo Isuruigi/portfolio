@@ -5,6 +5,8 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { AGENT_NAME, openAgent } from "@/lib/agent";
 import ThemeToggle from "@/components/ThemeToggle";
+import EmailButton from "@/components/contact/EmailButton";
+import { EMAIL } from "@/lib/socials";
 
 const navLinks = [
     { href: "#work", label: "Work" },
@@ -129,11 +131,13 @@ export default function Navbar() {
                         >
                             Ask {AGENT_NAME}
                         </button>
+                        <EmailButton />
                         <ThemeToggle />
                     </div>
 
                     {/* Mobile Menu Button */}
-                    <div className="flex items-center gap-4 md:hidden">
+                    <div className="flex items-center gap-3 md:hidden">
+                        <EmailButton />
                         <ThemeToggle />
                         <motion.button
                             whileHover={{ scale: 1.05 }}
@@ -214,6 +218,9 @@ export default function Navbar() {
 
                                 {/* Footer */}
                                 <div className="pt-6 border-t border-border">
+                                    <a href={`mailto:${EMAIL}`} className="mb-3 block text-center font-mono text-sm text-ember">
+                                        {EMAIL}
+                                    </a>
                                     <p className="text-sm text-muted text-center">
                                         © {new Date().getFullYear()} Isuru (IG)
                                     </p>

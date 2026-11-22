@@ -60,3 +60,6 @@ scripts/reel/vo/
 
 # Original photos used to render the reel (the finished reel is in public/media)
 scripts/reel/photos/
+
+# end-to-end screenshots
+/test-results

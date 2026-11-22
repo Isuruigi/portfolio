@@ -59,3 +59,10 @@ WORKERS_AI_MODEL = "@cf/openai/gpt-oss-120b"
 # Workers AI: a free lane that needs no key (10,000 neurons a day on the free plan)
 [ai]
 binding = "AI"
+
+# Shared counts for the site-wide spend caps (voice calls, avatar minutes, characters of paid
+# speech), so every Cloudflare server reads the same budget. Per-visitor limits stay in memory to
+# keep KV writes low; see axon/guard.js.
+[[kv_namespaces]]
+binding = "AXON_KV"
+id = "bcd8c579505e4ec388fe93c6cdd9ff77"

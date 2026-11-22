@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useInView, useReducedMotion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { ArrowUpRight, Lock, RotateCcw } from "lucide-react";
 import SystemsPanel from "@/components/diagrams/SystemsPanel";
 import { flagships, workIndex, type Flagship, type TraceStep, type WorkStatus } from "@/lib/data/work";
@@ -198,6 +199,11 @@ export default function Work() {
 
                 <div className="mt-28">
                     <h3 id="work-index" className="scroll-mt-24 font-display text-2xl font-light tracking-[-0.02em]">Everything else</h3>
+                    {/* the older repos predate today's model versions and APIs; say so up front, plainly */}
+                    <p className="mt-2 max-w-[42rem] text-sm leading-relaxed text-ash">
+                        Earlier builds, mostly from 2025. AI tooling moves fast, so some of these repos use model versions and APIs that have since
+                        been retired and may need updating before they run. The code still shows how each system was designed.
+                    </p>
                     <ul className="mt-6 border-t border-fg/10">
                         {workIndex.map((w) => {
                             const row = (

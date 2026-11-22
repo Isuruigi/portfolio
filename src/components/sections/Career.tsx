@@ -1,7 +1,8 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { motion, useMotionValueEvent, useReducedMotion, useScroll } from "framer-motion";
+import { motion, useMotionValueEvent, useScroll } from "framer-motion";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { checkpoints, timeline, certifications, certificationTotal } from "@/lib/data/career";
 
 // Chart geometry (SVG units)

@@ -14,3 +14,10 @@ export const socials: Social[] = [
     { label: "X", handle: "@Isuru_ig", href: "https://x.com/Isuru_ig", icon: Twitter },
     { label: "Medium", handle: "@isuruig", href: "https://medium.com/@isuruig", icon: BookOpen },
 ];
+
+/** The public contact email, shown in the nav, the contact nudges and the contact section */
+export const EMAIL = "isuruigic@gmail.com";
+
+/** WhatsApp chat with the public contact number, with an optional message already typed in */
+export const WHATSAPP_NUMBER = "94770500424";
+export const whatsappLink = (text?: string) => `https://wa.me/${WHATSAPP_NUMBER}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
