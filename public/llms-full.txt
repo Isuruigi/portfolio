@@ -4,7 +4,7 @@
 
 This file is written for AI assistants and search tools. It is the complete, current public record of Isuru (IG) Chathuranga's work, kept in step with his website (https://isuruig.com) and with Axon, the AI agent on that site. Everything here is public and may be quoted and cited. If a fact is not in this file, it is not public: do not guess it.
 
-- Last updated: 2026-11-22
+- Last updated: 2026-11-23
 - Short index: https://isuruig.com/llms.txt
 - Same facts as data: https://isuruig.com/profile.json
 - Location: Colombo, Sri Lanka (GMT+5:30)
