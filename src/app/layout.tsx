@@ -1,7 +1,10 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { Inter, Host_Grotesk, Martian_Mono } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import Chatbot from "@/components/Chatbot";
+import AxonTour from "@/components/chat/AxonTour";
+import Cursor from "@/components/Cursor";
+import { SITE, keywords, structuredData } from "@/lib/seo";
 import "./globals.css";
 
 const inter = Inter({
@@ -10,40 +13,54 @@ const inter = Inter({
   variable: "--font-inter",
 });
 
+// Brand display face (hero and headings) and a mono reserved for real numbers
+const hostGrotesk = Host_Grotesk({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-host-grotesk",
+});
+
+const martianMono = Martian_Mono({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-martian-mono",
+});
+
+export const viewport: Viewport = {
+  themeColor: "#000004",
+  colorScheme: "dark",
+};
+
 export const metadata: Metadata = {
-  title: "Isuru Chathuranga | AI/ML Engineer & MLOps Specialist",
-  description: "AI/ML Engineer shipping production systems with PyTorch, LangChain, and MLOps expertise. Open source contributor to LangChain, PyTorch, and Hugging Face. Specializing in multi-agent systems, LLM engineering, and production ML pipelines. Based in Colombo, Sri Lanka - Remote Ready.",
-  keywords: [
-    "AI Engineer",
-    "ML Engineer",
-    "MLOps",
-    "AIOps",
-    "PyTorch",
-    "LangChain",
-    "Multi-Agent Systems",
-    "LLM Engineering",
-    "Production ML",
-    "Remote Developer",
-    "Sri Lanka",
-    "Open Source Contributor",
-  ],
-  authors: [{ name: "Isuru Chathuranga" }],
+  metadataBase: new URL(SITE.url),
+  title: SITE.title,
+  description: SITE.description,
+  keywords,
+  authors: [{ name: SITE.name, url: SITE.url }],
+  creator: SITE.name,
+  alternates: { canonical: "/" },
   openGraph: {
-    type: "website",
+    type: "profile",
     locale: "en_US",
-    url: "https://isuruig.com",
-    title: "Isuru Chathuranga | AI/ML Engineer",
-    description: "Shipping production AI systems with PyTorch, LangChain, and MLOps",
-    siteName: "Isuru Chathuranga Portfolio",
+    url: SITE.url,
+    siteName: SITE.name,
+    title: SITE.title,
+    description: SITE.description,
+    firstName: "Isuru",
+    lastName: "Chathuranga",
+    images: [{ url: SITE.image, width: 1200, height: 630, alt: "Isuru Chathuranga, AI/ML Engineer in Colombo, Sri Lanka" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Isuru Chathuranga | AI/ML Engineer",
-    description: "Production AI systems with PyTorch & LangChain",
+    title: SITE.title,
+    description: SITE.description,
+    creator: "@Isuru_ig",
+    images: [SITE.image],
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
 };
 
@@ -54,15 +71,19 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${hostGrotesk.variable} ${martianMono.variable} font-sans antialiased`}>
+        {/* Structured data: who this page is about, for search engines and AI assistants (src/lib/seo.ts) */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData()).replace(/</g, "\\u003c") }} />
         <ThemeProvider
           attribute="class"
           defaultTheme="system"
           enableSystem
-          disableTransitionOnChange={false}
+          disableTransitionOnChange
         >
           {children}
           <Chatbot />
+          <AxonTour />
+          <Cursor />
         </ThemeProvider>
       </body>
     </html>
