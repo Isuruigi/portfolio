@@ -2,8 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { Send, Check, Copy, AlertCircle, Coffee, Mail, MessageCircle } from "lucide-react";
-import { EMAIL, socials, whatsappLink } from "@/lib/socials";
+import { Send, Check, Copy, AlertCircle, CalendarDays, MessageCircle } from "lucide-react";
+import { BOOKING_URL, socials, whatsappLink } from "@/lib/socials";
+import CoffeeCup from "@/components/contact/CoffeeCup";
 import { useReducedMotion } from "@/lib/useReducedMotion";
 
 const contactInfo = [
@@ -39,7 +40,7 @@ interface Door {
     subject: string;
     /** phrases the title cycles through */
     rotate?: string[];
-    /** goes straight to WhatsApp or email instead of the form */
+    /** goes straight to booking or WhatsApp instead of the form */
     direct?: boolean;
 }
 
@@ -47,10 +48,10 @@ const doors: Door[] = [
     {
         id: "hire",
         // a casual invite rather than "hire me": Isuru is full time at Veracity, not job hunting.
-        // It goes straight to WhatsApp or email instead of the form.
+        // It goes straight to a booked time or WhatsApp instead of the form.
         title: "Let's grab a coffee",
         rotate: ["Let's grab a coffee", "Coffee in Colombo?", "Up for a virtual coffee?", "Let's talk over coffee"],
-        line: "No pitch, no agenda. Say hi and we'll find a time.",
+        line: "Happy to swap ideas on AI over a coffee, in Colombo or online.",
         subject: "A Role or Opportunity",
         direct: true,
     },
@@ -89,25 +90,31 @@ function RotatingTitle({ phrases, label }: { phrases: string[]; label: string })
 
 const COFFEE_TEXT = "Hi Isuru, I came across your portfolio. Up for a coffee and a chat?";
 
-/** The coffee door: no form, straight to a chat on WhatsApp or an email */
+/** The coffee door: no form; book a time on the calendar, or say hi on WhatsApp */
 function CoffeeDoor({ phrases, label, line }: { phrases: string[]; label: string; line: string }) {
     const link = "inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[13.5px] font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ember";
     return (
         <div className="relative overflow-hidden rounded-2xl border border-ember/40 bg-ember/[0.06] p-6 text-left">
-            <Coffee aria-hidden="true" className="pointer-events-none absolute -right-3 -top-3 h-20 w-20 rotate-12 text-ember/15" />
-            <RotatingTitle phrases={phrases} label={label} />
+            <CoffeeCup size={52} className="pointer-events-none absolute right-4 top-4" />
+            <div className="pr-14">
+                <RotatingTitle phrases={phrases} label={label} />
+            </div>
             <span className="mt-2 block text-sm leading-relaxed text-ash">{line}</span>
             <div className="mt-4 flex gap-2">
-                <a href={whatsappLink(COFFEE_TEXT)} target="_blank" rel="noopener noreferrer" className={`${link} bg-ember text-on-ember hover:opacity-90`}>
+                {BOOKING_URL && (
+                    <a href={BOOKING_URL} target="_blank" rel="noopener noreferrer" className={`${link} bg-ember text-on-ember hover:opacity-90`}>
+                        <CalendarDays className="h-4 w-4" aria-hidden="true" />
+                        Book a time
+                    </a>
+                )}
+                <a
+                    href={whatsappLink(COFFEE_TEXT)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`${link} ${BOOKING_URL ? "border border-fg/15 text-ink hover:border-ember/60" : "bg-ember text-on-ember hover:opacity-90"}`}
+                >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     WhatsApp
-                </a>
-                <a
-                    href={`mailto:${EMAIL}?subject=${encodeURIComponent("Coffee?")}&body=${encodeURIComponent(COFFEE_TEXT)}`}
-                    className={`${link} border border-fg/15 text-ink hover:border-ember/60`}
-                >
-                    <Mail className="h-4 w-4" aria-hidden="true" />
-                    Email
                 </a>
             </div>
         </div>

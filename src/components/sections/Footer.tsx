@@ -77,9 +77,8 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <div className="mt-14 flex flex-col gap-2 border-t border-fg/10 pt-6 text-xs text-ash sm:flex-row sm:justify-between">
+                <div className="mt-14 border-t border-fg/10 pt-6 text-xs text-ash">
                     <p>© {new Date().getFullYear()} Isuru Chathuranga</p>
-                    <p>Some studio portraits on this site are AI-generated from real photos.</p>
                 </div>
             </div>
         </footer>

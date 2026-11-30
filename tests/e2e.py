@@ -167,7 +167,8 @@ with sync_playwright() as p:
         pg = ctx.new_page()
         errs, bad = [], []
         pg.on("pageerror", lambda e: errs.append(str(e)[:160]))
-        pg.on("console", lambda m: m.type == "error" and errs.append(m.text[:160]))
+        # A provider icon that fails to load (an outside icon service) falls back to a globe; not a site error
+        pg.on("console", lambda m: m.type == "error" and "icons.duckduckgo.com" not in (m.location or {}).get("url", "") and errs.append(m.text[:160]))
         pg.on("response", lambda r: r.status >= 400 and BASE in r.url and "/api/" not in r.url and bad.append(f"{r.status} {r.url[len(BASE):]}"))
         pg.route("https://api.web3forms.com/**", fake_web3forms)
 

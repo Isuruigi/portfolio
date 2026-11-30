@@ -1,6 +1,7 @@
 "use client";
 
-// Two gentle reminders of how to reach Isuru, each shown at most once per visit and never together:
+// Two gentle coffee invites, each shown at most once per visit and never together. They lead with
+// booking a time (when the booking page is set) and WhatsApp, and don't spell out an email address:
 // - a small chip that slides in after the visitor has been reading for a while
 // - a "before you go" card when they look like they're leaving: on desktop when the cursor heads for
 //   the tab bar or close button, on phones when they flick back up the page after reading a good part
@@ -8,9 +9,10 @@
 // automated browsers (add ?nudges=1 to the URL to see them anyway when testing).
 import { useCallback, useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowRight, Check, Copy, Linkedin, Mail, MessageCircle, X } from "lucide-react";
-import { EMAIL, socials, whatsappLink } from "@/lib/socials";
-import { copyEmail } from "@/components/contact/EmailButton";
+import { ArrowRight, CalendarDays, Linkedin, MessageCircle, X } from "lucide-react";
+import { BOOKING_URL, socials, whatsappLink } from "@/lib/socials";
+import CoffeeCup from "@/components/contact/CoffeeCup";
+import BookingQR from "@/components/contact/BookingQR";
 
 const CHIP_AFTER_MS = 40_000;
 const EXIT_AFTER_MS = 10_000; // don't greet someone with "before you go" in their first seconds
@@ -37,25 +39,6 @@ function busy() {
     return !!contact && contact.top < innerHeight * 0.8 && contact.bottom > 0;
 }
 
-function CopyEmail({ className = "" }: { className?: string }) {
-    const [done, setDone] = useState(false);
-    return (
-        <button
-            type="button"
-            onClick={async () => {
-                if (await copyEmail()) {
-                    setDone(true);
-                    setTimeout(() => setDone(false), 2000);
-                }
-            }}
-            className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg border border-fg/15 px-2.5 py-1.5 text-[12.5px] text-ink transition-colors hover:border-ember/60 ${className}`}
-        >
-            {done ? <Check className="h-3.5 w-3.5 text-ember" aria-hidden="true" /> : <Copy className="h-3.5 w-3.5" aria-hidden="true" />}
-            {done ? "Copied" : "Copy"}
-        </button>
-    );
-}
-
 export default function ContactNudges() {
     const [chip, setChip] = useState(false);
     const [exit, setExit] = useState(false);
@@ -75,11 +58,14 @@ export default function ContactNudges() {
         started.current = force ? -EXIT_AFTER_MS : performance.now();
 
         // the chip, once, after a while of reading
-        const chipTimer = setTimeout(() => {
-            if (seen("nudge-chip") || seen("nudge-exit") || busy()) return;
-            mark("nudge-chip");
-            setChip(true);
-        }, force ? 1500 : CHIP_AFTER_MS);
+        const chipTimer = setTimeout(
+            () => {
+                if (seen("nudge-chip") || seen("nudge-exit") || busy()) return;
+                mark("nudge-chip");
+                setChip(true);
+            },
+            force ? 1500 : CHIP_AFTER_MS,
+        );
 
         // desktop: the cursor leaves through the top of the window
         const onOut = (e: MouseEvent) => {
@@ -149,7 +135,7 @@ export default function ContactNudges() {
             <AnimatePresence>
                 {chip && (
                     <motion.aside
-                        aria-label="Contact details"
+                        aria-label="Coffee invite"
                         initial={{ opacity: 0, y: 30, scale: 0.9 }}
                         animate={{ opacity: 1, y: 0, scale: 1 }}
                         exit={{ opacity: 0, y: 20, scale: 0.95 }}
@@ -164,10 +150,34 @@ export default function ContactNudges() {
                         >
                             <X className="h-3.5 w-3.5" aria-hidden="true" />
                         </button>
-                        <p className="pr-6 text-[13.5px] font-medium">Something here useful for your team?</p>
-                        <p className="mt-1 font-mono text-[12.5px] text-ember">{EMAIL}</p>
+                        <div className="flex items-center gap-3 pr-6">
+                            <CoffeeCup size={40} />
+                            <div>
+                                <p className="text-[14px] font-medium leading-snug">Fancy a virtual coffee?</p>
+                                <p className="mt-0.5 text-[12.5px] leading-snug text-ash">Happy to chat about AI, ideas or your next build.</p>
+                            </div>
+                        </div>
                         <div className="mt-3 flex flex-wrap gap-2">
-                            <CopyEmail />
+                            {BOOKING_URL && (
+                                <a
+                                    href={BOOKING_URL}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-center gap-1.5 rounded-lg bg-ember px-2.5 py-1.5 text-[12.5px] font-medium text-on-ember transition-opacity hover:opacity-90"
+                                >
+                                    <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
+                                    Book a time
+                                </a>
+                            )}
+                            <a
+                                href={whatsappLink(COFFEE_TEXT)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-[12.5px] transition-colors ${BOOKING_URL ? "border border-fg/15 hover:border-ember/60" : "bg-ember font-medium text-on-ember hover:opacity-90"}`}
+                            >
+                                <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                                WhatsApp
+                            </a>
                             <a
                                 href={linkedin.href}
                                 target="_blank"
@@ -212,42 +222,67 @@ export default function ContactNudges() {
                             >
                                 <X className="h-4 w-4" aria-hidden="true" />
                             </button>
-                            <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ember">Before you go</p>
-                            <h2 id="exit-title" className="mt-2 font-display text-[1.7rem] font-light leading-tight tracking-[-0.02em]">
-                                Coffee sometime?
-                            </h2>
-                            <p className="mt-2 text-[14px] leading-relaxed text-ash">
-                                No pitch, no agenda. If something here caught your eye, say hi on WhatsApp or by email and we&apos;ll find a time.
-                            </p>
-                            <div className="mt-4 flex items-center justify-between gap-2 rounded-xl border border-fg/10 bg-fg/[0.03] px-3 py-2.5">
-                                <span className="min-w-0 truncate font-mono text-[13px]">{EMAIL}</span>
-                                <CopyEmail className="shrink-0" />
+                            <div className="flex items-start gap-4">
+                                <CoffeeCup size={60} className="mt-1 shrink-0" />
+                                <div className="min-w-0">
+                                    <p className="font-mono text-[11px] uppercase tracking-[0.16em] text-ember">Before you go</p>
+                                    <h2 id="exit-title" className="mt-1.5 font-display text-[1.7rem] font-light leading-tight tracking-[-0.02em]">
+                                        Coffee sometime?
+                                    </h2>
+                                </div>
                             </div>
-                            <div className="mt-4 grid grid-cols-2 gap-2">
+                            <p className="mt-3 text-[14px] leading-relaxed text-ash">
+                                {BOOKING_URL
+                                    ? "If something here sparked an idea, pick a time that suits you and we'll talk it over a coffee, in Colombo or online."
+                                    : "If something here sparked an idea, say hi and we'll find a time to talk it over a coffee, in Colombo or online."}
+                            </p>
+                            {BOOKING_URL && (
+                                <div className="mt-4 hidden items-center gap-4 rounded-2xl border border-fg/10 bg-fg/[0.03] p-3 sm:flex">
+                                    <BookingQR size={96} />
+                                    <p className="text-[13px] leading-relaxed text-ash">
+                                        <span className="block font-medium text-ink">Scan to book from your phone</span>
+                                        Times show in your own time zone.
+                                    </p>
+                                </div>
+                            )}
+                            <div className={`mt-4 grid gap-2 ${BOOKING_URL ? "grid-cols-2" : "grid-cols-1"}`}>
+                                {BOOKING_URL && (
+                                    <a
+                                        href={BOOKING_URL}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[13.5px] font-medium transition-colors bg-ember text-on-ember hover:opacity-90"
+                                    >
+                                        <CalendarDays className="h-4 w-4" aria-hidden="true" />
+                                        Book a time
+                                    </a>
+                                )}
                                 <a
                                     href={whatsappLink(COFFEE_TEXT)}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-ember px-3 py-2.5 text-[13.5px] font-medium text-on-ember transition-opacity hover:opacity-90"
+                                    className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-3 py-2.5 text-[13.5px] font-medium transition-colors ${BOOKING_URL ? "border border-fg/15 hover:border-ember/60" : "bg-ember text-on-ember hover:opacity-90"}`}
                                 >
                                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                                     WhatsApp
                                 </a>
-                                <a
-                                    href={`mailto:${EMAIL}?subject=${encodeURIComponent("Coffee?")}&body=${encodeURIComponent(COFFEE_TEXT)}`}
-                                    className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-fg/15 px-3 py-2.5 text-[13.5px] transition-colors hover:border-ember/60"
-                                >
-                                    <Mail className="h-4 w-4" aria-hidden="true" />
-                                    Email
-                                </a>
                             </div>
                             <div className="mt-3 flex items-center justify-center gap-4 text-[13px] text-ash">
-                                <a href={linkedin.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 transition-colors hover:text-ink">
+                                <a
+                                    href={linkedin.href}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-center gap-1.5 transition-colors hover:text-ink"
+                                >
                                     <Linkedin className="h-3.5 w-3.5" aria-hidden="true" />
                                     LinkedIn
                                 </a>
                                 <span aria-hidden="true">·</span>
-                                <button type="button" onClick={toContact} className="inline-flex cursor-pointer items-center gap-1.5 transition-colors hover:text-ink">
+                                <button
+                                    type="button"
+                                    onClick={toContact}
+                                    className="inline-flex cursor-pointer items-center gap-1.5 transition-colors hover:text-ink"
+                                >
                                     Contact form
                                     <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                                 </button>

@@ -4,17 +4,17 @@
 // Each chapter has a sticky diagram that advances as you scroll through the steps beside it: the
 // request moves to the next part, the path lights up, and the step explains what happens there and
 // what it costs. Architectures come from frontier teams' talks and from my own builds. Pure SVG and
-// CSS, so it loads instantly; the optional 3D city lives in the Work panel.
+// CSS, so it loads instantly (each chapter opens with a motion graphic, not a video); the optional 3D
+// city lives in the Work panel.
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import SystemDiagram, { talkAt } from "@/components/diagrams/SystemDiagram";
 import { Logo } from "@/components/diagrams/logos";
-import FieldClip from "@/components/sections/FieldClip";
+import FieldMotion from "@/components/sections/FieldMotion";
 import FieldEmblem from "@/components/sections/FieldEmblem";
 import BrainSection from "@/components/brain/BrainSection";
 import DecodeText from "@/components/sections/DecodeText";
 import { NOTES_COUNT } from "@/lib/data/brain/counts";
-import { FIELD_CLIPS } from "@/lib/data/fieldClips";
 import { DIAGRAMS } from "@/lib/data/diagrams";
 import { CHAPTERS, type Chapter } from "@/lib/data/story";
 
@@ -53,7 +53,6 @@ function ChapterStory({ chapter, index }: { chapter: Chapter; index: number }) {
     const stageRef = useRef<HTMLDivElement>(null);
     const stepsRef = useRef<HTMLOListElement>(null);
     const liveRef = useLive<HTMLElement>();
-    const clip = FIELD_CLIPS[chapter.id];
     const current = entries.find((d) => d.id === pick) ?? entries[0];
     const spec = current?.spec;
     const nodes = new Map(spec?.nodes.map((n) => [n.id, n]) ?? []);
@@ -97,12 +96,7 @@ function ChapterStory({ chapter, index }: { chapter: Chapter; index: number }) {
             {/* chapter opening */}
             <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-end">
                 <div>
-                {clip && (
-                    <div className="relative mb-7">
-                        <FieldClip base={`/media/field-guide/${chapter.id}`} webm={clip.webm} className="aspect-video rounded-3xl border border-fg/10" />
-                        <div aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-3xl shadow-[inset_0_0_80px_rgba(0,0,0,0.35)]" />
-                    </div>
-                )}
+                <FieldMotion id={chapter.id} className="mb-7" />
                 <div className="flex items-end gap-6">
                     <FieldEmblem id={chapter.id} size={104} />
                     <div className="min-w-0">

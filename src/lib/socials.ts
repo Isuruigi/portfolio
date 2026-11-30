@@ -21,3 +21,10 @@ export const EMAIL = "isuruigic@gmail.com";
 /** WhatsApp chat with the public contact number, with an optional message already typed in */
 export const WHATSAPP_NUMBER = "94770500424";
 export const whatsappLink = (text?: string) => `https://wa.me/${WHATSAPP_NUMBER}${text ? `?text=${encodeURIComponent(text)}` : ""}`;
+
+/**
+ * The Google Calendar booking page (an appointment schedule on isuruigic@gmail.com). Every "Book a
+ * time" button and the booking QR code point here. NEXT_PUBLIC_BOOKING_URL overrides it; set this to ""
+ * to hide booking everywhere and lead with WhatsApp instead.
+ */
+export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || "https://calendar.app.google/kL5Ys8kpS2hUWxk5A";

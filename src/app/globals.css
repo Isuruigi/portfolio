@@ -367,13 +367,9 @@ section {
 }
 
 
-/* Field-guide emblems (FieldEmblem.tsx): paused until their chapter is on screen */
+/* Field-guide emblems (FieldEmblem.tsx); they pause off screen, see the end of this file */
 .fg-anim {
-  animation-play-state: paused;
   transform-box: view-box;
-}
-.fg-live .fg-anim {
-  animation-play-state: running;
 }
 .fg-spin { animation: fg-spin 18s linear infinite; }
 .fg-spin-rev { animation: fg-spin 11s linear infinite reverse; }
@@ -444,4 +440,48 @@ section {
 @media (prefers-reduced-motion: reduce) {
   .scan-line, .scan-lock, .scan-fade { animation: none; opacity: 1; stroke-dashoffset: 0; }
   .scan-wave, .scan-ping { display: none; }
+}
+
+/* Field-guide motion graphics (FieldMotion.tsx): the larger scene that opens each chapter. They use
+   the emblems' .fg-anim gating, so they run only on screen and stop for reduced motion, where every
+   element rests in its finished state. */
+.mg-move { offset-rotate: 0deg; offset-distance: 50%; animation: mg-move 2.4s linear infinite backwards; }
+.mg-draw { stroke-dasharray: 1; animation: mg-draw 4s ease-in-out infinite backwards; }
+.mg-show { animation: mg-show 4s ease-in-out infinite backwards; }
+.mg-ring { opacity: 0; animation: mg-ring 4s cubic-bezier(0.22, 0.61, 0.36, 1) infinite backwards; }
+.mg-grow { animation: mg-grow 4s cubic-bezier(0.3, 0.7, 0.3, 1) infinite backwards; }
+.mg-context { animation: mg-context 6s ease-in-out infinite; }
+.mg-talk-a { animation: mg-talk-a 6s ease-in-out infinite; }
+.mg-talk-b { animation: mg-talk-b 6s ease-in-out infinite; }
+.mg-sweep { animation: mg-sweep 6s linear infinite; }
+@keyframes mg-move { 0% { offset-distance: 0%; opacity: 0; } 12%, 88% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
+@keyframes mg-draw { 0% { stroke-dashoffset: 1; opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes mg-show { 0%, 15% { opacity: 0.12; } 30%, 85% { opacity: 1; } 100% { opacity: 0.12; } }
+@keyframes mg-ring { 0% { transform: scale(0.08); opacity: 0.9; } 60%, 100% { transform: scale(1); opacity: 0; } }
+@keyframes mg-grow { 0% { transform: scaleX(0.03); opacity: 1; } 60%, 90% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
+@keyframes mg-context { 0% { transform: scaleX(0.34); } 60%, 68% { transform: scaleX(0.97); } 80%, 100% { transform: scaleX(0.34); } }
+@keyframes mg-talk-a { 0%, 45% { opacity: 1; } 52%, 95% { opacity: 0.18; } 100% { opacity: 1; } }
+@keyframes mg-talk-b { 0%, 45% { opacity: 0.18; } 52%, 95% { opacity: 1; } 100% { opacity: 0.18; } }
+@keyframes mg-sweep { from { transform: translateX(0); } to { transform: translateX(560px); } }
+
+/* Field-guide emblems and motion graphics run only while their chapter is on screen (.fg-live).
+   This has to come after every animation rule above: each of those sets the "animation" shorthand,
+   which would otherwise reset the play state to running. */
+.fg-anim {
+  animation-play-state: paused;
+}
+.fg-live .fg-anim {
+  animation-play-state: running;
+}
+
+/* The coffee invite's cup (CoffeeCup.tsx): steam curls up and fades, on a loop */
+.coffee-steam { stroke-dasharray: 30; stroke-dashoffset: 30; opacity: 0; animation: coffee-steam 2.6s ease-out infinite; }
+@keyframes coffee-steam {
+  0% { stroke-dashoffset: 30; opacity: 0; transform: translateY(4px); }
+  25% { opacity: 0.85; }
+  70% { stroke-dashoffset: 0; opacity: 0.5; }
+  100% { stroke-dashoffset: 0; opacity: 0; transform: translateY(-6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .coffee-steam { animation: none; stroke-dashoffset: 0; opacity: 0.6; }
 }

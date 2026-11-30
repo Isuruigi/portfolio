@@ -8,7 +8,8 @@
 //      open-source alternative (Algolia's public HN search API).
 //   3. The newsroom (public/news-data.json): stories that announce a free plan, credits, a price
 //      cut or an open-sourced model. Strict on purpose; usually only a few, sometimes none.
-// Plus a liveness check on every link in the hand-checked "always free" list (src/lib/data/deals.json).
+// Plus a liveness check on every link in the hand-checked "always free" list (src/lib/data/deals.json),
+// and a note of which providers have a site icon, so the page only requests icons that exist.
 //
 // free-for-dev has no license file, so this never copies it wholesale: each entry is a name, the
 // provider's own link, a short excerpt of what's free, and a link back to free-for-dev.
@@ -176,6 +177,32 @@ async function checkLinks() {
     return results;
 }
 
+// ---------------------------------------------------------------- which providers have a site icon?
+// The page shows each provider's own icon (DuckDuckGo's icon service, by domain). A domain without
+// one answers 404, which the browser logs as an error, so the page only asks for icons listed here.
+const hostOf = (url) => {
+    try {
+        return new URL(url).hostname.replace(/^www[.]/, "");
+    } catch {
+        return null;
+    }
+};
+async function checkIcons(urls) {
+    const hosts = [...new Set(urls.map(hostOf).filter(Boolean))];
+    const icons = {};
+    await Promise.all(
+        hosts.map(async (h) => {
+            try {
+                const res = await fetch(`https://icons.duckduckgo.com/ip3/${h}.ico`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(15000) });
+                icons[h] = res.ok;
+            } catch {
+                // unknown: leave it out, so the page still tries and falls back on its own
+            }
+        })
+    );
+    return icons;
+}
+
 // ---------------------------------------------------------------- run
 let previous = {};
 try {
@@ -201,6 +228,7 @@ const data = {
     hacker_news: hn.ok ? hn.value : previous.hacker_news || [],
     in_the_news: news.ok ? news.value : previous.in_the_news || [],
     link_check: links.ok ? { checked_at: new Date().toISOString().slice(0, 10), results: links.value } : previous.link_check || null,
+    icons: {},
     sources: {
         free_for_dev: ffd.ok ? `ok (${ffd.value.compared}, since ${ffd.value.since})` : "failed",
         hacker_news: hn.ok ? "ok" : "failed",
@@ -208,6 +236,9 @@ const data = {
         links: links.ok ? "ok" : "failed",
     },
 };
+const alwaysList = JSON.parse(await readFile("src/lib/data/deals.json", "utf8"));
+const iconCheck = await run("icons", () => checkIcons([...data.free_tiers, ...data.hacker_news, ...data.in_the_news, ...alwaysList].map((d) => d.url)));
+data.icons = iconCheck.ok ? iconCheck.value : previous.icons || {};
 await writeFile(OUT, JSON.stringify(data, null, 2) + "\n");
 
 const dead = Object.entries(data.link_check?.results || {}).filter(([, v]) => v !== "ok");
