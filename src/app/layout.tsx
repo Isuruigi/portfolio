@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Host_Grotesk, Martian_Mono } from "next/font/google";
+import { Inter, Host_Grotesk, Martian_Mono, Caveat } from "next/font/google";
 import { ThemeProvider } from "next-themes";
 import Chatbot from "@/components/Chatbot";
 import AxonTour from "@/components/chat/AxonTour";
@@ -24,6 +24,14 @@ const martianMono = Martian_Mono({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-martian-mono",
+});
+
+// Marker handwriting for the field guide's whiteboard sketches
+const caveat = Caveat({
+  subsets: ["latin"],
+  display: "swap",
+  weight: ["500", "700"],
+  variable: "--font-hand",
 });
 
 export const viewport: Viewport = {
@@ -71,7 +79,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} ${hostGrotesk.variable} ${martianMono.variable} font-sans antialiased`}>
+      <body className={`${inter.variable} ${hostGrotesk.variable} ${martianMono.variable} ${caveat.variable} font-sans antialiased`}>
         {/* Structured data: who this page is about, for search engines and AI assistants (src/lib/seo.ts) */}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData()).replace(/</g, "\\u003c") }} />
         <ThemeProvider

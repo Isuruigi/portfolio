@@ -1,483 +1,335 @@
-// The motion graphic that opens each field-guide chapter: one looping scene that shows the chapter's
-// idea in motion. Pure SVG and CSS (no video, a few kilobytes for all six), drawn in the site's own
-// colours so it follows the light and dark themes. Like the emblems, the motion runs only while the
-// chapter is on screen (the parent adds .fg-live) and stops for visitors who ask for reduced motion.
-//   retrieval   a question lands among stored chunks, the nearest three light up and are cited
-//   agents      a planner hands work to three workers, results come back, a person signs off
-//   harness     the model works inside a sandbox, reaching out to tools while its context is compacted
-//   voice       the caller speaks, the line hears, thinks and speaks back, turn by turn
-//   serving     requests queue, are batched onto the GPUs, and tokens stream out
-//   quality     test cases pass or fail, the score settles, and a regression is caught before shipping
-import type { CSSProperties, ReactNode } from "react";
+"use client";
 
-const EMBER = "var(--ember)";
-const INK = "var(--ink)";
-const ASH = "var(--ash)";
-const BAD = "var(--inferno-3)";
+// The sketch that opens each field-guide chapter: a whiteboard where the idea gets drawn the way an
+// engineer would explain it in a lab, marker lines that draw themselves in order, handwritten labels,
+// an ember marker for the point that matters. Pure SVG and CSS. The board is a physical object, so
+// it looks the same in light and dark. Lines run only while the chapter is on screen (.fg-live) and
+// redraw every few seconds; visitors who ask for reduced motion see the finished board.
+//   retrieval   a question is embedded, its nearest chunks circled, the answer cites them
+//   agents      a planner splits the work, three workers do it, a person signs off
+//   harness     the model works inside a sandbox, reaches tools, its context gets compacted
+//   voice       hear, think, speak, and stop the moment the caller talks
+//   serving     requests are batched onto the GPU and tokens stream out
+//   quality     test cases, a score, and a regression caught before it ships
+import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 
-const label: CSSProperties = { fontFamily: "var(--font-martian-mono), ui-monospace, monospace", fontSize: 9.5, letterSpacing: "0.12em", textTransform: "uppercase" };
+const INK = "#262c38";
+const EMBER = "#e2560b";
+const BLUE = "#2b63c9";
+const LOOP_MS = 11000;
 
-function Label({ x, y, children, anchor = "middle", color = ASH }: { x: number; y: number; children: ReactNode; anchor?: "start" | "middle" | "end"; color?: string }) {
+// ---------------------------------------------------------------- hand-drawn primitives
+// A seeded random so the server and the browser draw the same wobble
+function seeded(seed: number) {
+    let s = seed;
+    return () => {
+        s = (s * 16807) % 2147483647;
+        return (s % 10000) / 10000 - 0.5;
+    };
+}
+
+/** One marker stroke from a to b, slightly bowed, starting and ending a touch off the mark */
+function stroke(x1: number, y1: number, x2: number, y2: number, r: () => number, wob = 2.2) {
+    const mx = (x1 + x2) / 2 + r() * wob * 2;
+    const my = (y1 + y2) / 2 + r() * wob * 2;
+    return `M${(x1 + r() * wob).toFixed(1)} ${(y1 + r() * wob).toFixed(1)} Q${mx.toFixed(1)} ${my.toFixed(1)} ${(x2 + r() * wob).toFixed(1)} ${(y2 + r() * wob).toFixed(1)}`;
+}
+
+/** A box drawn as four strokes that overshoot the corners a little, the way people draw them */
+function boxPath(x: number, y: number, w: number, h: number, seed: number) {
+    const r = seeded(seed);
+    const o = 4;
+    return [stroke(x - o, y, x + w + o, y, r), stroke(x + w, y - o, x + w, y + h + o, r), stroke(x + w + o, y + h, x - o, y + h, r), stroke(x, y + h + o, x, y - o, r)].join(" ");
+}
+
+/** A loose circle that runs a little past where it started, the way a hand circles something */
+function ringPath(cx: number, cy: number, rx: number, ry: number, seed: number) {
+    const r = seeded(seed);
+    const j = 0.05;
+    const a0 = -0.7 + r() * 0.4;
+    const pts = Array.from({ length: 11 }, (_, i) => {
+        const a = a0 + (i / 8) * Math.PI * 2;
+        const k = 1 + r() * j * 2 - (i > 8 ? 0.06 : 0);
+        return [cx + Math.cos(a) * rx * k, cy + Math.sin(a) * ry * k];
+    });
+    // Catmull-Rom through the points, as cubic curves
+    let d = `M${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+    for (let i = 0; i < pts.length - 1; i++) {
+        const p0 = pts[Math.max(0, i - 1)], p1 = pts[i], p2 = pts[i + 1], p3 = pts[Math.min(pts.length - 1, i + 2)];
+        const c1 = [p1[0] + (p2[0] - p0[0]) / 6, p1[1] + (p2[1] - p0[1]) / 6];
+        const c2 = [p2[0] - (p3[0] - p1[0]) / 6, p2[1] - (p3[1] - p1[1]) / 6];
+        d += ` C${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${c2[0].toFixed(1)} ${c2[1].toFixed(1)} ${p2[0].toFixed(1)} ${p2[1].toFixed(1)}`;
+    }
+    return d;
+}
+
+/** An arrow from a to b with a little bend, and its head */
+function arrowPath(x1: number, y1: number, x2: number, y2: number, seed: number, bend = 0.12) {
+    const r = seeded(seed);
+    const dx = x2 - x1;
+    const dy = y2 - y1;
+    const cx = (x1 + x2) / 2 - dy * bend + r() * 4;
+    const cy = (y1 + y2) / 2 + dx * bend + r() * 4;
+    const ang = Math.atan2(y2 - cy, x2 - cx);
+    const h = 11;
+    const a1 = ang + Math.PI * 0.84;
+    const a2 = ang - Math.PI * 0.84;
+    return `M${x1} ${y1} Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x2} ${y2} M${(x2 + Math.cos(a1) * h).toFixed(1)} ${(y2 + Math.sin(a1) * h).toFixed(1)} L${x2} ${y2} L${(x2 + Math.cos(a2) * h).toFixed(1)} ${(y2 + Math.sin(a2) * h).toFixed(1)}`;
+}
+
+/** A marker line that draws itself `at` seconds into the loop */
+function Line({ d, at, color = INK, width = 2.6, dur = 0.6 }: { d: string; at: number; color?: string; width?: number; dur?: number }) {
     return (
-        <text x={x} y={y} textAnchor={anchor} fill={color} style={label}>
+        <path
+            d={d}
+            pathLength={1}
+            fill="none"
+            stroke={color}
+            strokeWidth={width}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            className="fg-anim wb-draw"
+            style={{ "--t": `${at}s`, "--dur": `${dur}s` } as CSSProperties}
+        />
+    );
+}
+
+/** Handwritten text that gets written in */
+function Hand({ x, y, at, children, size = 24, color = INK, anchor = "middle", weight = 600 }: { x: number; y: number; at: number; children: ReactNode; size?: number; color?: string; anchor?: "start" | "middle" | "end"; weight?: number }) {
+    return (
+        <text
+            x={x}
+            y={y}
+            textAnchor={anchor}
+            fill={color}
+            stroke={color}
+            strokeWidth={0.6}
+            className="fg-anim wb-write"
+            style={{ fontFamily: "var(--font-hand), 'Segoe Print', cursive", fontSize: size, fontWeight: weight, "--t": `${at}s` } as CSSProperties}
+        >
             {children}
         </text>
     );
 }
 
-/** A rounded box with a label, the building block of most scenes */
-function Box({ x, y, w, h, text, accent = false, pulse = false }: { x: number; y: number; w: number; h: number; text: string; accent?: boolean; pulse?: boolean }) {
-    return (
-        <g className={pulse ? "fg-anim fg-pulse" : undefined} style={pulse ? { transformOrigin: `${x + w / 2}px ${y + h / 2}px` } : undefined}>
-            <rect x={x} y={y} width={w} height={h} rx={10} fill={accent ? EMBER : "var(--surface-2)"} fillOpacity={accent ? 0.16 : 1} stroke={accent ? EMBER : INK} strokeOpacity={accent ? 0.9 : 0.22} />
-            <Label x={x + w / 2} y={y + h / 2 + 3.5} color={accent ? EMBER : INK}>
-                {text}
-            </Label>
-        </g>
-    );
+/** A highlighter swipe behind a word */
+function Highlight({ x, y, w, at }: { x: number; y: number; w: number; at: number }) {
+    return <rect x={x} y={y} width={w} height={20} rx={6} fill="#ffb347" opacity={0.55} className="fg-anim wb-swipe" style={{ "--t": `${at}s`, transformOrigin: `${x}px ${y}px` } as CSSProperties} />;
 }
 
-/** A dot that runs along a path, fading in and out at the ends */
-function Runner({ d, dur = 2.4, delay = 0, r = 3.5, color = EMBER, back = false }: { d: string; dur?: number; delay?: number; r?: number; color?: string; back?: boolean }) {
-    return (
-        <circle
-            r={r}
-            fill={color}
-            className={`fg-anim ${back ? "fg-travel" : "mg-move"}`}
-            style={{ offsetPath: `path('${d}')`, animationDuration: `${dur}s`, animationDelay: `${delay}s` }}
-        />
-    );
-}
+const box = (x: number, y: number, w: number, h: number, at: number, seed: number, color = INK) => <Line d={boxPath(x, y, w, h, seed)} at={at} color={color} dur={0.8} />;
+const arrow = (x1: number, y1: number, x2: number, y2: number, at: number, seed: number, color = INK, bend = 0.12) => <Line d={arrowPath(x1, y1, x2, y2, seed, bend)} at={at} color={color} dur={0.5} />;
+const ring = (cx: number, cy: number, rx: number, ry: number, at: number, seed: number, color = EMBER) => <Line d={ringPath(cx, cy, rx, ry, seed)} at={at} color={color} width={3} dur={0.7} />;
+const tick = (x: number, y: number, at: number, color = INK) => <Line d={`M${x - 8} ${y} L${x - 2} ${y + 7} L${x + 10} ${y - 9}`} at={at} color={color} width={3} dur={0.3} />;
+const cross = (x: number, y: number, at: number) => <Line d={`M${x - 8} ${y - 8} L${x + 8} ${y + 8} M${x + 8} ${y - 8} L${x - 8} ${y + 8}`} at={at} color={EMBER} width={3} dur={0.3} />;
 
-const wire = { fill: "none", stroke: INK, strokeOpacity: 0.2 } as const;
-
-/** Deterministic scatter for the vector space, so the server and the browser draw the same dots */
-function scatter(n: number, cx: number, cy: number, rx: number, ry: number) {
-    const out: [number, number][] = [];
-    let s = 7;
-    const rnd = () => ((s = (s * 16807) % 2147483647) % 10000) / 10000;
-    while (out.length < n) {
-        const a = rnd() * Math.PI * 2;
-        const d = Math.sqrt(rnd());
-        out.push([cx + Math.cos(a) * rx * d, cy + Math.sin(a) * ry * d]);
-    }
-    return out;
-}
-
+// ---------------------------------------------------------------- the six boards
 function Retrieval() {
-    const q = { x: 318, y: 168 };
-    const near: [number, number][] = [
-        [352, 138],
-        [356, 196],
-        [290, 204],
-    ];
-    const cards = [62, 138, 214];
-    const dots = scatter(34, 318, 168, 104, 92).filter(([x, y]) => Math.hypot(x - q.x, y - q.y) > 26 && near.every(([nx, ny]) => Math.hypot(x - nx, y - ny) > 14));
+    // the question lands at (300,168); three chunks sit close to it, the rest further away
+    const near: [number, number][] = [[278, 150], [324, 178], [292, 196]];
+    const far: [number, number][] = [[240, 104], [312, 92], [372, 118], [226, 186], [380, 212], [250, 246], [330, 252], [214, 140], [392, 160]];
+    const dot = (x: number, y: number) => `M${x - 1.5} ${y} a1.5 1.5 0 1 0 3 0 a1.5 1.5 0 1 0 -3 0`;
     return (
         <>
-            {/* the question, embedded */}
-            <rect x={34} y={150} width={118} height={36} rx={18} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.25} />
-            <Label x={93} y={171.5} color={INK}>
-                question
-            </Label>
-            <path d="M152 168 H214" {...wire} strokeDasharray="3 5" className="fg-anim fg-dash" />
-            <Label x={183} y={158}>
-                embed
-            </Label>
-            <Runner d={`M152 168 L${q.x} ${q.y}`} dur={3} />
-
-            {/* the vector space: every stored chunk is a dot */}
-            <ellipse cx={318} cy={168} rx={116} ry={104} fill="none" stroke={INK} strokeOpacity={0.14} strokeDasharray="2 6" />
-            {dots.map(([x, y], i) => (
-                <circle key={i} cx={x} cy={y} r={2.6} fill={INK} fillOpacity={0.3} />
+            {box(24, 64, 176, 54, 0.1, 3)}
+            <Hand x={112} y={98} at={0.5} size={19}>&quot;how do refunds work?&quot;</Hand>
+            {arrow(112, 124, 196, 166, 1.0, 5)}
+            <Hand x={136} y={176} at={1.2} size={19} color={BLUE}>embed</Hand>
+            {[...far, ...near].map(([x, y], i) => (
+                <Line key={i} d={dot(x, y)} at={1.5 + i * 0.04} width={4} dur={0.1} />
             ))}
-            <circle cx={q.x} cy={q.y} r={64} fill={EMBER} fillOpacity={0.06} stroke={EMBER} className="fg-anim mg-ring" style={{ transformOrigin: `${q.x}px ${q.y}px` }} />
-            {near.map(([x, y], i) => (
-                <g key={i}>
-                    <path d={`M${q.x} ${q.y} L${x} ${y}`} pathLength={1} fill="none" stroke={EMBER} strokeWidth={1.6} className="fg-anim mg-draw" style={{ animationDelay: `${0.5 + i * 0.25}s` }} />
-                    <circle cx={x} cy={y} r={5} fill={EMBER} className="fg-anim mg-show" style={{ animationDelay: `${0.5 + i * 0.25}s` }} />
-                </g>
-            ))}
-            <circle cx={q.x} cy={q.y} r={6} fill={EMBER} className="fg-anim fg-pulse" style={{ transformOrigin: `${q.x}px ${q.y}px` }} />
-            <Label x={318} y={292}>
-                nearest by meaning
-            </Label>
-
-            {/* the three chunks it pulls back */}
-            {cards.map((y, i) => (
-                <g key={y}>
-                    <path d={`M${near[i][0]} ${near[i][1]} C 430 ${near[i][1]}, 440 ${y + 28}, 482 ${y + 28}`} {...wire} />
-                    <Runner d={`M${near[i][0]} ${near[i][1]} C 430 ${near[i][1]}, 440 ${y + 28}, 482 ${y + 28}`} dur={2.6} delay={1.1 + i * 0.25} r={3} />
-                    <rect x={482} y={y} width={124} height={56} rx={9} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.22} />
-                    <rect x={482} y={y} width={124} height={56} rx={9} fill={EMBER} fillOpacity={0.12} stroke={EMBER} className="fg-anim mg-show" style={{ animationDelay: `${1.6 + i * 0.25}s` }} />
-                    <Label x={494} y={y + 18} anchor="start" color={EMBER}>
-                        [{i + 1}]
-                    </Label>
-                    <rect x={494} y={y + 26} width={96} height={4} rx={2} fill={INK} fillOpacity={0.3} />
-                    <rect x={494} y={y + 36} width={70} height={4} rx={2} fill={INK} fillOpacity={0.2} />
-                </g>
-            ))}
-
-            {/* the answer, with its sources */}
-            <rect x={34} y={308} width={572} height={30} rx={9} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.2} />
-            <rect x={46} y={320} width={360} height={5} rx={2.5} fill={INK} fillOpacity={0.35} className="fg-anim mg-grow" style={{ transformOrigin: "46px 322px" }} />
+            <Line d="M296 168 a4 4 0 1 0 8 0 a4 4 0 1 0 -8 0" at={2.1} color={EMBER} width={5} dur={0.2} />
+            {ring(300, 172, 50, 38, 2.4, 11)}
+            <Hand x={300} y={300} at={2.8} size={20}>nearest by meaning</Hand>
             {[0, 1, 2].map((i) => (
-                <g key={i} className="fg-anim mg-show" style={{ animationDelay: `${2.4 + i * 0.2}s` }}>
-                    <rect x={500 + i * 32} y={314} width={24} height={18} rx={5} fill={EMBER} fillOpacity={0.18} stroke={EMBER} />
-                    <Label x={512 + i * 32} y={326.5} color={EMBER}>
-                        {i + 1}
-                    </Label>
+                <g key={i}>
+                    {arrow(354, 160 + i * 8, 452, 86 + i * 78, 3.2 + i * 0.25, 20 + i, INK, 0.06)}
+                    {box(458, 62 + i * 78, 150, 48, 3.4 + i * 0.25, 30 + i)}
+                    <Hand x={478} y={92 + i * 78} at={3.7 + i * 0.25} size={21} anchor="start" color={EMBER}>[{i + 1}]</Hand>
+                    <Line d={stroke(508, 82 + i * 78, 592, 82 + i * 78, seeded(40 + i), 1)} at={3.8 + i * 0.25} width={2} color="#8a90a0" dur={0.3} />
+                    <Line d={stroke(508, 96 + i * 78, 570, 96 + i * 78, seeded(50 + i), 1)} at={3.9 + i * 0.25} width={2} color="#8a90a0" dur={0.3} />
                 </g>
             ))}
+            <Highlight x={384} y={318} w={204} at={4.7} />
+            <Hand x={486} y={334} at={4.9} size={22}>answer + cites [1][2][3]</Hand>
         </>
     );
 }
 
 function Agents() {
     const workers = [
-        { x: 96, name: "search" },
-        { x: 262, name: "code" },
-        { x: 428, name: "write" },
+        { x: 60, name: "search" },
+        { x: 250, name: "code" },
+        { x: 440, name: "write" },
     ];
     return (
         <>
-            <Box x={262} y={34} w={116} h={44} text="planner" accent pulse />
-            <Label x={320} y={24}>
-                goal in
-            </Label>
-            {workers.map((w, i) => {
-                const d = `M320 78 C 320 120, ${w.x + 58} 110, ${w.x + 58} 152`;
-                return (
-                    <g key={w.name}>
-                        <path d={d} {...wire} />
-                        <Runner d={d} dur={1.9} delay={i * 0.45} back />
-                        <Box x={w.x} y={152} w={116} h={44} text={w.name} />
-                        {/* each worker has its own tools */}
-                        <path d={`M${w.x + 58} 196 V226`} {...wire} strokeDasharray="3 4" />
-                        {[0, 1, 2].map((t) => (
-                            <rect
-                                key={t}
-                                x={w.x + 22 + t * 26}
-                                y={228}
-                                width={20}
-                                height={20}
-                                rx={5}
-                                fill={EMBER}
-                                stroke={EMBER}
-                                className="fg-anim fg-blink"
-                                style={{ animationDelay: `${i * 0.5 + t * 0.6}s` }}
-                            />
-                        ))}
-                        {[0, 1, 2].map((t) => (
-                            <rect key={`o${t}`} x={w.x + 22 + t * 26} y={228} width={20} height={20} rx={5} fill="none" stroke={INK} strokeOpacity={0.3} />
-                        ))}
-                    </g>
-                );
-            })}
-            <Label x={320} y={268}>
-                tools
-            </Label>
-
-            {/* a person signs off before the result ships */}
-            <path d="M378 56 H592 V120" {...wire} />
-            <Runner d="M378 56 H592 V120" dur={3.2} delay={1.2} />
-            <circle cx={592} cy={142} r={22} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.25} />
-            <path d="M582 142 l7 7 l13 -15" fill="none" stroke={EMBER} strokeWidth={3} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={40} className="fg-anim fg-check" />
-            <Label x={592} y={182}>
-                human ok
-            </Label>
-
-            <rect x={34} y={308} width={572} height={30} rx={9} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.2} />
-            <Label x={50} y={327} anchor="start">
-                result
-            </Label>
-            <rect x={110} y={320} width={480} height={5} rx={2.5} fill={EMBER} fillOpacity={0.75} className="fg-anim mg-grow" style={{ transformOrigin: "110px 322px" }} />
+            {box(240, 34, 140, 52, 0.1, 61, EMBER)}
+            <Hand x={310} y={68} at={0.5} size={24} color={EMBER}>planner</Hand>
+            {workers.map((w, i) => (
+                <g key={w.name}>
+                    {arrow(300 + (i - 1) * 30, 90, w.x + 70, 150, 1.0 + i * 0.3, 70 + i, INK, -0.08 * (i - 1))}
+                    {box(w.x, 154, 140, 50, 1.3 + i * 0.3, 80 + i)}
+                    <Hand x={w.x + 70} y={186} at={1.6 + i * 0.3} size={23}>{w.name}</Hand>
+                    {tick(w.x + 70, 236, 2.6 + i * 0.25)}
+                </g>
+            ))}
+            <Hand x={310} y={284} at={3.4} size={20} color="#5b6270">one job each, small tools</Hand>
+            {arrow(520, 230, 560, 300, 3.9, 91, EMBER, -0.2)}
+            {box(500, 300, 120, 44, 4.2, 92, EMBER)}
+            <Hand x={560} y={329} at={4.5} size={21} color={EMBER}>human ok?</Hand>
+            {tick(476, 322, 5.0, EMBER)}
         </>
     );
 }
 
 function Harness() {
-    const c = { x: 320, y: 156 };
     const tools = [
-        { x: 56, y: 44, name: "files" },
-        { x: 472, y: 44, name: "shell" },
-        { x: 56, y: 228, name: "browser" },
-        { x: 472, y: 228, name: "memory" },
+        { x: 40, y: 54, name: "files" },
+        { x: 470, y: 54, name: "shell" },
+        { x: 40, y: 206, name: "browser" },
+        { x: 470, y: 206, name: "memory" },
     ];
     return (
         <>
-            {/* the sandbox: everything the model does happens inside it */}
-            <rect x={c.x - 82} y={c.y - 82} width={164} height={164} rx={26} fill="none" stroke={INK} strokeOpacity={0.22} strokeDasharray="7 6" className="fg-anim fg-spin" style={{ transformOrigin: `${c.x}px ${c.y}px` }} />
-            <rect x={c.x - 58} y={c.y - 58} width={116} height={116} rx={20} fill="none" stroke={EMBER} strokeOpacity={0.6} className="fg-anim fg-spin-rev" style={{ transformOrigin: `${c.x}px ${c.y}px` }} />
-            <circle cx={c.x} cy={c.y} r={32} fill={EMBER} fillOpacity={0.16} stroke={EMBER} className="fg-anim fg-pulse" style={{ transformOrigin: `${c.x}px ${c.y}px` }} />
-            <Label x={c.x} y={c.y + 3.5} color={EMBER}>
-                model
-            </Label>
-            <Label x={c.x} y={c.y + 104}>
-                sandbox
-            </Label>
-            {tools.map((t, i) => {
-                const tx = t.x + (t.x < c.x ? 112 : 0);
-                const ty = t.y + 22;
-                const d = `M${c.x + (t.x < c.x ? -34 : 34)} ${c.y + (t.y < c.y ? -14 : 14)} L${tx} ${ty}`;
-                return (
-                    <g key={t.name}>
-                        <path d={d} {...wire} />
-                        <Runner d={d} dur={1.7} delay={i * 0.55} back />
-                        <Box x={t.x} y={t.y} w={112} h={44} text={t.name} />
-                    </g>
-                );
-            })}
-
-            {/* the context window fills as it works, then is compacted */}
-            <Label x={34} y={305} anchor="start">
-                context window
-            </Label>
-            <Label x={606} y={305} anchor="end" color={EMBER}>
-                compact
-            </Label>
-            <rect x={34} y={314} width={572} height={14} rx={7} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.2} />
-            <rect x={36} y={316} width={568} height={10} rx={5} fill={EMBER} fillOpacity={0.8} className="fg-anim mg-context" style={{ transformOrigin: "36px 321px" }} />
+            <Line d={boxPath(200, 40, 240, 220, 101)} at={0.1} color={BLUE} dur={1} width={2.4} />
+            <Hand x={320} y={252} at={0.8} size={20} color={BLUE}>sandbox</Hand>
+            {box(260, 110, 120, 60, 0.9, 102, EMBER)}
+            <Hand x={320} y={148} at={1.3} size={26} color={EMBER}>model</Hand>
+            {tools.map((t, i) => (
+                <g key={t.name}>
+                    {box(t.x, t.y, 130, 48, 1.7 + i * 0.3, 110 + i)}
+                    <Hand x={t.x + 65} y={t.y + 32} at={2.0 + i * 0.3} size={22}>{t.name}</Hand>
+                    {arrow(t.x < 300 ? 258 : 382, t.y < 150 ? 124 : 158, t.x < 300 ? 172 : 468, t.y + 24, 2.2 + i * 0.3, 120 + i)}
+                </g>
+            ))}
+            <Hand x={40} y={300} at={3.6} size={20} anchor="start">context</Hand>
+            <Line d={boxPath(122, 284, 340, 24, 130)} at={3.7} dur={0.6} />
+            <Line d={`M128 296 L${128 + 300} 296`} at={4.2} color="#ffb347" width={16} dur={1.4} />
+            {arrow(474, 296, 540, 296, 5.4, 131, EMBER, 0)}
+            <Hand x={556} y={303} at={5.6} size={23} anchor="start" color={EMBER}>compact</Hand>
         </>
     );
 }
 
 function Voice() {
-    const bars = (x0: number, color: string, cls: string) => (
-        <g className={`fg-anim ${cls}`}>
-            {Array.from({ length: 9 }, (_, i) => {
-                const h = [18, 34, 52, 30, 60, 38, 50, 26, 16][i];
-                return (
-                    <rect
-                        key={i}
-                        x={x0 + i * 10}
-                        y={150 - h / 2}
-                        width={5}
-                        height={h}
-                        rx={2.5}
-                        fill={color}
-                        className="fg-anim fg-bar"
-                        style={{ transformOrigin: `${x0 + i * 10 + 2.5}px 150px`, animationDelay: `${(i % 4) * 0.17}s`, animationDuration: `${0.7 + (i % 3) * 0.2}s` }}
-                    />
-                );
-            })}
-        </g>
-    );
     const steps = [
-        { x: 174, name: "hear" },
-        { x: 278, name: "think" },
-        { x: 382, name: "speak" },
+        { x: 150, name: "hear", sub: "speech→text" },
+        { x: 290, name: "think", sub: "the model" },
+        { x: 430, name: "speak", sub: "text→speech" },
     ];
     return (
-        <>
-            {bars(34, INK, "mg-talk-a")}
-            <Label x={76} y={206}>
-                caller
-            </Label>
-            {bars(514, EMBER, "mg-talk-b")}
-            <Label x={556} y={206} color={EMBER}>
-                agent
-            </Label>
-
-            <path d="M128 150 H506" {...wire} strokeDasharray="3 5" className="fg-anim fg-dash" />
-            <Runner d="M128 150 H506" dur={3.4} r={4} />
+        <g transform="translate(0 -26)">
+            <Line d="M30 150 q8 -26 16 0 t16 0 t16 0 t16 0" at={0.1} width={3} dur={0.6} />
+            <Hand x={62} y={200} at={0.4} size={21}>caller</Hand>
             {steps.map((s, i) => (
                 <g key={s.name}>
-                    <Box x={s.x} y={126} w={84} h={48} text={s.name} accent={i === 1} />
-                    <Label x={s.x + 42} y={114}>
-                        {["speech to text", "model", "text to speech"][i]}
-                    </Label>
+                    {arrow(i === 0 ? 100 : steps[i - 1].x + 108, 150, s.x - 6, 150, 0.7 + i * 0.6, 140 + i, INK, 0)}
+                    {box(s.x, 120, 104, 60, 0.9 + i * 0.6, 150 + i, i === 1 ? EMBER : INK)}
+                    <Hand x={s.x + 52} y={158} at={1.2 + i * 0.6} size={25} color={i === 1 ? EMBER : INK}>{s.name}</Hand>
+                    <Hand x={s.x + 52} y={208} at={1.4 + i * 0.6} size={17} color="#5b6270">{s.sub}</Hand>
                 </g>
             ))}
-
-            {/* who holds the floor: the agent stops the moment the caller cuts in */}
-            <Label x={34} y={262} anchor="start">
-                turn taking
-            </Label>
-            <Label x={606} y={262} anchor="end" color={EMBER}>
-                barge-in
-            </Label>
-            <rect x={34} y={272} width={572} height={66} rx={10} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.2} />
-            {[
-                [48, 110],
-                [300, 70],
-                [470, 60],
-            ].map(([x, w]) => (
-                <rect key={x} x={x} y={284} width={w} height={14} rx={7} fill={INK} fillOpacity={0.45} />
-            ))}
-            {[
-                [166, 124],
-                [378, 86],
-                [538, 54],
-            ].map(([x, w]) => (
-                <rect key={x} x={x} y={312} width={w} height={14} rx={7} fill={EMBER} fillOpacity={0.8} />
-            ))}
-            <path d="M470 278 V332" stroke={EMBER} strokeWidth={1.5} strokeDasharray="3 3" />
-            <rect x={44} y={276} width={2} height={58} fill={INK} className="fg-anim mg-sweep" />
-        </>
+            {arrow(540, 150, 600, 150, 2.6, 160, INK, 0)}
+            <Line d="M608 150 q6 -20 12 0 t12 0" at={2.8} color={EMBER} width={3} dur={0.4} />
+            <Line d={arrowPath(600, 238, 72, 232, 172, -0.12)} at={3.4} color={INK} dur={0.9} width={2.2} />
+            <Hand x={330} y={292} at={3.9} size={21}>…and back, every turn</Hand>
+            {ring(316, 330, 140, 22, 4.6, 171)}
+            <Hand x={316} y={337} at={4.4} size={20} color={EMBER}>barge-in: stop when they talk!</Hand>
+        </g>
     );
 }
 
 function Serving() {
-    const lanes = [118, 166, 214];
     return (
         <>
-            <Label x={84} y={86}>
-                requests
-            </Label>
-            {lanes.map((y, i) => (
-                <g key={y}>
-                    <path d={`M30 ${y} H150`} {...wire} strokeDasharray="3 5" />
-                    <Runner d={`M30 ${y} H150`} dur={1.8} delay={i * 0.4} color={INK} />
-                    <Runner d={`M30 ${y} H150`} dur={1.8} delay={i * 0.4 + 0.9} color={INK} />
-                </g>
+            <Hand x={92} y={52} at={0.1} size={21}>requests</Hand>
+            {[0, 1, 2, 3, 4].map((i) => (
+                <g key={i}>{box(40 + (i % 2) * 54, 72 + i * 42, 46, 30, 0.3 + i * 0.15, 200 + i)}</g>
             ))}
-
-            {/* the batcher groups waiting requests so one GPU pass serves several */}
-            <rect x={150} y={96} width={104} height={140} rx={12} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.22} />
-            <Label x={202} y={86}>
-                batch
-            </Label>
-            {Array.from({ length: 8 }, (_, i) => (
-                <g key={i}>
-                    <rect x={166 + (i % 2) * 40} y={110 + Math.floor(i / 2) * 30} width={32} height={22} rx={5} fill="none" stroke={INK} strokeOpacity={0.25} />
-                    <rect x={166 + (i % 2) * 40} y={110 + Math.floor(i / 2) * 30} width={32} height={22} rx={5} fill={EMBER} className="fg-anim fg-blink" style={{ animationDelay: `${i * 0.3}s` }} />
-                </g>
-            ))}
-            <path d="M254 166 H306" {...wire} />
-            <Runner d="M254 166 H306" dur={1.2} />
-
-            <rect x={306} y={70} width={150} height={192} rx={14} fill="var(--surface-2)" stroke={EMBER} strokeOpacity={0.7} />
-            <Label x={381} y={60} color={EMBER}>
-                gpu
-            </Label>
+            <Line d="M170 70 Q 186 70 186 160 Q 186 250 170 250" at={1.2} width={3} dur={0.6} />
+            <Hand x={208} y={166} at={1.5} size={21} anchor="start" color={BLUE}>batch</Hand>
+            {arrow(196, 190, 268, 190, 1.8, 210, INK, 0)}
+            {box(276, 70, 170, 200, 2.0, 211, EMBER)}
+            <Hand x={361} y={102} at={2.4} size={26} color={EMBER}>GPU</Hand>
             {[0, 1, 2, 3].map((i) => (
                 <g key={i}>
-                    <rect x={324 + i * 30} y={90} width={20} height={152} rx={5} fill="none" stroke={INK} strokeOpacity={0.2} />
-                    <rect
-                        x={324 + i * 30}
-                        y={90}
-                        width={20}
-                        height={152}
-                        rx={5}
-                        fill={EMBER}
-                        fillOpacity={0.8}
-                        className="fg-anim fg-fill"
-                        style={{ transformOrigin: `${334 + i * 30}px 242px`, animationDelay: `${i * 0.35}s`, animationDuration: `${2 + i * 0.3}s` }}
-                    />
+                    <Line d={boxPath(296 + i * 36, 120, 24, 130, 220 + i)} at={2.6 + i * 0.1} width={2} dur={0.4} />
+                    <Line d={`M${308 + i * 36} 246 L${308 + i * 36} ${150 + i * 14}`} at={3.0 + i * 0.15} color="#ffb347" width={18} dur={0.8} />
                 </g>
             ))}
-
-            {/* tokens stream back as they are generated */}
-            <Label x={548} y={86}>
-                tokens out
-            </Label>
-            {lanes.map((y, i) =>
-                [0, 1, 2].map((k) => (
-                    <rect
-                        key={`${y}-${k}`}
-                        x={-7}
-                        y={-3.5}
-                        width={14}
-                        height={7}
-                        rx={3.5}
-                        fill={EMBER}
-                        className="fg-anim mg-move"
-                        style={{ offsetPath: `path('M456 ${y} H612')`, animationDuration: "1.5s", animationDelay: `${i * 0.2 + k * 0.5}s` }}
-                    />
-                ))
-            )}
-
-            <Label x={34} y={305} anchor="start">
-                throughput
-            </Label>
-            <rect x={34} y={314} width={572} height={14} rx={7} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.2} />
-            <rect x={36} y={316} width={568} height={10} rx={5} fill={EMBER} fillOpacity={0.8} className="fg-anim mg-grow" style={{ transformOrigin: "36px 321px" }} />
+            {[0, 1, 2].map((i) => (
+                <g key={i}>{arrow(458, 120 + i * 50, 520 + i * 12, 120 + i * 50, 3.8 + i * 0.25, 230 + i, INK, 0)}</g>
+            ))}
+            <Hand x={590} y={128} at={4.6} size={22}>tokens</Hand>
+            <Hand x={590} y={178} at={4.8} size={22}>stream</Hand>
+            <Hand x={590} y={228} at={5.0} size={22}>out</Hand>
+            <Highlight x={276} y={296} w={250} at={5.4} />
+            <Hand x={400} y={312} at={5.6} size={21}>fill the GPU, keep latency low</Hand>
         </>
     );
 }
 
 function Quality() {
-    const rows = [0, 1, 2, 3, 4];
-    const fail = 3;
+    const rows = ["refund policy", "angry customer", "off-topic ask", "edge case"];
     return (
         <>
-            <Label x={34} y={48} anchor="start">
-                test cases
-            </Label>
-            {rows.map((i) => {
-                const y = 62 + i * 42;
-                const bad = i === fail;
-                return (
-                    <g key={i}>
-                        <rect x={34} y={y} width={214} height={32} rx={8} fill="var(--surface-2)" stroke={bad ? BAD : INK} strokeOpacity={bad ? 0.7 : 0.2} />
-                        <rect x={46} y={y + 10} width={[110, 90, 124, 100, 80][i]} height={4} rx={2} fill={INK} fillOpacity={0.35} />
-                        <rect x={46} y={y + 19} width={[70, 100, 60, 84, 110][i]} height={4} rx={2} fill={INK} fillOpacity={0.2} />
-                        {bad ? (
-                            <path d={`M${220} ${y + 9} l12 14 M${232} ${y + 9} l-12 14`} stroke={BAD} strokeWidth={2.6} strokeLinecap="round" className="fg-anim mg-show" style={{ animationDelay: `${0.4 + i * 0.3}s` }} />
-                        ) : (
-                            <path
-                                d={`M218 ${y + 16} l6 7 l12 -14`}
-                                fill="none"
-                                stroke={EMBER}
-                                strokeWidth={2.6}
-                                strokeLinecap="round"
-                                strokeLinejoin="round"
-                                strokeDasharray={40}
-                                className="fg-anim fg-check"
-                                style={{ animationDelay: `${i * 0.3}s` }}
-                            />
-                        )}
-                    </g>
-                );
-            })}
-
-            {/* the score settles */}
-            <path d="M300 214 A 74 74 0 0 1 448 214" fill="none" stroke={INK} strokeOpacity={0.2} strokeWidth={10} strokeLinecap="round" />
-            <path d="M404 152 A 74 74 0 0 1 448 214" fill="none" stroke={EMBER} strokeWidth={10} strokeLinecap="round" />
-            <path d="M374 214 V152" stroke={INK} strokeWidth={3} strokeLinecap="round" className="fg-anim fg-needle" style={{ transformOrigin: "374px 214px" }} />
-            <circle cx={374} cy={214} r={7} fill={INK} />
-            <Label x={374} y={242}>
-                score
-            </Label>
-
-            {/* the trend over releases: the dip is the regression the tests caught */}
-            <Label x={480} y={70} anchor="start">
-                by release
-            </Label>
-            <rect x={480} y={80} width={126} height={96} rx={10} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.2} />
-            <path d="M490 124 H596" stroke={INK} strokeOpacity={0.35} strokeDasharray="3 4" />
-            <path d="M492 150 L514 138 L536 120 L558 104 L574 142 L594 100" pathLength={1} fill="none" stroke={EMBER} strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" className="fg-anim mg-draw" style={{ animationDuration: "5s" }} />
-            <circle cx={574} cy={142} r={5} fill="none" stroke={BAD} strokeWidth={2} className="fg-anim mg-show" style={{ animationDelay: "2s" }} />
-
-            {/* nothing ships until the bar is cleared */}
-            <rect x={300} y={282} width={306} height={50} rx={12} fill="var(--surface-2)" stroke={INK} strokeOpacity={0.2} />
-            <Label x={316} y={311} anchor="start">
-                release gate
-            </Label>
-            <g className="fg-anim mg-show" style={{ animationDelay: "2.6s" }}>
-                <rect x={500} y={294} width={92} height={26} rx={13} fill={EMBER} />
-                <text x={546} y={311} textAnchor="middle" fill="var(--on-ember)" style={{ ...label, fontWeight: 600 }}>
-                    ship
-                </text>
-            </g>
+            <Hand x={40} y={50} at={0.1} size={22} anchor="start">test cases</Hand>
+            <Line d={stroke(40, 58, 178, 58, seeded(300), 1)} at={0.4} width={2} dur={0.3} />
+            {rows.map((t, i) => (
+                <g key={t}>
+                    <Hand x={74} y={98 + i * 46} at={0.6 + i * 0.35} size={21} anchor="start">{t}</Hand>
+                    {i === 2 ? cross(52, 92 + i * 46, 0.9 + i * 0.35) : tick(52, 92 + i * 46, 0.9 + i * 0.35)}
+                </g>
+            ))}
+            <Line d="M262 228 A 78 78 0 0 1 418 228" at={2.3} width={3} dur={0.7} />
+            <Line d="M372 168 A 78 78 0 0 1 418 228" at={2.6} color={EMBER} width={7} dur={0.5} />
+            <Line d="M340 228 L 384 176" at={3.0} width={3.4} dur={0.3} />
+            <Hand x={340} y={262} at={3.2} size={24}>score 0.91</Hand>
+            <Line d="M460 210 L 492 188 L 520 196 L 552 150 L 576 186 L 604 138" at={3.6} color={BLUE} width={2.6} dur={0.8} />
+            {ring(576, 186, 18, 18, 4.3, 310)}
+            <Hand x={530} y={124} at={4.5} size={19} color={EMBER}>regression caught</Hand>
+            {box(250, 292, 190, 46, 4.9, 320, EMBER)}
+            <Hand x={345} y={322} at={5.2} size={24} color={EMBER}>ship it? only if ✓</Hand>
         </>
     );
 }
 
-const SCENES: Record<string, () => ReactNode> = { retrieval: Retrieval, agents: Agents, harness: Harness, voice: Voice, serving: Serving, quality: Quality };
+const BOARDS: Record<string, () => ReactNode> = { retrieval: Retrieval, agents: Agents, harness: Harness, voice: Voice, serving: Serving, quality: Quality };
 
 export default function FieldMotion({ id, className = "" }: { id: string; className?: string }) {
-    const Scene = SCENES[id];
-    if (!Scene) return null;
+    const Board = BOARDS[id];
+    const ref = useRef<HTMLDivElement>(null);
+    const [round, setRound] = useState(0);
+
+    // redraw the board every few seconds while it's on screen
+    useEffect(() => {
+        const el = ref.current;
+        if (!el || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        let timer: ReturnType<typeof setInterval> | undefined;
+        const io = new IntersectionObserver(([e]) => {
+            clearInterval(timer);
+            if (e.isIntersecting) timer = setInterval(() => setRound((n) => n + 1), LOOP_MS);
+        });
+        io.observe(el);
+        return () => {
+            io.disconnect();
+            clearInterval(timer);
+        };
+    }, []);
+
+    if (!Board) return null;
     return (
-        <div
-            aria-hidden="true"
-            className={`relative aspect-video overflow-hidden rounded-3xl border border-fg/10 bg-surface bg-[radial-gradient(circle_at_center,color-mix(in_srgb,var(--fg)_5%,transparent)_1px,transparent_1px)] [background-size:20px_20px] ${className}`}
-        >
+        <div ref={ref} aria-hidden="true" className={`relative aspect-video overflow-hidden rounded-3xl border-[6px] border-[#c9ccd3] bg-[#f6f4ee] shadow-[0_20px_50px_-24px_rgba(0,0,0,0.55)] ${className}`}>
             <svg viewBox="0 0 640 360" className="block h-full w-full" preserveAspectRatio="xMidYMid meet">
-                <Scene />
+                {/* ghosts of earlier sessions, half wiped off */}
+                <path d="M420 40 q60 -10 120 6 M70 320 q50 8 110 -2" stroke="#d9d6cf" strokeWidth={10} strokeLinecap="round" fill="none" opacity={0.6} />
+                <g key={round} className="fg-anim wb-round">
+                    <Board />
+                </g>
             </svg>
+            {/* the marker tray along the bottom edge */}
+            <div className="pointer-events-none absolute bottom-0 left-1/2 h-2 w-2/5 -translate-x-1/2 rounded-t-md bg-[#c9ccd3]" />
         </div>
     );
 }

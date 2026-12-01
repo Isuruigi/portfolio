@@ -442,27 +442,18 @@ section {
   .scan-wave, .scan-ping { display: none; }
 }
 
-/* Field-guide motion graphics (FieldMotion.tsx): the larger scene that opens each chapter. They use
-   the emblems' .fg-anim gating, so they run only on screen and stop for reduced motion, where every
-   element rests in its finished state. */
-.mg-move { offset-rotate: 0deg; offset-distance: 50%; animation: mg-move 2.4s linear infinite backwards; }
-.mg-draw { stroke-dasharray: 1; animation: mg-draw 4s ease-in-out infinite backwards; }
-.mg-show { animation: mg-show 4s ease-in-out infinite backwards; }
-.mg-ring { opacity: 0; animation: mg-ring 4s cubic-bezier(0.22, 0.61, 0.36, 1) infinite backwards; }
-.mg-grow { animation: mg-grow 4s cubic-bezier(0.3, 0.7, 0.3, 1) infinite backwards; }
-.mg-context { animation: mg-context 6s ease-in-out infinite; }
-.mg-talk-a { animation: mg-talk-a 6s ease-in-out infinite; }
-.mg-talk-b { animation: mg-talk-b 6s ease-in-out infinite; }
-.mg-sweep { animation: mg-sweep 6s linear infinite; }
-@keyframes mg-move { 0% { offset-distance: 0%; opacity: 0; } 12%, 88% { opacity: 1; } 100% { offset-distance: 100%; opacity: 0; } }
-@keyframes mg-draw { 0% { stroke-dashoffset: 1; opacity: 1; } 30%, 88% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-@keyframes mg-show { 0%, 15% { opacity: 0.12; } 30%, 85% { opacity: 1; } 100% { opacity: 0.12; } }
-@keyframes mg-ring { 0% { transform: scale(0.08); opacity: 0.9; } 60%, 100% { transform: scale(1); opacity: 0; } }
-@keyframes mg-grow { 0% { transform: scaleX(0.03); opacity: 1; } 60%, 90% { transform: scaleX(1); opacity: 1; } 100% { transform: scaleX(1); opacity: 0; } }
-@keyframes mg-context { 0% { transform: scaleX(0.34); } 60%, 68% { transform: scaleX(0.97); } 80%, 100% { transform: scaleX(0.34); } }
-@keyframes mg-talk-a { 0%, 45% { opacity: 1; } 52%, 95% { opacity: 0.18; } 100% { opacity: 1; } }
-@keyframes mg-talk-b { 0%, 45% { opacity: 0.18; } 52%, 95% { opacity: 1; } 100% { opacity: 0.18; } }
-@keyframes mg-sweep { from { transform: translateX(0); } to { transform: translateX(560px); } }
+/* Field-guide whiteboards (FieldMotion.tsx): marker lines draw themselves in order, labels get written
+   in left to right, a highlighter swipes behind the point that matters, and the board is wiped before
+   the next round. Each element waits its own --t. They use the emblems' .fg-anim gating, so they run
+   only on screen; with reduced motion the animations are off and the finished board shows. */
+.wb-draw { stroke-dasharray: 1; stroke-dashoffset: 0; animation: wb-draw var(--dur, 0.6s) cubic-bezier(0.45, 0.05, 0.4, 1) var(--t, 0s) both; }
+.wb-write { animation: wb-write 0.55s steps(9, end) var(--t, 0s) both; }
+.wb-swipe { animation: wb-swipe 0.45s ease-out var(--t, 0s) both; }
+.wb-round { animation: wb-round 11s linear both; }
+@keyframes wb-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes wb-write { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% -2% -20% 0); } }
+@keyframes wb-swipe { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes wb-round { 0%, 93% { opacity: 1; } 100% { opacity: 0; } }
 
 /* Field-guide emblems and motion graphics run only while their chapter is on screen (.fg-live).
    This has to come after every animation rule above: each of those sets the "animation" shorthand,

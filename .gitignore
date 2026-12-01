@@ -63,3 +63,6 @@ scripts/reel/photos/
 
 # end-to-end screenshots
 /test-results
+
+# portfolio walkthrough video workspace (large media)
+/video-walkthrough
