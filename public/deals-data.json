@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T04:01:56.377Z",
+  "generated_at": "2026-12-01T16:28:44.326Z",
   "window_days": 14,
   "free_tiers": [
     {
@@ -80,13 +80,6 @@
       "via": "https://github.com/ripienaar/free-for-dev#major-cloud-providers"
     },
     {
-      "name": "Beliq",
-      "url": "https://beliq.eu",
-      "line": "European REST API platform for e-invoicing, including generating, validating and… The free plan includes 20 live documents/month, plus 400 sandbox documents/month (no…",
-      "category": "APIs & data",
-      "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
-    },
-    {
       "name": "Context.dev",
       "url": "https://www.context.dev/",
       "line": "Web scraping API with 1,000 API credits per month (1,000 standard scrapes) plus 10,000 one-time Logo Link requests, no credit card required.",
@@ -94,9 +87,9 @@
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
     {
-      "name": "CurrencyBeacon",
-      "url": "https://currencybeacon.com/",
-      "line": "Realtime currency data API for fintech apps. The free plan includes 5,000 calls per month.",
+      "name": "IPDatum",
+      "url": "https://www.ipdatum.com",
+      "line": "IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/anycast classification API… Free tier includes 1,000 requests/day without signup or 50,000 requests/day…",
       "category": "APIs & data",
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
@@ -108,16 +101,23 @@
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
     {
-      "name": "Rizamo",
-      "url": "https://rizamo.com",
-      "line": "Social media publishing API: schedule and publish to Instagram, Facebook, TikTok… Free forever for 2 connected accounts, unlimited posts, every feature included, no…",
+      "name": "PlanVortex",
+      "url": "https://planvortex.com",
+      "line": "Publishing API: Post, schedule, read comments or DMs in all your social networks… Free forever for 2 connected accounts, unlimited posts and users and API access, no…",
       "category": "APIs & data",
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
     {
-      "name": "VPNDetection",
-      "url": "https://vpndetection.io",
-      "line": "VPN, proxy and hosting detection API for any IP address. The free plan answers the VPN, Tor and relay flags, country and ASN, with no API key, signup or monthly cap.",
+      "name": "TradingCalendars",
+      "url": "https://tradingcalendars.com",
+      "line": "Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure — plus…",
+      "category": "APIs & data",
+      "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
+    },
+    {
+      "name": "Worklittle",
+      "url": "https://docs.worklittle.com",
+      "line": "Jobs API and MCP server over 7.5M+ open job listings: search, job details, company… Free with no card required.",
       "category": "APIs & data",
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
@@ -129,18 +129,11 @@
       "via": "https://github.com/ripienaar/free-for-dev#code-generation"
     },
     {
-      "name": "Stategraph",
-      "url": "https://stategraph.com",
-      "line": "GitOps-first Terraform automation with pull request-driven workflows, project isolation… Free for up to 3 users.",
+      "name": "BuildPulse",
+      "url": "https://buildpulse.io/products/runners",
+      "line": "Faster runners for GitHub Actions, CircleCI and Semaphore. 3,000 free minutes every month, no credit card required.",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#ci-and-cd"
-    },
-    {
-      "name": "GravEx Chat",
-      "url": "https://chat.gravex.app/en/",
-      "line": "Free chat sdk that works for any client, like web, Android, iOS or whatever. Create API key and hand it over to your own Agent(Claude, Codex...) with llms.txt, then you…",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#messaging-and-streaming"
     },
     {
       "name": "Better Stack Logs",
@@ -150,6 +143,13 @@
       "via": "https://github.com/ripienaar/free-for-dev#log-management"
     },
     {
+      "name": "12happy",
+      "url": "https://www.12hpy.com/",
+      "line": "Free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free…",
+      "category": "Dev tools",
+      "via": "https://github.com/ripienaar/free-for-dev#monitoring"
+    },
+    {
       "name": "Uptimeify",
       "url": "https://uptimeify.io/status-pages",
       "line": "Permament free status pages including custom domain, subscribers (mail, slack, teams, webhook and rss) and maintenance with postmortems. Fully hosted inside the EU.",
@@ -157,51 +157,44 @@
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
     {
-      "name": "Pingzen",
-      "url": "https://pingzen.dev",
-      "line": "Free uptime and API monitoring with up to 55 monitors, 1-minute check intervals, and instant alerts.",
+      "name": "SearchVitals",
+      "url": "https://searchvitals.com",
+      "line": "Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler… Free plan includes 5 uptime checks (10-minute interval) and free online audit tools.",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
     {
-      "name": "Cisco Networking Academy",
-      "url": "https://netacad.com/",
-      "line": "Offers free certification-aligned courses in topics like cybersecurity, networking, and Python.",
+      "name": "The Network Tools",
+      "url": "https://thenetworktools.com",
+      "line": "Automated domain and network infrastructure monitoring: scheduled DNS health, SSL… Free tier includes 3 monitored domains, webhooks, and 100 req/min API.",
+      "category": "Dev tools",
+      "via": "https://github.com/ripienaar/free-for-dev#monitoring"
+    },
+    {
+      "name": "Pingaroo",
+      "url": "https://pingaroo.dev/",
+      "line": "1 website, 2 URLs, uptime check with 15 minutes interval, SSL/DNS/domain checks, email alerts, no credit card needed.",
+      "category": "Dev tools",
+      "via": "https://github.com/ripienaar/free-for-dev#monitoring"
+    },
+    {
+      "name": "SharpSkill",
+      "url": "https://sharpskill.dev/",
+      "line": "Free tier of a technical interview preparation platform including cheatsheets, flashcards, tests and code review exercises in 20 technologies, plus public job market…",
       "category": "Learning",
       "via": "https://github.com/ripienaar/free-for-dev#education-and-career-development"
     },
     {
-      "name": "addy.io",
-      "url": "https://addy.io",
-      "line": "Open-source anonymous email forwarding, create unlimited email aliases for free",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#email"
+      "name": "TCM Academy Free Tier",
+      "url": "https://tcm-sec.com/academy/tcm-academy-free-tier/",
+      "line": "Free, full six course tier with over 40 hours of training for IT beginners.",
+      "category": "Learning",
+      "via": "https://github.com/ripienaar/free-for-dev#education-and-career-development"
     },
     {
-      "name": "Alias Email",
-      "url": "https://alias.email",
-      "line": "Free 10 Bump email addresses, one custom domain",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#email"
-    },
-    {
-      "name": "Groundmail",
-      "url": "https://groundmail.dev",
-      "line": "Transactional email API and SMTP relay. 3,000 emails/month free (100/day), three domains, three agent mailboxes, inbound email included.",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#email"
-    },
-    {
-      "name": "UserCheck",
-      "url": "https://www.usercheck.com",
-      "line": "Prevent users to sign up with temporary email addresses, 120 requests/hour (~86,400 per month)",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#email"
-    },
-    {
-      "name": "Mailkube",
-      "url": "https://mailkube.com/",
-      "line": "Email infrastructure for developers, 4,000 emails/month free, unlimited domains included",
+      "name": "Mailpassed DMARC monitoring",
+      "url": "https://mailpassed.com/monitor",
+      "line": "A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 months of report history, no credit card required",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#email"
     },
@@ -227,37 +220,9 @@
       "via": "https://github.com/ripienaar/free-for-dev#paas"
     },
     {
-      "name": "readthedocs.com",
-      "url": "https://readthedocs.com/",
-      "line": "Free documentation hosting with versioning, PDF generation, and more",
-      "category": "Cloud & hosting",
-      "via": "https://github.com/ripienaar/free-for-dev#web-hosting"
-    },
-    {
-      "name": "Reliant",
-      "url": "https://reliantlabs.io",
-      "line": "Host, monitor, and deploy your services with production best practices. One free static site per organization, 1 GiB of storage, 10 GiB of traffic a month, CDN with…",
-      "category": "Cloud & hosting",
-      "via": "https://github.com/ripienaar/free-for-dev#web-hosting"
-    },
-    {
-      "name": "Out Plane",
-      "url": "https://outplane.com",
-      "line": "Cloud sandboxes for coding agents (Hangars) plus app hosting in Germany. Free: Hangars, cloud machines where agents like Claude Code, Codex and Cursor run, with no…",
-      "category": "Cloud & hosting",
-      "via": "https://github.com/ripienaar/free-for-dev#iaas"
-    },
-    {
-      "name": "Raff",
-      "url": "https://rafftechnologies.com/products/managed-databases",
-      "line": "Managed PostgreSQL, MySQL and Valkey, 1 free database per account with no expiry, 1 vCPU, 1 GB RAM and 2 GB storage (Valkey: 512 MB memory), 20 direct and 200 pooled…",
-      "category": "Databases & storage",
-      "via": "https://github.com/ripienaar/free-for-dev#managed-data-services"
-    },
-    {
-      "name": "We.Team",
-      "url": "https://www.we.team/en",
-      "line": "Encrypt, share, copy, and move all your cloud storage files from one place. The basic plan provides unlimited file transfer with 250 MB max.",
+      "name": "file.cafe",
+      "url": "https://file.cafe/",
+      "line": "Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or…",
       "category": "Databases & storage",
       "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
     },
@@ -274,130 +239,107 @@
       "line": "S3-compatible object storage with no egress fees. The free tier includes 5 GB of storage, 10,000 write requests and 100,000 read requests per month, with no card…",
       "category": "Databases & storage",
       "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
-    },
-    {
-      "name": "cocalc.ai",
-      "url": "https://cocalc.ai/",
-      "line": "Collaborative calculation in the cloud. Browser access to full Ubuntu with built-in collaboration and lots of free software for mathematics, science, data science…",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#ide-and-code-editing"
-    },
-    {
-      "name": "OnlineCompiler.io",
-      "url": "https://onlinecompiler.io/",
-      "line": "Online compiler and code execution API for 46 languages. The editor is free with no sign-in, and the free API plan includes 100,000 runs a month.",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#ide-and-code-editing"
     }
   ],
   "hacker_news": [
     {
-      "title": "Free alternative TV network built from the Internet Archive's forgotten videos",
-      "url": "https://spelunkr.tv",
-      "discussion": "https://news.ycombinator.com/item?id=50606192",
-      "points": 961,
-      "date": "2026-11-23"
-    },
-    {
-      "title": "OpenComputer – an open source alternative to Devin",
-      "url": "https://github.com/diggerhq/opencomputer",
-      "discussion": "https://news.ycombinator.com/item?id=50581403",
-      "points": 127,
-      "date": "2026-11-20"
-    },
-    {
-      "title": "Hermit CRM – Free open-source CRM for solopreneurs",
-      "url": "https://hermitcrm.io/",
-      "discussion": "https://news.ycombinator.com/item?id=50609708",
-      "points": 43,
-      "date": "2026-11-23"
+      "title": "Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "discussion": "https://news.ycombinator.com/item?id=50704595",
+      "points": 185,
+      "date": "2026-11-30"
     }
   ],
-  "in_the_news": [],
+  "in_the_news": [
+    {
+      "headline": "Ant Group Releases LingSante-3.1-flash: An Open-Weight MoE Model with 560B Total Parameters and 25B Activations per Token",
+      "url": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/",
+      "source": "MarkTechPost",
+      "date": "2026-11-28"
+    },
+    {
+      "headline": "Tencent Open-Sources DFly2: Speculative Decoding That Reuses the Target’s Sparse KV Cache",
+      "url": "https://www.marktechpost.com/2026/11/26/tencent-dfly2-speculative-decoding-sparse-models/",
+      "source": "MarkTechPost",
+      "date": "2026-11-27"
+    }
+  ],
   "link_check": {
-    "checked_at": "2026-11-24",
+    "checked_at": "2026-12-01",
     "results": {
       "https://developers.cloudflare.com/workers-ai/platform/pricing/": "ok",
       "https://developers.cloudflare.com/workers/platform/pricing/": "ok",
-      "https://console.groq.com/docs/rate-limits": "ok",
-      "https://supabase.com/pricing": "ok",
-      "https://neon.com/pricing": "ok",
       "https://huggingface.co/pricing": "ok",
-      "https://www.jetbrains.com/academy/student-pack/": "ok",
+      "https://console.groq.com/docs/rate-limits": "ok",
       "https://ollama.com": "ok",
-      "https://www.nvidia.com/en-us/startups/": "ok",
-      "https://huggingface.co/learn": "ok",
-      "https://www.microsoft.com/en-us/startups": "ok",
+      "https://supabase.com/pricing": "ok",
       "https://cloud.google.com/startup": "ok",
+      "https://neon.com/pricing": "ok",
+      "https://www.jetbrains.com/academy/student-pack/": "ok",
+      "https://huggingface.co/learn": "ok",
       "https://qdrant.tech/pricing/": "ok",
-      "https://openrouter.ai/docs/api/reference/limits": "ok",
-      "https://livekit.io/pricing": "ok",
-      "https://www.kaggle.com/learn": "ok",
-      "https://course.fast.ai": "ok",
-      "https://azure.microsoft.com/en-us/free/students": "ok",
-      "https://aws.amazon.com/startups/credits": "ok",
       "https://www.deeplearning.ai/courses/": "ok",
+      "https://www.nvidia.com/en-us/startups/": "ok",
       "https://ai.google.dev/gemini-api/docs/pricing": "ok",
+      "https://azure.microsoft.com/en-us/free/students": "ok",
+      "https://www.kaggle.com/learn": "ok",
+      "https://www.microsoft.com/en-us/startups": "ok",
+      "https://aws.amazon.com/startups/credits": "ok",
+      "https://livekit.io/pricing": "ok",
+      "https://course.fast.ai": "ok",
+      "https://openrouter.ai/docs/api/reference/limits": "ok",
       "https://education.github.com/pack": "ok"
     }
   },
   "icons": {
     "cloud.google.com": true,
-    "beliq.eu": false,
-    "context.dev": true,
-    "currencybeacon.com": false,
-    "kardinal.ai": true,
-    "rizamo.com": true,
-    "vpndetection.io": true,
     "v0.app": true,
-    "stategraph.com": true,
-    "chat.gravex.app": true,
     "betterstack.com": true,
-    "uptimeify.io": true,
-    "pingzen.dev": true,
-    "netacad.com": true,
-    "addy.io": true,
-    "alias.email": true,
-    "groundmail.dev": true,
-    "usercheck.com": true,
-    "mailkube.com": true,
+    "sharpskill.dev": true,
+    "tradingcalendars.com": true,
+    "mailpassed.com": true,
     "serversmtp.com": true,
     "respan.ai": true,
-    "ravion.com": true,
-    "readthedocs.com": true,
-    "reliantlabs.io": true,
-    "outplane.com": true,
-    "rafftechnologies.com": true,
-    "we.team": true,
-    "qrdx.dev": true,
-    "tigrisdata.com": true,
-    "cocalc.ai": true,
-    "onlinecompiler.io": true,
-    "spelunkr.tv": true,
-    "github.com": true,
-    "hermitcrm.io": true,
-    "ai.google.dev": true,
+    "tcm-sec.com": true,
+    "file.cafe": true,
+    "marktechpost.com": true,
     "console.groq.com": true,
-    "openrouter.ai": true,
+    "ai.google.dev": true,
+    "devicedaw.github.io": false,
+    "tigrisdata.com": true,
     "developers.cloudflare.com": true,
-    "ollama.com": true,
-    "huggingface.co": true,
-    "livekit.io": true,
     "supabase.com": true,
+    "ollama.com": true,
     "qdrant.tech": true,
-    "neon.com": true,
-    "education.github.com": true,
+    "openrouter.ai": true,
+    "livekit.io": true,
     "jetbrains.com": true,
-    "azure.microsoft.com": true,
+    "neon.com": true,
     "aws.amazon.com": true,
-    "microsoft.com": true,
-    "nvidia.com": true,
-    "deeplearning.ai": false,
+    "huggingface.co": true,
+    "azure.microsoft.com": true,
     "course.fast.ai": false,
-    "kaggle.com": true
+    "deeplearning.ai": false,
+    "nvidia.com": true,
+    "microsoft.com": true,
+    "education.github.com": true,
+    "kaggle.com": true,
+    "docs.worklittle.com": true,
+    "ipdatum.com": false,
+    "kardinal.ai": true,
+    "context.dev": true,
+    "planvortex.com": true,
+    "12hpy.com": true,
+    "thenetworktools.com": false,
+    "buildpulse.io": false,
+    "uptimeify.io": true,
+    "searchvitals.com": false,
+    "pingaroo.dev": false,
+    "ravion.com": false,
+    "qrdx.dev": false
   },
   "sources": {
-    "free_for_dev": "ok (89b906c (1364 entries) -> today (1384), since 2026-11-10)",
+    "free_for_dev": "ok (c63f61c (1366 entries) -> today (1400), since 2026-11-17)",
     "hacker_news": "ok",
     "news": "ok",
     "links": "ok"
