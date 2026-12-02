@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:28:44.326Z",
+  "generated_at": "2026-12-02T21:54:08.054Z",
   "window_days": 14,
   "free_tiers": [
     {
@@ -94,13 +94,6 @@
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
     {
-      "name": "Kardinal",
-      "url": "https://kardinal.ai/",
-      "line": "Route optimization API for delivery and field service fleets: multi-vehicle routing with… Free tier includes 1,000 stops that never expire, no credit card required.",
-      "category": "APIs & data",
-      "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
-    },
-    {
       "name": "PlanVortex",
       "url": "https://planvortex.com",
       "line": "Publishing API: Post, schedule, read comments or DMs in all your social networks… Free forever for 2 connected accounts, unlimited posts and users and API access, no…",
@@ -122,25 +115,11 @@
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
     {
-      "name": "v0",
-      "url": "https://v0.app/",
-      "line": "Created by Vercel, v0 generates copy-and-paste friendly React code using shadcn/ui and… The free plan includes 7 messages per day, Design Mode and GitHub sync.",
-      "category": "AI & ML",
-      "via": "https://github.com/ripienaar/free-for-dev#code-generation"
-    },
-    {
       "name": "BuildPulse",
       "url": "https://buildpulse.io/products/runners",
       "line": "Faster runners for GitHub Actions, CircleCI and Semaphore. 3,000 free minutes every month, no credit card required.",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#ci-and-cd"
-    },
-    {
-      "name": "Better Stack Logs",
-      "url": "https://betterstack.com/log-management",
-      "line": "ClickHouse-based SQL-compatible log management. The free plan includes 3 GB of logs retained for three days.",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#log-management"
     },
     {
       "name": "12happy",
@@ -150,9 +129,9 @@
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
     {
-      "name": "Uptimeify",
-      "url": "https://uptimeify.io/status-pages",
-      "line": "Permament free status pages including custom domain, subscribers (mail, slack, teams, webhook and rss) and maintenance with postmortems. Fully hosted inside the EU.",
+      "name": "Checkmeup",
+      "url": "https://checkmeup.net",
+      "line": "Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no card.",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
@@ -206,37 +185,9 @@
       "via": "https://github.com/ripienaar/free-for-dev#email"
     },
     {
-      "name": "Respan",
-      "url": "https://www.respan.ai/",
-      "line": "LLM observability and gateway with one format for 200+ models. The free plan includes 100,000 logs, 1,000 scores, five datasets, two evaluators and ten prompts per…",
-      "category": "AI & ML",
-      "via": "https://github.com/ripienaar/free-for-dev#generative-ai"
-    },
-    {
-      "name": "Ravion",
-      "url": "https://www.ravion.com/",
-      "line": "Deploy web services, databases, and more on your own AWS account with a Git push style… The Individuals plan is free for one user with up to 50 modules, 2,000 pipeline…",
-      "category": "Cloud & hosting",
-      "via": "https://github.com/ripienaar/free-for-dev#paas"
-    },
-    {
       "name": "file.cafe",
       "url": "https://file.cafe/",
       "line": "Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or…",
-      "category": "Databases & storage",
-      "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
-    },
-    {
-      "name": "QRdx",
-      "url": "https://qrdx.dev",
-      "line": "Free Open-source QR code generator, plus an image API that needs no key (SVG, PNG, WebP or EPS). Free: unlimited static QR codes with no account, the image API up to 300…",
-      "category": "Databases & storage",
-      "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
-    },
-    {
-      "name": "Tigris",
-      "url": "https://www.tigrisdata.com/",
-      "line": "S3-compatible object storage with no egress fees. The free tier includes 5 GB of storage, 10,000 write requests and 100,000 read requests per month, with no card…",
       "category": "Databases & storage",
       "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
     }
@@ -246,8 +197,15 @@
       "title": "Device, a free open-source DAW for Mac, Windows and Linux",
       "url": "https://devicedaw.github.io/",
       "discussion": "https://news.ycombinator.com/item?id=50704595",
-      "points": 185,
+      "points": 205,
       "date": "2026-11-30"
+    },
+    {
+      "title": "GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "discussion": "https://news.ycombinator.com/item?id=50715415",
+      "points": 65,
+      "date": "2026-12-01"
     }
   ],
   "in_the_news": [
@@ -265,81 +223,75 @@
     }
   ],
   "link_check": {
-    "checked_at": "2026-12-01",
+    "checked_at": "2026-12-02",
     "results": {
+      "https://huggingface.co/pricing": "ok",
       "https://developers.cloudflare.com/workers-ai/platform/pricing/": "ok",
       "https://developers.cloudflare.com/workers/platform/pricing/": "ok",
-      "https://huggingface.co/pricing": "ok",
       "https://console.groq.com/docs/rate-limits": "ok",
       "https://ollama.com": "ok",
       "https://supabase.com/pricing": "ok",
-      "https://cloud.google.com/startup": "ok",
-      "https://neon.com/pricing": "ok",
-      "https://www.jetbrains.com/academy/student-pack/": "ok",
-      "https://huggingface.co/learn": "ok",
       "https://qdrant.tech/pricing/": "ok",
+      "https://www.jetbrains.com/academy/student-pack/": "ok",
+      "https://neon.com/pricing": "ok",
+      "https://cloud.google.com/startup": "ok",
       "https://www.deeplearning.ai/courses/": "ok",
+      "https://huggingface.co/learn": "ok",
       "https://www.nvidia.com/en-us/startups/": "ok",
-      "https://ai.google.dev/gemini-api/docs/pricing": "ok",
-      "https://azure.microsoft.com/en-us/free/students": "ok",
-      "https://www.kaggle.com/learn": "ok",
-      "https://www.microsoft.com/en-us/startups": "ok",
-      "https://aws.amazon.com/startups/credits": "ok",
       "https://livekit.io/pricing": "ok",
-      "https://course.fast.ai": "ok",
+      "https://www.kaggle.com/learn": "ok",
+      "https://aws.amazon.com/startups/credits": "ok",
       "https://openrouter.ai/docs/api/reference/limits": "ok",
+      "https://course.fast.ai": "ok",
+      "https://www.microsoft.com/en-us/startups": "ok",
+      "https://azure.microsoft.com/en-us/free/students": "ok",
+      "https://ai.google.dev/gemini-api/docs/pricing": "ok",
       "https://education.github.com/pack": "ok"
     }
   },
   "icons": {
+    "context.dev": true,
     "cloud.google.com": true,
-    "v0.app": true,
-    "betterstack.com": true,
-    "sharpskill.dev": true,
-    "tradingcalendars.com": true,
-    "mailpassed.com": true,
-    "serversmtp.com": true,
-    "respan.ai": true,
     "tcm-sec.com": true,
+    "serversmtp.com": true,
+    "mailpassed.com": true,
     "file.cafe": true,
-    "marktechpost.com": true,
-    "console.groq.com": true,
-    "ai.google.dev": true,
     "devicedaw.github.io": false,
-    "tigrisdata.com": true,
+    "checkmeup.net": false,
+    "marktechpost.com": true,
+    "ai.google.dev": true,
+    "console.groq.com": true,
+    "openrouter.ai": true,
     "developers.cloudflare.com": true,
     "supabase.com": true,
     "ollama.com": true,
     "qdrant.tech": true,
-    "openrouter.ai": true,
-    "livekit.io": true,
-    "jetbrains.com": true,
     "neon.com": true,
-    "aws.amazon.com": true,
-    "huggingface.co": true,
     "azure.microsoft.com": true,
-    "course.fast.ai": false,
-    "deeplearning.ai": false,
+    "aws.amazon.com": true,
+    "gomodel.enterpilot.io": false,
+    "education.github.com": true,
     "nvidia.com": true,
     "microsoft.com": true,
-    "education.github.com": true,
+    "jetbrains.com": true,
+    "deeplearning.ai": false,
+    "huggingface.co": true,
     "kaggle.com": true,
-    "docs.worklittle.com": true,
-    "ipdatum.com": false,
-    "kardinal.ai": true,
-    "context.dev": true,
-    "planvortex.com": true,
+    "course.fast.ai": false,
+    "buildpulse.io": true,
+    "sharpskill.dev": true,
+    "pingaroo.dev": true,
+    "thenetworktools.com": true,
     "12hpy.com": true,
-    "thenetworktools.com": false,
-    "buildpulse.io": false,
-    "uptimeify.io": true,
+    "ipdatum.com": false,
+    "docs.worklittle.com": false,
+    "planvortex.com": false,
+    "tradingcalendars.com": false,
     "searchvitals.com": false,
-    "pingaroo.dev": false,
-    "ravion.com": false,
-    "qrdx.dev": false
+    "livekit.io": false
   },
   "sources": {
-    "free_for_dev": "ok (c63f61c (1366 entries) -> today (1400), since 2026-11-17)",
+    "free_for_dev": "ok (cc7c834 (1370 entries) -> today (1402), since 2026-11-18)",
     "hacker_news": "ok",
     "news": "ok",
     "links": "ok"
