@@ -68,6 +68,18 @@ const KEEP = { ask: 6, fit: 14, build: 7, story: 4, learn: 5 };
 // Cards every mode should see, so the basics are never missing
 const ALWAYS = { ask: ["now"], fit: ["now", "skills", "learning", "availability", "education", "private-work"], build: ["approach"], story: [], learn: [] };
 
+// Questions whose words don't name the cards that answer them
+function intentCards(query) {
+    const t = query.toLowerCase();
+    const ids = [];
+    // "what do you run on?", "how were you built?": about Axon itself, not Isuru
+    if (/\b(you|your|axon)\b/.test(t) && /\b(run|running|built|made|powered|model|models|stack|work|how do you|what are you)\b/.test(t)) ids.push("story-axon");
+    // "what's the best thing he built?": his shipped flagship work
+    if (/\b(best|favou?rite|proudest|proud of|most impressive|biggest|flagship|top) (thing|project|work|build|system)s?\b|\b(best|top) (thing|projects?) he/.test(t))
+        ids.push("story-voice", "story-fraud", "story-exam", "story-payments");
+    return ids;
+}
+
 /**
  * @param {string} query the visitor's message (plus the previous one, for follow-ups)
  * @param {Mode} mode
@@ -83,7 +95,7 @@ export function pickCards(query, mode) {
     // once (a "nice to have" line scores low next to the main stack), so fit keeps weaker matches.
     const floor = mode === "fit" ? 0.06 : 0.22;
     const picked = ranked.filter((r) => r.s >= best * floor).slice(0, KEEP[mode]).map((r) => r.card);
-    for (const id of ALWAYS[mode]) {
+    for (const id of [...ALWAYS[mode], ...intentCards(query)]) {
         if (!picked.some((c) => c.id === id)) picked.push(CARDS.find((c) => c.id === id));
     }
     // A question that matched nothing still gets the basics, so Axon can say what it does know

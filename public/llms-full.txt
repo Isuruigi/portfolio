@@ -56,7 +56,7 @@ Custom models trained on a company's data, for example churn prediction or fraud
 
 ## Education and recognition
 
-Final-year BSc (Hons) in IT & Management at the University of Colombo, specialising in Artificial Intelligence, Machine Learning and Data Science (May 2023 to May 2027). He also studies the Bachelor of Information Technology (BIT) at the University of Colombo School of Computing (October 2023 to October 2026).
+He is in the final year of a BSc (Hons) in IT & Management at the University of Colombo, specialising in Artificial Intelligence, Machine Learning and Data Science (May 2023 to May 2027). He also studies the Bachelor of Information Technology (BIT) at the University of Colombo School of Computing (October 2023 to October 2026).
 
 Top 3 of 290 participants in Zuu Crew AI's 13-week 'Build Production-Ready Machine Learning Systems' programme (September to December 2025), where he built ML pipelines with MLflow tracking, PySpark and Airflow data workflows, Kafka streaming predictions, and deployed systems with monitoring and CI/CD. He holds 28 certifications, including Oracle Cloud Infrastructure 2025 AI Foundations Associate, Databricks Generative AI Fundamentals and AI Agent Fundamentals, Qdrant Essentials, Microsoft's AI Agent Fundamentals with Azure AI Foundry, and Astronomer's Apache Airflow 3 certification.
 
