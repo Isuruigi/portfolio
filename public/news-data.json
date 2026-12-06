@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:14:33.444Z",
+ "generated_at": "2026-12-06T07:59:32.278Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,8 +16,194 @@
  ],
  "days": [
   {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "headline": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+     "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases…",
+     "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-06T04:15:25.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+     "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-05T22:46:47.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+     "published": "2026-12-05T20:22:40.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": [
+      {
+       "source": "The Verge",
+       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+     "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own…",
+     "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
+     "published": "2026-12-05T20:04:56.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+     "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per…",
+     "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
+     "published": "2026-12-05T20:00:14.000Z",
+     "topics": [
+      "Agents",
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+     "published": "2026-12-05T18:51:03.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": [
+      {
+       "source": "The Decoder",
+       "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
+      }
+     ]
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "items": [
+    {
+     "headline": "Jensen Huang does not recall",
+     "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+     "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+     "published": "2026-12-05T16:45:11.000Z",
+     "topics": [
+      "Infra & MLOps",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+     "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI…",
+     "link": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png",
+     "published": "2026-12-05T16:07:52.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+     "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company…",
+     "link": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png",
+     "published": "2026-12-05T15:36:48.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+     "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The…",
+     "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-05T15:18:20.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical…",
+     "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-05T15:00:00.000Z",
+     "topics": [
+      "Robotics",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+     "summary": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article…",
+     "link": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png",
+     "published": "2026-12-05T13:32:45.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
+     "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+     "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+     "published": "2026-12-05T13:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-05T09:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
     {
      "headline": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
@@ -44,18 +230,6 @@
      "also": []
     },
     {
-     "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-     "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-     "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
-     "published": "2026-12-04T22:07:35.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
      "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
      "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
      "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
@@ -77,32 +251,6 @@
      "published": "2026-12-04T19:48:39.000Z",
      "topics": [
       "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-     "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is…",
-     "link": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/wireframe_robot_dollar.png",
-     "published": "2026-12-04T19:11:44.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
-     "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there…",
-     "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-04T18:45:03.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business",
-      "Policy & safety"
      ],
      "also": []
     }
@@ -242,7 +390,7 @@
      "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases…",
      "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-5-scaled.png",
      "published": "2026-12-04T10:50:28.000Z",
      "topics": [
       "Models",
@@ -304,19 +452,6 @@
      "also": []
     },
     {
-     "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
-     "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-     "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-7.25.15-AM-1.png?resize=1200,715",
-     "published": "2026-12-03T17:36:34.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": []
-    },
-    {
      "headline": "LinkedIn still has a ton of AI posts",
      "summary": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy…",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
@@ -372,7 +507,7 @@
      "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
      "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-3-scaled.png",
      "published": "2026-12-03T16:11:33.000Z",
      "topics": [
       "Infra & MLOps"
@@ -388,6 +523,19 @@
      "published": "2026-12-03T15:55:32.000Z",
      "topics": [
       "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+     "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+     "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-senate-banking-committee.png?resize=1200,672",
+     "published": "2026-12-03T15:48:02.000Z",
+     "topics": [
+      "Infra & MLOps",
+      "Business"
      ],
      "also": []
     },
@@ -535,7 +683,7 @@
      "summary": "The cheapest AWS alternatives in December 2026 are DigitalOcean, Akamai Cloud, Vultr, Oracle Cloud and OVHcloud for servers. For storage, use Cloudflare R2 and Backblaze B2. For GPUs, use RunPod and Lambda. You can check Live GPU pricing…",
      "link": "https://www.marktechpost.com/2026/12/02/cheaper-aws-alternatives/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8989-4-scaled.png",
      "published": "2026-12-02T14:24:20.000Z",
      "topics": [
       "Infra & MLOps"
@@ -560,7 +708,7 @@
      "summary": "Alibaba’s Qwen team has released Qwen-Audio-3.1-Live, a full-duplex speech model for live calls and task work. Qwen-Audio-3.1-Live is a hosted voice service that listens, speaks and hands work to a backend model at once. According to the…",
      "link": "https://www.marktechpost.com/2026/12/02/alibaba-qwen-audio-3-1-live-full-duplex-speech-model/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8989-3-scaled.png",
      "published": "2026-12-02T13:42:13.000Z",
      "topics": [
       "Voice AI",
@@ -874,47 +1022,6 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-11-29",
-   "items": [
-    {
-     "headline": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-     "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-     "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
-     "published": "2026-11-29T15:36:00.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
-     "summary": "LlamaIndex released OCRia-nano-1, an 8.1M-parameter open-weights OCR model that runs inside LiteParse on CPU. It reads text, rebuilds tables and recovers layout, scoring 59.2 on ParseBench-2 at 426 ms per page. The post LlamaIndex Releases…",
-     "link": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
-     "source": "MarkTechPost",
-     "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/25b6.png",
-     "published": "2026-11-29T05:22:39.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic denies that Claude is ‘trained to sabotage work’",
-     "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-     "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
-     "published": "2026-11-28T20:45:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
@@ -922,7 +1029,7 @@
    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
    "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false…",
    "link": "https://huggingface.co/papers/2612.06137",
-   "upvotes": 32,
+   "upvotes": 37,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06137.png",
    "published": "2026-12-04T00:00:00.000Z"
   },
@@ -930,8 +1037,16 @@
    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
    "summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
    "link": "https://huggingface.co/papers/2612.06310",
-   "upvotes": 28,
+   "upvotes": 34,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
+   "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state…",
+   "link": "https://huggingface.co/papers/2612.05986",
+   "upvotes": 23,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05986.png",
    "published": "2026-12-04T00:00:00.000Z"
   },
   {
@@ -943,47 +1058,47 @@
    "published": "2026-12-04T00:00:00.000Z"
   },
   {
-   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state…",
-   "link": "https://huggingface.co/papers/2612.05986",
-   "upvotes": 21,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05986.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
    "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive…",
    "link": "https://huggingface.co/papers/2612.05501",
-   "upvotes": 13,
+   "upvotes": 15,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05501.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-   "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any…",
-   "link": "https://huggingface.co/papers/2611.41408",
-   "upvotes": 12,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41408.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "title": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
-   "summary": "We introduce Lumine 2, an open generalist agent that completes full-length modern AAA games in real time and generalizes across seen and unseen worlds. Operating directly from raw pixels to keyboard and mouse actions…",
-   "link": "https://huggingface.co/papers/2612.02332",
-   "upvotes": 12,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02332.png",
    "published": "2026-12-04T00:00:00.000Z"
   },
   {
    "title": "Probabilistic Transformers for Generative Models",
    "summary": "Probabilistic Transformers model each token as a Gaussian and propagate token-level uncertainty through pretrained Transformer blocks, enabling controlled visual generation and improving results.",
    "link": "https://huggingface.co/papers/2612.05810",
-   "upvotes": 11,
+   "upvotes": 13,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05810.png",
+   "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+   "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any…",
+   "link": "https://huggingface.co/papers/2611.41408",
+   "upvotes": 13,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41408.png",
+   "published": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps…",
+   "link": "https://huggingface.co/papers/2612.06318",
+   "upvotes": 12,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06318.png",
    "published": "2026-12-04T00:00:00.000Z"
   }
  ],
  "releases": [
+  {
+   "repo": "ollama/ollama",
+   "tag": "v0.40.22-rc0",
+   "name": "v0.40.22",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+   "published": "2026-12-05T16:41:42Z",
+   "prerelease": true
+  },
   {
    "repo": "pipecat-ai/pipecat",
    "tag": "v1.18.0",
@@ -1007,14 +1122,6 @@
    "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
    "published": "2026-12-04T03:46:21Z",
    "prerelease": true
-  },
-  {
-   "repo": "ollama/ollama",
-   "tag": "v0.40.21",
-   "name": "v0.40.21",
-   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
-   "published": "2026-12-04T03:20:31Z",
-   "prerelease": false
   },
   {
    "repo": "huggingface/transformers",
