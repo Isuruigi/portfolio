@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T07:59:32.278Z",
+ "generated_at": "2026-12-07T08:46:56.619Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,8 +16,138 @@
  ],
  "days": [
   {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+     "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+     "published": "2026-12-06T21:42:49.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+     "summary": "This was probably inevitable.",
+     "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
+     "published": "2026-12-06T21:03:40.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+     "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+     "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+     "published": "2026-12-06T20:29:22.000Z",
+     "topics": [
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Apple could build an App Store for AI agents",
+     "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-06T19:11:59.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "items": [
+    {
+     "headline": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+     "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good…",
+     "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/radiology_beats_AI.png",
+     "published": "2026-12-06T17:34:57.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+     "published": "2026-12-06T16:32:36.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": [
+      {
+       "source": "The Decoder",
+       "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+      }
+     ]
+    },
+    {
+     "headline": "YouTube is demonetizing AI music",
+     "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-06T16:21:15.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Less news coverage pushed Claude users to seek more voting guidance",
+     "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude…",
+     "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png",
+     "published": "2026-12-06T14:01:43.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+     "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand…",
+     "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png",
+     "published": "2026-12-06T13:00:23.000Z",
+     "topics": [
+      "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+     "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+     "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+     "published": "2026-12-06T12:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
     {
      "headline": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
      "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases…",
@@ -60,31 +190,6 @@
      ]
     },
     {
-     "headline": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-     "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own…",
-     "link": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png",
-     "published": "2026-12-05T20:04:56.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
-     "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per…",
-     "link": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg",
-     "published": "2026-12-05T20:00:14.000Z",
-     "topics": [
-      "Agents",
-      "Models"
-     ],
-     "also": []
-    },
-    {
      "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
@@ -94,12 +199,7 @@
      "topics": [
       "Industry"
      ],
-     "also": [
-      {
-       "source": "The Decoder",
-       "link": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/"
-      }
-     ]
+     "also": []
     }
    ]
   },
@@ -869,225 +969,72 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-11-30",
-   "items": [
-    {
-     "headline": "AI has helped crack the No. 1 problem in math. What now?",
-     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the…",
-     "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/math-wn2.jpg?resize=1200,600",
-     "published": "2026-11-30T18:19:07.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-     "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-     "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b0dab1b632dff09d99e1d26/master/pass/113026-Abtrophic.jpg",
-     "published": "2026-11-30T18:02:03.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-     "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-     "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg",
-     "published": "2026-11-30T17:22:08.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "New AI-driven chemistry discovery points the way to ‘alien science’",
-     "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-     "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2288910327.jpeg?resize=1200,800",
-     "published": "2026-11-30T17:00:00.000Z",
-     "topics": [
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "How agents are reshaping software engineering",
-     "summary": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-     "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp",
-     "published": "2026-11-30T17:00:00.000Z",
-     "topics": [
-      "Agents",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google backtracks on controversial AI training policy",
-     "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-     "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-     "published": "2026-11-30T16:44:41.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Here’s what you need to know about AI’s potential threat to encryption",
-     "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a…",
-     "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/encryption.jpg?resize=1200,600",
-     "published": "2026-11-30T16:40:30.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Nvidia tightens chip controls with new hires and tracking requirements",
-     "summary": "\"We look forward to working with Congress and the Administration to combat smuggling and diversion,\" the company said.",
-     "link": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
-     "published": "2026-11-30T16:15:45.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
-     "summary": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the…",
-     "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-30T15:15:41.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
-     "summary": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-30T15:10:04.000Z",
-     "topics": [
-      "Business",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-     "summary": "",
-     "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
-     "published": "2026-11-30T15:10:01.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
-     "summary": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-30T15:03:11.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-   "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false…",
-   "link": "https://huggingface.co/papers/2612.06137",
-   "upvotes": 37,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06137.png",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues…",
+   "link": "https://huggingface.co/papers/2612.04464",
+   "upvotes": 49,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04464.png",
+   "published": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+   "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by…",
+   "link": "https://huggingface.co/papers/2612.07395",
+   "upvotes": 32,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07395.png",
+   "published": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints…",
+   "link": "https://huggingface.co/papers/2612.07890",
+   "upvotes": 31,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07890.png",
+   "published": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+   "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and…",
+   "link": "https://huggingface.co/papers/2611.35062",
+   "upvotes": 27,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35062.png",
+   "published": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+   "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce…",
+   "link": "https://huggingface.co/papers/2612.04936",
+   "upvotes": 25,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04936.png",
    "published": "2026-12-04T00:00:00.000Z"
   },
   {
-   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-   "summary": "A training-free role-aware acceleration framework reduces computation for video editing by separately optimizing source and target token processing, improving quality-compute trade-offs up to 10x FLOPs reduction.",
-   "link": "https://huggingface.co/papers/2612.06310",
-   "upvotes": 34,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06310.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-   "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state…",
-   "link": "https://huggingface.co/papers/2612.05986",
+   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+   "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon…",
+   "link": "https://huggingface.co/papers/2612.07628",
    "upvotes": 23,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05986.png",
-   "published": "2026-12-04T00:00:00.000Z"
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07628.png",
+   "published": "2026-12-07T00:00:00.000Z"
   },
   {
-   "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-   "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as…",
-   "link": "https://huggingface.co/papers/2611.40817",
+   "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+   "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and…",
+   "link": "https://huggingface.co/papers/2612.03822",
+   "upvotes": 23,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03822.png",
+   "published": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+   "summary": "EasySwitch decouples persistent reference storage from content-dependent reference use to improve reference fidelity, avatar similarity, and visual quality in streaming avatar generation with switching and revisiting.",
+   "link": "https://huggingface.co/papers/2612.05000",
    "upvotes": 21,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.40817.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
-   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive…",
-   "link": "https://huggingface.co/papers/2612.05501",
-   "upvotes": 15,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05501.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "title": "Probabilistic Transformers for Generative Models",
-   "summary": "Probabilistic Transformers model each token as a Gaussian and propagate token-level uncertainty through pretrained Transformer blocks, enabling controlled visual generation and improving results.",
-   "link": "https://huggingface.co/papers/2612.05810",
-   "upvotes": 13,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05810.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-   "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any…",
-   "link": "https://huggingface.co/papers/2611.41408",
-   "upvotes": 13,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.41408.png",
-   "published": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps…",
-   "link": "https://huggingface.co/papers/2612.06318",
-   "upvotes": 12,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06318.png",
-   "published": "2026-12-04T00:00:00.000Z"
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05000.png",
+   "published": "2026-12-07T00:00:00.000Z"
   }
  ],
  "releases": [
