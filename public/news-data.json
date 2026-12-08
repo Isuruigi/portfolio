@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T08:46:56.619Z",
+ "generated_at": "2026-12-08T11:08:23.216Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,53 +16,262 @@
  ],
  "days": [
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "items": [
     {
-     "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-     "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
-     "published": "2026-12-06T21:42:49.000Z",
+     "headline": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+     "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+     "published": "2026-12-08T08:53:06.000Z",
      "topics": [
-      "Business"
+      "Research",
+      "Policy & safety"
      ],
      "also": []
     },
     {
-     "headline": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-     "summary": "This was probably inevitable.",
-     "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+     "headline": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+     "summary": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won't explain how it measures creativity appeared first on The Decoder .",
+     "link": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/08/suno_ai_logo.png",
+     "published": "2026-12-08T08:52:05.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": [
+      {
+       "source": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      }
+     ]
+    },
+    {
+     "headline": "Post-quantum SSH on the Hub",
+     "summary": "",
+     "link": "https://huggingface.co/blog/ssh-post-quantum",
+     "source": "Hugging Face",
+     "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+     "published": "2026-12-08T00:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Instinct and DoorDash team up for agent-led deliveries",
+     "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+     "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/bowen-yang-jensen-huang.jpg?resize=1200,645",
-     "published": "2026-12-06T21:03:40.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2022/08/GettyImages-1232015093.jpg?resize=1200,800",
+     "published": "2026-12-07T23:21:34.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+     "link": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+     "published": "2026-12-07T21:23:35.000Z",
+     "topics": [
+      "Infra & MLOps",
+      "Business",
+      "Policy & safety",
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Sans AI font turns scraped web text into gibberish for AI bots",
+     "summary": "Australia's RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool…",
+     "link": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/san_ai_title.png",
+     "published": "2026-12-07T20:39:38.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+     "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+     "link": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Saronic_Corsair-1152x648.jpg",
+     "published": "2026-12-07T19:02:43.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+     "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray & Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had…",
+     "link": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_workers-1-scaled.png",
+     "published": "2026-12-07T18:36:06.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly…",
+     "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "source": "MIT Technology Review",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+     "published": "2026-12-07T18:28:21.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-07T18:26:12.000Z",
+     "topics": [
+      "Agents",
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
+     "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+     "published": "2026-12-07T18:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+     "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+     "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
+     "published": "2026-12-07T17:52:54.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+     "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents…",
+     "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png",
+     "published": "2026-12-07T16:09:36.000Z",
+     "topics": [
+      "Business",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Ars Live: How to make sure AI benefits society",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+     "published": "2026-12-07T16:00:39.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+     "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+     "published": "2026-12-07T15:47:33.000Z",
      "topics": [
       "Policy & safety"
      ],
      "also": []
     },
     {
-     "headline": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-     "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-     "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
-     "published": "2026-12-06T20:29:22.000Z",
+     "headline": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+     "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of…",
+     "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-Emaar-scaled.jpg",
+     "published": "2026-12-07T15:37:59.000Z",
      "topics": [
-      "Infra & MLOps"
+      "Agents",
+      "Policy & safety"
      ],
      "also": []
     },
     {
-     "headline": "Apple could build an App Store for AI agents",
-     "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-06T19:11:59.000Z",
+     "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
+     "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+     "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+     "published": "2026-12-07T14:27:44.000Z",
      "topics": [
-      "Agents"
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
+     "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+     "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
+     "published": "2026-12-07T14:09:15.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Cohere updates its open source transcription model, launches a nano version",
+     "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+     "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800",
+     "published": "2026-12-07T14:00:00.000Z",
+     "topics": [
+      "Voice AI"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Welcome to the age of AI paranoia",
+     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-07T12:30:00.000Z",
+     "topics": [
+      "Industry"
      ],
      "also": []
     }
@@ -85,7 +294,7 @@
     },
     {
      "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
      "source": "TechCrunch",
      "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
@@ -93,12 +302,7 @@
      "topics": [
       "Business"
      ],
-     "also": [
-      {
-       "source": "The Decoder",
-       "link": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
-      }
-     ]
+     "also": []
     },
     {
      "headline": "YouTube is demonetizing AI music",
@@ -343,14 +547,16 @@
      "also": []
     },
     {
-     "headline": "Ars Live: How to make sure AI benefits society",
-     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
-     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-     "published": "2026-12-04T19:48:39.000Z",
+     "headline": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there…",
+     "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-04T18:45:03.000Z",
      "topics": [
-      "Industry"
+      "Infra & MLOps",
+      "Business",
+      "Policy & safety"
      ],
      "also": []
     }
@@ -818,226 +1024,115 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-01",
-   "items": [
-    {
-     "headline": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-     "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
-     "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/ai-exhaust.png?resize=1200,600",
-     "published": "2026-12-01T17:45:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Muse Charm launches this week, and it’s going on sale today",
-     "summary": "Meta has revealed that its Muse Charm AI gadget costs $299 and that you can order one right now by asking your Muse AI agent. It will launch in Meta's stores on Thursday, according to Bloomberg. The Muse Charm is a tiny gadget with a screen…",
-     "link": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lcimg-3879511d-dd3d-430c-8072-616e2dfb3484.jpeg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-01T17:34:13.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-     "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-     "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1384240404.jpg?resize=1200,798",
-     "published": "2026-12-01T17:15:52.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
-     "summary": "",
-     "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-     "source": "Google DeepMind",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
-     "published": "2026-12-01T17:01:46.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
-     "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-     "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-     "source": "Google DeepMind",
-     "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
-     "published": "2026-12-01T16:58:29.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI and AWS expand partnership at re:Invent",
-     "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-     "link": "https://openai.com/index/openai-aws-reinvent-2026",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-12-01T16:30:00.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
-     "summary": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral…",
-     "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
-     "source": "MarkTechPost",
-     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-111oo-scaled.png",
-     "published": "2026-12-01T16:09:13.000Z",
-     "topics": [
-      "Models",
-      "RAG & search"
-     ],
-     "also": []
-    },
-    {
-     "headline": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
-     "summary": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
-     "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg",
-     "published": "2026-12-01T16:08:37.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google expands its tools for publishers as search traffic dries up",
-     "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
-     "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800",
-     "published": "2026-12-01T16:01:24.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "GITEX GLOBAL turns Dubai into a rare venue where US tech giants, European providers, and Chinese rivals still overlap",
-     "summary": "GITEX GLOBAL runs December 7 through 11 in Dubai, bringing together more than 6,000 exhibitors and around 200,000 industry visitors. US giants like Microsoft and Nvidia will share floor space with China's Huawei and Chinese robotics…",
-     "link": "https://the-decoder.com/gitex-global-turns-dubai-into-a-rare-venue-where-us-tech-giants-european-providers-and-chinese-rivals-still-overlap/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-GLOBAL-show-floor.jpg",
-     "published": "2026-12-01T16:01:18.000Z",
-     "topics": [
-      "Robotics",
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-     "summary": "",
-     "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
-     "published": "2026-12-01T15:56:55.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-     "summary": "",
-     "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png",
-     "published": "2026-12-01T15:50:26.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-   "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues…",
-   "link": "https://huggingface.co/papers/2612.04464",
-   "upvotes": 49,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04464.png",
-   "published": "2026-12-07T00:00:00.000Z"
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
+   "link": "https://huggingface.co/papers/2612.11222",
+   "upvotes": 90,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11222.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-   "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by…",
-   "link": "https://huggingface.co/papers/2612.07395",
-   "upvotes": 32,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07395.png",
-   "published": "2026-12-07T00:00:00.000Z"
+   "title": "ManyUp: Multi-View Any Feature Upsampling",
+   "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch…",
+   "link": "https://huggingface.co/papers/2612.10935",
+   "upvotes": 36,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10935.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "CodeV: Taming Video Generation via Agentic Coding",
-   "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints…",
-   "link": "https://huggingface.co/papers/2612.07890",
-   "upvotes": 31,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07890.png",
-   "published": "2026-12-07T00:00:00.000Z"
+   "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+   "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer…",
+   "link": "https://huggingface.co/papers/2612.11007",
+   "upvotes": 30,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11007.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-   "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and…",
-   "link": "https://huggingface.co/papers/2611.35062",
-   "upvotes": 27,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.35062.png",
-   "published": "2026-12-07T00:00:00.000Z"
-  },
-  {
-   "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-   "summary": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce…",
-   "link": "https://huggingface.co/papers/2612.04936",
+   "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+   "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic…",
+   "link": "https://huggingface.co/papers/2612.02290",
    "upvotes": 25,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04936.png",
-   "published": "2026-12-04T00:00:00.000Z"
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02290.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-   "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon…",
-   "link": "https://huggingface.co/papers/2612.07628",
-   "upvotes": 23,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.07628.png",
-   "published": "2026-12-07T00:00:00.000Z"
+   "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+   "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries…",
+   "link": "https://huggingface.co/papers/2612.08340",
+   "upvotes": 24,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.08340.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
-   "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and…",
-   "link": "https://huggingface.co/papers/2612.03822",
-   "upvotes": 23,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03822.png",
-   "published": "2026-12-07T00:00:00.000Z"
-  },
-  {
-   "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
-   "summary": "EasySwitch decouples persistent reference storage from content-dependent reference use to improve reference fidelity, avatar similarity, and visual quality in streaming avatar generation with switching and revisiting.",
-   "link": "https://huggingface.co/papers/2612.05000",
+   "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+   "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by…",
+   "link": "https://huggingface.co/papers/2612.10531",
    "upvotes": 21,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05000.png",
-   "published": "2026-12-07T00:00:00.000Z"
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10531.png",
+   "published": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "title": "Unified Continuous Diffusion for Multimodal Modeling",
+   "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing…",
+   "link": "https://huggingface.co/papers/2612.06732",
+   "upvotes": 20,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06732.png",
+   "published": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "title": "Nanolize Code with Agents",
+   "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to…",
+   "link": "https://huggingface.co/papers/2612.10354",
+   "upvotes": 14,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10354.png",
+   "published": "2026-12-08T00:00:00.000Z"
   }
  ],
  "releases": [
+  {
+   "repo": "vllm-project/vllm",
+   "tag": "v0.35.0",
+   "name": "v0.35.0",
+   "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "published": "2026-12-08T11:07:57Z",
+   "prerelease": false
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "tag": "v2.1.339",
+   "name": "v2.1.339",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "published": "2026-12-07T21:23:46Z",
+   "prerelease": false
+  },
+  {
+   "repo": "openai/openai-agents-python",
+   "tag": "v1.0.0-alpha.5",
+   "name": "OpenAI Agents SDK v1.0.0-alpha.5",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+   "published": "2026-12-07T19:05:24Z",
+   "prerelease": true
+  },
+  {
+   "repo": "huggingface/transformers",
+   "tag": "v5.27.0",
+   "name": "Release v5.27.0",
+   "link": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "published": "2026-12-07T17:05:26Z",
+   "prerelease": false
+  },
+  {
+   "repo": "langchain-ai/langgraph",
+   "tag": "cli==0.5.0",
+   "name": "langgraph-cli==0.5.0",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+   "published": "2026-12-07T14:57:46Z",
+   "prerelease": false
+  },
   {
    "repo": "ollama/ollama",
    "tag": "v0.40.22-rc0",
@@ -1055,43 +1150,11 @@
    "prerelease": false
   },
   {
-   "repo": "anthropics/claude-code",
-   "tag": "v2.1.337",
-   "name": "v2.1.337",
-   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
-   "published": "2026-12-04T19:25:32Z",
-   "prerelease": false
-  },
-  {
-   "repo": "openai/openai-agents-python",
-   "tag": "v1.0.0-alpha.4",
-   "name": "OpenAI Agents SDK v1.0.0-alpha.4",
-   "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.4",
-   "published": "2026-12-04T03:46:21Z",
-   "prerelease": true
-  },
-  {
-   "repo": "huggingface/transformers",
-   "tag": "v5.26.0",
-   "name": "Release v5.26.0",
-   "link": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
-   "published": "2026-12-04T02:09:29Z",
-   "prerelease": false
-  },
-  {
    "repo": "livekit/agents",
    "tag": "livekit-agents@1.9.1",
    "name": "livekit-agents@1.9.1",
    "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.1",
    "published": "2026-12-02T18:37:13Z",
-   "prerelease": false
-  },
-  {
-   "repo": "langchain-ai/langgraph",
-   "tag": "1.2.25",
-   "name": "langgraph==1.2.25",
-   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
-   "published": "2026-12-01T15:43:20Z",
    "prerelease": false
   }
  ]
