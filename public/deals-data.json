@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:51:15.516Z",
+  "generated_at": "2026-12-10T14:45:12.119Z",
   "window_days": 14,
   "free_tiers": [
     {
@@ -24,9 +24,23 @@
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
     {
+      "name": "Onyxcine PDF API",
+      "url": "https://onyxcine.com/pdf",
+      "line": "Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required.",
+      "category": "APIs & data",
+      "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
+    },
+    {
       "name": "PlanVortex",
       "url": "https://planvortex.com",
       "line": "Publishing API: Post, schedule, read comments or DMs in all your social networks… Free forever for 2 connected accounts, unlimited posts and users and API access, no…",
+      "category": "APIs & data",
+      "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
+    },
+    {
+      "name": "Revecto",
+      "url": "https://revecto.dev",
+      "line": "HTML to PDF API. Includes 500 PDFs/month, 2 templates.",
       "category": "APIs & data",
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
@@ -43,13 +57,6 @@
       "line": "Jobs API and MCP server over 7.5M+ open job listings: search, job details, company… Free with no card required.",
       "category": "APIs & data",
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
-    },
-    {
-      "name": "BuildPulse",
-      "url": "https://buildpulse.io/products/runners",
-      "line": "Faster runners for GitHub Actions, CircleCI and Semaphore. 3,000 free minutes every month, no credit card required.",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#ci-and-cd"
     },
     {
       "name": "Emuly",
@@ -71,13 +78,6 @@
       "line": "Open-source Android SMS gateway. Free to send and receive up to 300 messages per month.",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#messaging-and-streaming"
-    },
-    {
-      "name": "12happy",
-      "url": "https://www.12hpy.com/",
-      "line": "Free uptime service monitoring with status page for your product. Apps for both iOS and Android, notifications via Slack, Telegram and E-mail. Various locations. Free…",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
     {
       "name": "Checkmeup",
@@ -106,13 +106,6 @@
       "line": "Website change monitoring: checks your pages on a schedule and shows what changed in the… Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days…",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
-    },
-    {
-      "name": "TCM Academy Free Tier",
-      "url": "https://tcm-sec.com/academy/tcm-academy-free-tier/",
-      "line": "Free, full six course tier with over 40 hours of training for IT beginners.",
-      "category": "Learning",
-      "via": "https://github.com/ripienaar/free-for-dev#education-and-career-development"
     },
     {
       "name": "FlatInbox",
@@ -148,23 +141,16 @@
       "line": "Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or…",
       "category": "Databases & storage",
       "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
+    },
+    {
+      "name": "Rixl",
+      "url": "https://rixl.com",
+      "line": "Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic… Free tier ($0/month) includes 50 GB video storage, 1 GB image storage, up to 3…",
+      "category": "Databases & storage",
+      "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
     }
   ],
   "hacker_news": [
-    {
-      "title": "Self-hosted Docker image registry. One container, two simple accounts",
-      "url": "https://github.com/dellarb/registreasy",
-      "discussion": "https://news.ycombinator.com/item?id=50740889",
-      "points": 52,
-      "date": "2026-12-03"
-    },
-    {
-      "title": "Platen Reader, a free and OSS EPUB Reader for iOS and Mac",
-      "url": "https://shahidhussain.com/projects/platen-reader/",
-      "discussion": "https://news.ycombinator.com/item?id=50729254",
-      "points": 49,
-      "date": "2026-12-02"
-    },
     {
       "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
       "url": "https://ctlogs.dev/",
@@ -175,6 +161,12 @@
   ],
   "in_the_news": [
     {
+      "headline": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+      "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+      "source": "MarkTechPost",
+      "date": "2026-12-10"
+    },
+    {
       "headline": "Expanding AI access for California’s public servants",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "source": "OpenAI",
@@ -182,81 +174,80 @@
     }
   ],
   "link_check": {
-    "checked_at": "2026-12-09",
+    "checked_at": "2026-12-10",
     "results": {
       "https://developers.cloudflare.com/workers-ai/platform/pricing/": "ok",
+      "https://developers.cloudflare.com/workers/platform/pricing/": "ok",
       "https://huggingface.co/pricing": "ok",
       "https://ollama.com": "ok",
-      "https://console.groq.com/docs/rate-limits": "ok",
       "https://supabase.com/pricing": "ok",
+      "https://console.groq.com/docs/rate-limits": "ok",
+      "https://www.jetbrains.com/academy/student-pack/": "ok",
       "https://qdrant.tech/pricing/": "ok",
       "https://neon.com/pricing": "ok",
-      "https://developers.cloudflare.com/workers/platform/pricing/": "ok",
       "https://cloud.google.com/startup": "ok",
       "https://huggingface.co/learn": "ok",
-      "https://www.nvidia.com/en-us/startups/": "ok",
       "https://www.deeplearning.ai/courses/": "ok",
       "https://www.kaggle.com/learn": "ok",
+      "https://www.nvidia.com/en-us/startups/": "ok",
       "https://course.fast.ai": "ok",
-      "https://www.microsoft.com/en-us/startups": "ok",
-      "https://livekit.io/pricing": "ok",
       "https://aws.amazon.com/startups/credits": "ok",
-      "https://www.jetbrains.com/academy/student-pack/": "ok",
-      "https://openrouter.ai/docs/api/reference/limits": "ok",
+      "https://livekit.io/pricing": "ok",
+      "https://www.microsoft.com/en-us/startups": "ok",
       "https://ai.google.dev/gemini-api/docs/pricing": "ok",
+      "https://openrouter.ai/docs/api/reference/limits": "ok",
       "https://azure.microsoft.com/en-us/free/students": "ok",
       "https://education.github.com/pack": "ok"
     }
   },
   "icons": {
     "crystalballmarkets.com": true,
-    "emuly.xyz": false,
-    "tcm-sec.com": true,
+    "docs.worklittle.com": true,
     "textbee.dev": true,
-    "github.com": true,
-    "shahidhussain.com": false,
+    "mailpassed.com": true,
     "file.cafe": true,
+    "marktechpost.com": true,
     "ai.google.dev": true,
     "openai.com": true,
-    "ctlogs.dev": true,
     "console.groq.com": true,
+    "developers.cloudflare.com": true,
     "openrouter.ai": true,
     "ollama.com": true,
-    "developers.cloudflare.com": true,
-    "docs.worklittle.com": true,
+    "ctlogs.dev": true,
     "huggingface.co": true,
-    "livekit.io": true,
-    "ipdatum.com": false,
     "supabase.com": true,
-    "education.github.com": true,
-    "neon.com": true,
-    "azure.microsoft.com": true,
-    "cloud.google.com": true,
-    "aws.amazon.com": true,
-    "microsoft.com": true,
-    "tradingcalendars.com": true,
-    "course.fast.ai": false,
-    "nvidia.com": true,
-    "deeplearning.ai": false,
-    "kaggle.com": true,
+    "livekit.io": true,
     "qdrant.tech": true,
-    "visualci.com": true,
-    "12hpy.com": true,
-    "mailpassed.com": true,
+    "neon.com": true,
+    "aws.amazon.com": true,
+    "cloud.google.com": true,
+    "azure.microsoft.com": true,
+    "microsoft.com": true,
+    "deeplearning.ai": false,
+    "nvidia.com": true,
     "jetbrains.com": true,
-    "flatinbox.com": true,
-    "assetfeed.com": true,
-    "viewmend.com": true,
-    "buildpulse.io": true,
-    "fasthook.io": false,
+    "rixl.com": true,
+    "course.fast.ai": false,
+    "education.github.com": true,
+    "kaggle.com": true,
+    "revecto.dev": false,
+    "tradingcalendars.com": true,
     "checkmeup.net": false,
-    "searchvitals.com": true,
+    "assetfeed.com": true,
     "planvortex.com": true,
-    "thenetworktools.com": true,
-    "solta.now": true
+    "solta.now": true,
+    "onyxcine.com": true,
+    "ipdatum.com": false,
+    "visualci.com": false,
+    "emuly.xyz": false,
+    "searchvitals.com": false,
+    "thenetworktools.com": false,
+    "flatinbox.com": false,
+    "viewmend.com": false,
+    "fasthook.io": false
   },
   "sources": {
-    "free_for_dev": "ok (68a81d2 (1385 entries) -> today (1414), since 2026-11-25)",
+    "free_for_dev": "ok (d3789e8 (1389 entries) -> today (1418), since 2026-11-26)",
     "hacker_news": "ok",
     "news": "ok",
     "links": "ok"
