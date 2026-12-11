@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:45:12.119Z",
+  "generated_at": "2026-12-11T15:35:12.561Z",
   "window_days": 14,
   "free_tiers": [
     {
@@ -13,13 +13,6 @@
       "name": "Crystal Ball Markets rates API",
       "url": "https://crystalballmarkets.com/markets/rates-api",
       "line": "Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute.",
-      "category": "APIs & data",
-      "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
-    },
-    {
-      "name": "IPDatum",
-      "url": "https://www.ipdatum.com",
-      "line": "IPv4/IPv6 geolocation, ASN, and 12-signal VPN/proxy/Tor/cloud/anycast classification API… Free tier includes 1,000 requests/day without signup or 50,000 requests/day…",
       "category": "APIs & data",
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
@@ -87,16 +80,16 @@
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
     {
-      "name": "SearchVitals",
-      "url": "https://searchvitals.com",
-      "line": "Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler… Free plan includes 5 uptime checks (10-minute interval) and free online audit tools.",
+      "name": "LogFunnel",
+      "url": "https://logfunnel.com",
+      "line": "Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert channel (Slack, Discord, Telegram or webhook), funnels…",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
     {
-      "name": "The Network Tools",
-      "url": "https://thenetworktools.com",
-      "line": "Automated domain and network infrastructure monitoring: scheduled DNS health, SSL… Free tier includes 3 monitored domains, webhooks, and 100 req/min API.",
+      "name": "SearchVitals",
+      "url": "https://searchvitals.com",
+      "line": "Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler… Free plan includes 5 uptime checks (10-minute interval) and free online audit tools.",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
@@ -150,104 +143,79 @@
       "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
     }
   ],
-  "hacker_news": [
-    {
-      "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-      "url": "https://ctlogs.dev/",
-      "discussion": "https://news.ycombinator.com/item?id=50754944",
-      "points": 41,
-      "date": "2026-12-04"
-    }
-  ],
-  "in_the_news": [
-    {
-      "headline": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
-      "url": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
-      "source": "MarkTechPost",
-      "date": "2026-12-10"
-    },
-    {
-      "headline": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "date": "2026-12-04"
-    }
-  ],
+  "hacker_news": [],
+  "in_the_news": [],
   "link_check": {
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-11",
     "results": {
+      "https://console.groq.com/docs/rate-limits": "ok",
       "https://developers.cloudflare.com/workers-ai/platform/pricing/": "ok",
       "https://developers.cloudflare.com/workers/platform/pricing/": "ok",
       "https://huggingface.co/pricing": "ok",
-      "https://ollama.com": "ok",
       "https://supabase.com/pricing": "ok",
-      "https://console.groq.com/docs/rate-limits": "ok",
-      "https://www.jetbrains.com/academy/student-pack/": "ok",
+      "https://ollama.com": "ok",
       "https://qdrant.tech/pricing/": "ok",
       "https://neon.com/pricing": "ok",
       "https://cloud.google.com/startup": "ok",
+      "https://www.jetbrains.com/academy/student-pack/": "ok",
       "https://huggingface.co/learn": "ok",
       "https://www.deeplearning.ai/courses/": "ok",
+      "https://www.microsoft.com/en-us/startups": "ok",
+      "https://livekit.io/pricing": "ok",
       "https://www.kaggle.com/learn": "ok",
       "https://www.nvidia.com/en-us/startups/": "ok",
-      "https://course.fast.ai": "ok",
-      "https://aws.amazon.com/startups/credits": "ok",
-      "https://livekit.io/pricing": "ok",
-      "https://www.microsoft.com/en-us/startups": "ok",
-      "https://ai.google.dev/gemini-api/docs/pricing": "ok",
-      "https://openrouter.ai/docs/api/reference/limits": "ok",
       "https://azure.microsoft.com/en-us/free/students": "ok",
+      "https://openrouter.ai/docs/api/reference/limits": "ok",
+      "https://ai.google.dev/gemini-api/docs/pricing": "ok",
+      "https://aws.amazon.com/startups/credits": "ok",
+      "https://course.fast.ai": "ok",
       "https://education.github.com/pack": "ok"
     }
   },
   "icons": {
     "crystalballmarkets.com": true,
-    "docs.worklittle.com": true,
     "textbee.dev": true,
+    "tradingcalendars.com": true,
     "mailpassed.com": true,
-    "file.cafe": true,
-    "marktechpost.com": true,
+    "flatinbox.com": true,
+    "solta.now": true,
+    "logfunnel.com": false,
     "ai.google.dev": true,
-    "openai.com": true,
     "console.groq.com": true,
-    "developers.cloudflare.com": true,
     "openrouter.ai": true,
+    "developers.cloudflare.com": true,
     "ollama.com": true,
-    "ctlogs.dev": true,
     "huggingface.co": true,
     "supabase.com": true,
     "livekit.io": true,
     "qdrant.tech": true,
     "neon.com": true,
-    "aws.amazon.com": true,
-    "cloud.google.com": true,
     "azure.microsoft.com": true,
     "microsoft.com": true,
+    "aws.amazon.com": true,
     "deeplearning.ai": false,
     "nvidia.com": true,
-    "jetbrains.com": true,
-    "rixl.com": true,
-    "course.fast.ai": false,
     "education.github.com": true,
+    "cloud.google.com": true,
+    "docs.worklittle.com": true,
+    "visualci.com": true,
+    "course.fast.ai": false,
     "kaggle.com": true,
-    "revecto.dev": false,
-    "tradingcalendars.com": true,
-    "checkmeup.net": false,
+    "jetbrains.com": true,
     "assetfeed.com": true,
-    "planvortex.com": true,
-    "solta.now": true,
+    "revecto.dev": false,
+    "checkmeup.net": false,
+    "rixl.com": true,
+    "file.cafe": true,
+    "fasthook.io": false,
+    "viewmend.com": true,
+    "searchvitals.com": true,
+    "planvortex.com": false,
     "onyxcine.com": true,
-    "ipdatum.com": false,
-    "visualci.com": false,
-    "emuly.xyz": false,
-    "searchvitals.com": false,
-    "thenetworktools.com": false,
-    "flatinbox.com": false,
-    "viewmend.com": false,
-    "fasthook.io": false
+    "emuly.xyz": false
   },
   "sources": {
-    "free_for_dev": "ok (d3789e8 (1389 entries) -> today (1418), since 2026-11-26)",
+    "free_for_dev": "ok (e1feb5e (1391 entries) -> today (1420), since 2026-11-27)",
     "hacker_news": "ok",
     "news": "ok",
     "links": "ok"
