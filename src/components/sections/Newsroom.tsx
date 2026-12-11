@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { ArrowUpRight, ChevronUp } from "lucide-react";
+import { picks, type Pick } from "@/lib/data/picks";
 
 // Built every morning by scripts/build-news.mjs
 interface Story {
@@ -33,12 +34,28 @@ interface NewsData {
     days: { date: string; items: Story[] }[];
     papers: Paper[];
     releases: Release[];
+    /** Practical write-ups from people who build with AI ("How people use AI") */
+    practice?: Omit<Story, "also">[];
 }
 
 const LATEST = "latest";
 const ALL = "All";
 const PAGE = 12;
-const TOPIC_ORDER = ["Voice AI", "Agents", "Models", "Infra & MLOps", "RAG & search", "Robotics", "Research", "Policy & safety", "Business", "Industry"];
+const TOPIC_ORDER = [
+    "Voice AI",
+    "Agents",
+    "Models",
+    "Infra & MLOps",
+    "RAG & search",
+    "AI at work",
+    "How-to",
+    "Careers & brand",
+    "Robotics",
+    "Research",
+    "Policy & safety",
+    "Business",
+    "Industry",
+];
 
 function ago(iso: string, now: number) {
     const mins = Math.max(1, Math.round((now - Date.parse(iso)) / 60000));
@@ -143,6 +160,68 @@ function StoryCard({ story, now }: { story: Story; now: number }) {
     );
 }
 
+const pickDate = (d: string) => new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${d}T12:00:00Z`));
+
+// My pick of the week: chosen and written by me (src/lib/data/picks.ts), so it reads as a person, not a feed
+function MyPick({ pick, earlier }: { pick: Pick; earlier: Pick[] }) {
+    return (
+        <div className="mt-12 rounded-3xl border border-ember/30 bg-ember/[0.04] p-6 lg:p-8">
+            <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-ember">
+                My pick · <time dateTime={pick.date}>{pickDate(pick.date)}</time>
+            </p>
+            <a
+                href={pick.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mt-3 block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ember"
+            >
+                <h3 className="text-pretty font-display text-[clamp(1.4rem,2.2vw,1.9rem)] font-light leading-[1.15] tracking-[-0.02em] transition-colors group-hover:text-ember">
+                    {pick.title}
+                    <ArrowUpRight className="ml-1.5 inline h-5 w-5 align-[-2px] text-ash" aria-hidden="true" />
+                </h3>
+                <p className="mt-1 text-sm text-ash">{pick.source}</p>
+            </a>
+            <p className="mt-5 max-w-[46rem] leading-relaxed">{pick.take}</p>
+            {pick.tryThis && (
+                <p className="mt-4 max-w-[46rem] text-sm leading-relaxed text-ash">
+                    <span className="font-medium text-ink">Try this: </span>
+                    {pick.tryThis}
+                </p>
+            )}
+            {earlier.length > 0 && (
+                <p className="mt-5 border-t border-fg/10 pt-4 text-sm text-ash">
+                    Earlier picks:{" "}
+                    {earlier.map((p, i) => (
+                        <span key={p.link}>
+                            {i > 0 && " · "}
+                            <a href={p.link} target="_blank" rel="noopener noreferrer" className="underline decoration-fg/20 underline-offset-4 hover:text-ember">
+                                {p.title}
+                            </a>
+                        </span>
+                    ))}
+                </p>
+            )}
+        </div>
+    );
+}
+
+// Practical write-ups from people who build with AI, under the day's news
+function PracticeRow({ items, now }: { items: Omit<Story, "also">[]; now: number }) {
+    return (
+        <div className="mt-16 border-t border-fg/10 pt-10">
+            <h3 className="font-display text-2xl font-light tracking-[-0.02em]">How people use AI</h3>
+            <p className="mt-2 max-w-[38rem] text-ash">Practical write-ups from people who build and work with AI: what they tried, what broke and what they learned.</p>
+            <ul className="mt-6 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+                {items.map((s) => (
+                    <li key={s.link}>
+                        <StoryCard story={{ ...s, also: [] }} now={now} />
+                    </li>
+                ))}
+            </ul>
+        </div>
+    );
+}
+
 function Chip({ active, onClick, children }: { active: boolean; onClick: () => void; children: React.ReactNode }) {
     return (
         <button
@@ -196,6 +275,8 @@ export default function Newsroom() {
     }, [pool]);
 
     const stories = topic === ALL ? pool : pool.filter((s) => s.topics.includes(topic));
+    // The pick already sits at the top, so it isn't repeated in the practice row
+    const practice = (data?.practice ?? []).filter((s) => !picks.some((p) => p.link === s.link)).slice(0, 6);
     const leadIndex = Math.max(0, stories.findIndex((s) => s.image));
     const lead = stories[leadIndex];
     const rest = stories.filter((_, i) => i !== leadIndex);
@@ -231,10 +312,13 @@ export default function Newsroom() {
                         </h2>
                         <p className="mt-5 max-w-[38rem] text-lg leading-relaxed text-ash">
                             Voice AI, agents, models and the infrastructure under them. Gathered every morning from{" "}
-                            {data ? `${data.sources.length} newsrooms` : "the AI press"}, Hugging Face papers and the releases I build with.
+                            {data ? `${data.sources.length} newsrooms` : "the AI press"}, Hugging Face papers, the releases I build with, and write-ups from
+                            people who use AI at work. Plus my own pick each week.
                         </p>
                     </div>
                 </div>
+
+                {picks[0] && <MyPick pick={picks[0]} earlier={picks.slice(1, 3)} />}
 
                 {failed && <p className="mt-12 border-t border-fg/10 pt-6 text-ash">Today&apos;s news didn&apos;t load. Try again in a moment.</p>}
 
@@ -357,10 +441,12 @@ export default function Newsroom() {
 
                                 <p className="text-xs leading-relaxed text-ash/80">
                                     Headlines and images belong to their publishers and link straight to them. A script collects them each morning; nothing is
-                                    rewritten by AI.
+                                    rewritten by AI. The weekly pick is chosen and written by me.
                                 </p>
                             </aside>
                         </div>
+
+                        {practice.length > 0 && <PracticeRow items={practice} now={now} />}
                     </>
                 )}
             </div>

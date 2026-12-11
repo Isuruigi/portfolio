@@ -1,8 +1,9 @@
 // Builds public/news-data.json: the daily AI newsroom.
 //
 // Runs once a day (see .github/workflows/news.yml). Pulls a fixed list of AI news feeds,
-// Hugging Face's daily papers and releases from the repos that matter for shipping AI,
-// tags each story with topics, and keeps a rolling 7-day history. No LLM and no API keys:
+// Hugging Face's daily papers, releases from the repos that matter for shipping AI, and
+// practical write-ups from people who build with AI ("How people use AI"). Tags each story
+// with topics, and keeps a rolling 7-day history. No LLM and no API keys:
 // the page only ever reads the JSON this writes.
 //
 // Usage: node scripts/build-news.mjs [--out public/news-data.json]
@@ -31,6 +32,23 @@ const FEEDS = [
     { source: "OpenAI", url: "https://openai.com/news/rss.xml", limit: 8 },
 ];
 
+// "How people use AI": practical write-ups from people who build and work with AI, next to the news.
+// These blogs post a few times a month, so they keep a longer window than the daily stories.
+// `aiOnly` is for blogs that also write about other things: only their AI posts come through.
+const PRACTICE_FEEDS = [
+    { source: "Simon Willison", url: "https://simonwillison.net/atom/entries/" },
+    { source: "Latent Space", url: "https://www.latent.space/feed" },
+    { source: "One Useful Thing", url: "https://www.oneusefulthing.org/feed" },
+    { source: "Eugene Yan", url: "https://eugeneyan.com/rss/" },
+    { source: "Hamel Husain", url: "https://hamel.dev/index.xml" },
+    { source: "Chip Huyen", url: "https://huyenchip.com/feed.xml" },
+    { source: "Saad Mazhar", url: "https://www.saadmaz.com/rss.xml", aiOnly: true },
+];
+const PRACTICE_DAYS = 45;
+const PRACTICE_MAX = 8;
+const PRACTICE_PER_SOURCE = 2;
+const ABOUT_AI = /\b(ai|llms?|gpt[-\w.]*|claude|gemini|chatgpt|agents?|agentic|prompts?|machine learning|ml|models?|rag|evals?)\b/i;
+
 // Tools people ship AI with: a new release here is news for the people this site is for
 const RELEASE_REPOS = [
     "vllm-project/vllm",
@@ -56,6 +74,9 @@ const TOPICS = [
     ["Research", /(paper|researchers?|study|arxiv|scientists?|drug discovery|lab work)/],
     ["Business", /(raises?|funding|valuation|ipo|acquires?|acquisition|startups?|spending|revenue|nasdaq|investors?|deal|layoffs?|ceo)/],
     ["Policy & safety", /(regulat\w*|laws?|lawsuits?|copyright|policy|ai act|senate|congress|court|safety|privacy|deepfakes?|cyber\w*|vulnerabilit\w*|terms|loyalty test|schools?|universities)/],
+    ["AI at work", /(at work|workplace|productivity|use cases?|in practice|practical|business problems|workers|employees|managers|for teams)/],
+    ["Careers & brand", /(linkedin|personal brand\w*|careers?|job market|jobs|hiring|résumé|resume|portfolios?|interviews?|niche|creators?)/],
+    ["How-to", /(how to|how i|guide|tutorial|playbook|step[- ]by[- ]step|lessons|what i learned|tips|walkthrough)/],
 ].map(([name, re]) => [name, new RegExp(`\\b(?:${re.source})\\b`)]); // whole words only, so "rag" never matches "storage"
 
 const decode = (s) =>
@@ -213,6 +234,38 @@ async function fetchReleases() {
     return rows.filter(Boolean).sort((a, b) => Date.parse(b.published) - Date.parse(a.published));
 }
 
+async function fetchPractice() {
+    const cutoff = Date.now() - PRACTICE_DAYS * 864e5;
+    const status = {};
+    const rows = await pool(PRACTICE_FEEDS, 4, async (feed) => {
+        try {
+            const items = parseFeed(await get(feed.url), { source: feed.source, limit: 15 })
+                .filter((it) => Date.parse(it.published) >= cutoff)
+                .filter((it) => !feed.aiOnly || ABOUT_AI.test(`${it.headline} ${it.summary}`))
+                .slice(0, PRACTICE_PER_SOURCE);
+            status[feed.source] = items.length;
+            return items;
+        } catch (e) {
+            status[feed.source] = `failed: ${e.message}`;
+            return [];
+        }
+    });
+    const chosen = rows
+        .flat()
+        .sort((a, b) => Date.parse(b.published) - Date.parse(a.published))
+        .slice(0, PRACTICE_MAX)
+        .map((it) => ({ ...it, topics: topicsFor(it) }));
+    await pool(
+        chosen.filter((it) => !it.image),
+        4,
+        async (it) => {
+            it.image = await ogImage(it.link);
+        }
+    );
+    console.table(status);
+    return chosen.map(({ headline, summary, link, source, image, published, topics }) => ({ headline, summary, link, source, image, published, topics }));
+}
+
 async function main() {
     const previous = await loadPrevious();
     const status = {};
@@ -269,10 +322,13 @@ async function main() {
         it.image = await ogImage(it.link);
     });
 
-    const [papers, releases] = await Promise.all([
+    const [papers, releases, practiceFresh] = await Promise.all([
         fetchPapers().catch((e) => (console.warn("papers:", e.message), previous?.papers ?? [])),
         fetchReleases().catch((e) => (console.warn("releases:", e.message), previous?.releases ?? [])),
+        fetchPractice().catch((e) => (console.warn("practice:", e.message), [])),
     ]);
+    // If every practice feed failed today, keep yesterday's list rather than an empty row
+    const practice = practiceFresh.length ? practiceFresh : (previous?.practice ?? []);
 
     const generatedAt = new Date().toISOString();
     const data = {
@@ -296,12 +352,13 @@ async function main() {
             })),
         papers,
         releases,
+        practice,
     };
 
     await writeFile(OUT, JSON.stringify(data, null, 1) + "\n");
     console.table(status);
     console.log(
-        `wrote ${OUT}: ${data.days.length} days, ${chosen.length} stories (${chosen.filter((i) => i.image).length} with images), ${papers.length} papers, ${releases.length} releases`
+        `wrote ${OUT}: ${data.days.length} days, ${chosen.length} stories (${chosen.filter((i) => i.image).length} with images), ${papers.length} papers, ${releases.length} releases, ${practice.length} practice write-ups`
     );
 }
 

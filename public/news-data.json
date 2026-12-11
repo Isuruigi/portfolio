@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24T04:01:34.274Z",
+ "generated_at": "2026-12-08T16:16:38.860Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,465 +16,468 @@
  ],
  "days": [
   {
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "items": [
     {
-     "headline": "Trump engineered a risky comeback for Jensen Huang",
-     "summary": "After Nvidia's board accepted Jensen Huang's resignation as CEO, following reports that Huang had an affair with an alleged Chinese spy, President Donald Trump, too, appeared to submit to the new reality. Appearing on Stephen A. Smith's…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
+     "headline": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+     "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all…",
+     "link": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
      "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-23T22:25:12.000Z",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-08T16:00:00.000Z",
      "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": [
-      {
-       "source": "TechCrunch",
-       "link": "https://techcrunch.com/2026/11/23/trump-endorses-jensen-huangs-return-to-nvidia-says-us-has-no-evidence-of-wrongdoing/"
-      },
-      {
-       "source": "Ars Technica",
-       "link": "https://arstechnica.com/tech-policy/2026/11/trump-was-in-bed-with-jensen-critics-balk-at-huangs-wish-to-return-to-nvidia/"
-      }
-     ]
-    },
-    {
-     "headline": "Nvidia CEO Jensen Huang is back. What happens next?",
-     "summary": "After the leather-jacketed CEO, president, and co-founder of Nvidia, Jensen Huang, acknowledged an affair with Megaspeed exec Alice Huang, his company initially announced an investigation. However, after The New York Times reported there…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKP210_JENSEN_HUANG_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-23T22:10:32.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": [
-      {
-       "source": "TechCrunch",
-       "link": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/"
-      },
-      {
-       "source": "Wired",
-       "link": "https://www.wired.com/story/jensens-back-stocks-up-what-the-hell-sure/"
-      },
-      {
-       "source": "Ars Technica",
-       "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/"
-      }
-     ]
-    },
-    {
-     "headline": "Welcome to elite impunity, Jensen Huang",
-     "summary": "I suppose I must issue a hearty congratulations to Jensen Huang. Huang is CEO of Nvidia again, to the surprise of basically everyone except President Donald Trump and Vice President JD Vance, who made sure it happened. Now, those of us who…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_06.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-23T22:09:26.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
+      "Industry"
      ],
      "also": []
     },
     {
-     "headline": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-     "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals.",
-     "link": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
+     "headline": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+     "summary": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
+     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
-     "published": "2026-11-23T22:05:50.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675",
+     "published": "2026-12-08T16:00:00.000Z",
      "topics": [
-      "Agents",
-      "Models"
+      "AI at work"
      ],
      "also": []
     },
     {
-     "headline": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-     "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself.",
-     "link": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
+     "headline": "Nori launches an AI agent to help families manage their everyday lives",
+     "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+     "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/11/supertake-header.jpg?resize=1200,675",
-     "published": "2026-11-23T22:02:05.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/dinner-family-cooking-together-desktop-CqjF9EZ0.webp?resize=1200,593",
+     "published": "2026-12-08T16:00:00.000Z",
      "topics": [
-      "Agents",
-      "Business"
+      "Agents"
      ],
      "also": []
     },
     {
-     "headline": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-     "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-     "link": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
+     "headline": "Nvidia keeps finding out about chip diversion from journalists",
+     "summary": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
+     "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/08/GettyImages-2227140868.jpg?w=1024",
-     "published": "2026-11-23T21:47:41.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+     "published": "2026-12-08T15:47:40.000Z",
      "topics": [
       "Infra & MLOps"
      ],
      "also": []
     },
     {
-     "headline": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-     "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM.",
-     "link": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
+     "headline": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+     "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
      "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2284791219-1024x648.jpg",
-     "published": "2026-11-23T21:30:44.000Z",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
+     "published": "2026-12-08T14:30:39.000Z",
      "topics": [
+      "How-to"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The Verge’s 2026 in review",
+     "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve struggled to keep…",
+     "link": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PACKAGE-HUB.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-08T13:35:49.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+     "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The…",
+     "link": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+     "published": "2026-12-08T13:11:17.000Z",
+     "topics": [
+      "Agents",
+      "AI at work",
+      "How-to"
+     ],
+     "also": []
+    },
+    {
+     "headline": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+     "summary": "Harvard geneticist David Sinclair says longevity research is having its \"ChatGPT moment.\" Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a…",
+     "link": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-David-Sinclair-scaled.jpg",
+     "published": "2026-12-08T12:59:58.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "AI systems raise more money and collect more signatures than seasoned pros",
+     "summary": "The UK's AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation…",
+     "link": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_humans.png",
+     "published": "2026-12-08T12:07:50.000Z",
+     "topics": [
+      "Business",
       "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "New York Times sues SpaceX over Grok copyright infringement",
+     "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court on Monday, says…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-08T11:35:34.000Z",
+     "topics": [
+      "Models",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "summary": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+     "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg",
+     "published": "2026-12-08T08:53:06.000Z",
+     "topics": [
+      "Research",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Millennium expands access to OpenAI models and expertise",
+     "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+     "link": "https://openai.com/index/millennium-expands-openai-access",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-08T05:00:00.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly…",
+     "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+     "source": "MIT Technology Review",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/communicators3.jpg?resize=1200,600",
+     "published": "2026-12-07T18:28:21.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-07T18:26:12.000Z",
+     "topics": [
+      "Agents",
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
+     "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+     "published": "2026-12-07T18:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+     "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+     "link": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/ck3-1152x648.jpg",
+     "published": "2026-12-07T17:52:54.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+     "summary": "Anthropic CEO Dario Amodei writes that an investor made \"mafia-style\" threats in 2024 to pressure the company to oppose California's SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents…",
+     "link": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_lobby-1-scaled.png",
+     "published": "2026-12-07T16:09:36.000Z",
+     "topics": [
+      "Business",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+     "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+     "link": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+     "published": "2026-12-07T15:47:33.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+     "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with \"shocking insights.\" At the same time, he complains of a wave of…",
+     "link": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/GITEX-2026-Emaar-scaled.jpg",
+     "published": "2026-12-07T15:37:59.000Z",
+     "topics": [
+      "Agents",
+      "Policy & safety",
+      "Careers & brand"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
+     "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+     "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg",
+     "published": "2026-12-07T14:27:44.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
+     "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+     "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801",
+     "published": "2026-12-07T14:09:15.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Cohere updates its open source transcription model, launches a nano version",
+     "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+     "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800",
+     "published": "2026-12-07T14:00:00.000Z",
+     "topics": [
+      "Voice AI"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Welcome to the age of AI paranoia",
+     "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.gif?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-07T12:30:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
+     "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday…",
+     "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+     "source": "MIT Technology Review",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/perplexity-threshold3.jpg?resize=1200,600",
+     "published": "2026-12-07T11:21:08.000Z",
+     "topics": [
+      "Research"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
+     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
+     "published": "2026-12-06T16:32:36.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "YouTube is demonetizing AI music",
+     "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-06T16:21:15.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+     "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+     "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+     "published": "2026-12-06T12:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+     "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases…",
+     "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-06T04:15:25.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+     "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-05T22:46:47.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
+     "published": "2026-12-05T20:22:40.000Z",
+     "topics": [
+      "Policy & safety"
      ],
      "also": [
       {
        "source": "The Verge",
-       "link": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit"
-      },
-      {
-       "source": "Wired",
-       "link": "https://www.wired.com/story/states-sue-spacex-over-grok-deepfakes/"
+       "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
       }
      ]
     },
     {
-     "headline": "OpenAI and Cisco introduce Shirudo",
-     "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-     "link": "https://openai.com/index/introducing-shirudo",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-23T21:20:00.000Z",
+     "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+     "published": "2026-12-05T18:51:03.000Z",
      "topics": [
       "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI updates ChatGPT to handle complex everyday questions, web searches, and images more reliably",
-     "summary": "OpenAI is making GPT-6.2 Sol the new default model in ChatGPT's chat tab, rolling it out worldwide. In internal tests, image understanding jumped from 47.4 to 71.7 percent, and the model now handles difficult instructions correctly 78.1…",
-     "link": "https://the-decoder.com/openai-updates-chatgpt-to-handle-complex-everyday-questions-web-searches-and-images-more-reliably/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
-     "published": "2026-11-23T20:39:18.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic's appetite for compute is pushing xAI toward a rent-over-build strategy",
-     "summary": "Since May, SpaceXSI has been renting compute to competitors like Anthropic and Google while scaling back its own AI projects. Anthropic pays about $3.1 billion a month, Google $800 million, the New York Times reports. After its June IPO…",
-     "link": "https://the-decoder.com/anthropics-appetite-for-compute-is-pushing-xai-toward-a-rent-over-build-strategy/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
-     "published": "2026-11-23T18:47:53.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI warns that upcoming AI systems could outpace safety checks and urges rivals to agree on shared limits",
-     "summary": "OpenAI chief scientist Jakub Pachocki has released internal perplexity scores for the entire GPT series for the first time, up to an unreleased model beyond the current generation. The metric shows that core capabilities emerge at…",
-     "link": "https://the-decoder.com/openai-warns-that-upcoming-ai-systems-could-outpace-safety-checks-and-urges-rivals-to-agree-on-shared-limits/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png",
-     "published": "2026-11-23T18:42:38.000Z",
-     "topics": [
-      "Policy & safety",
-      "Models",
-      "Research"
      ],
      "also": []
     }
    ]
   },
   {
-   "date": "2026-11-23",
+   "date": "2026-12-05",
    "items": [
     {
-     "headline": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient…",
-     "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/simulacra2a.jpg?resize=1200,600",
-     "published": "2026-11-23T17:36:08.000Z",
+     "headline": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+     "summary": "Sakana AI and 4 universities introduced HilbNets, a geometric deep learning framework where every point can carry a whole function. GCNs, sheaf and gauge networks become special cases, backed by convergence and transferability proofs. The…",
+     "link": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-05T15:18:20.000Z",
      "topics": [
-      "Industry"
+      "Policy & safety"
      ],
      "also": []
     },
     {
-     "headline": "RoboTrack: Point tracking for real-world robotic manipulation",
-     "summary": "",
-     "link": "https://huggingface.co/blog/allenai/robotrack",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/0KlbITzhyUGtGPyvi09um.png",
-     "published": "2026-11-23T17:20:37.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Amazon snaps up Decart’s AI optimization tech for $7.5B as it prepares to sell Trainium chips",
-     "summary": "Amazon is acquiring Decart’s AI optimization technology and research team in a reported $7.5 billion deal.",
-     "link": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2024/12/Decart-Founders-Dean-Leitersdorf-CEO-and-Moshe-Shalev-CPO.jpg?resize=1200,800",
-     "published": "2026-11-23T17:14:23.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "A more tailored Google Search that’s uniquely yours",
-     "summary": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-     "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-     "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp",
-     "published": "2026-11-23T17:00:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Finding faster quantum algorithms with agents and formal verification",
-     "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-     "link": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-     "source": "Google DeepMind",
-     "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
-     "published": "2026-11-23T16:59:40.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Jensen Huang isn’t out of the woods yet",
-     "summary": "Tech leaders should be clear-eyed about all the problems likely to come with Huang's reinstatement.",
-     "link": "https://techcrunch.com/2026/11/23/jensen-huang-isnt-out-of-the-woods-yet/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/09/Jensen-Huang.jpg?resize=1200,800",
-     "published": "2026-11-23T16:57:40.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Trump reportedly called into Nvidia board meeting to advocate for Huang’s return",
-     "summary": "\"I spoke to them, let me put it that way … And I convinced them,\" the president told CNBC.",
-     "link": "https://techcrunch.com/2026/11/23/trump-reportedly-called-into-nvidia-board-meeting-to-advocate-for-huangs-return/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-2277839095.jpg?w=1024",
-     "published": "2026-11-23T16:39:10.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "White House brags that Trump was ‘totally involved’ in getting Jensen reinstated",
-     "summary": "It sure looked like President Donald Trump played a role in Jensen Huang's reinstatement as Nvidia CEO - and now the White House is making sure everyone knows he was. \"President Trump was totally involved and this is a great decision by the…",
-     "link": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
+     "headline": "How to train your robot, with Odyssey CEO Oliver Cameron",
+     "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical…",
+     "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
      "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/gettyimages-2250207971.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-23T16:30:11.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Tech leaders are celebrating Jensen Huang’s return",
-     "summary": "Let's say you're Jensen Huang. You (allegedly) cheated on your wife with an alleged Chinese spy, allegedly had an affair with not one, but two subordinates, and (allegedly!) \"terrorized\" your employees, a series of indiscretions that led to…",
-     "link": "https://www.theverge.com/tech/1040069/jensen-huang-return-elon-musk-sam-altman-yay",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_01.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-23T16:14:04.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Z.ai follows OpenAI into loop transformer territory with its new 750B flagship model",
-     "summary": "Z.ai is moving its flagship GLM-5.4 model to a loop architecture in which 28 layers run twice, which the company says lets the 750-billion-parameter model match models with 2 to 3 trillion parameters. Benchmark scores are only available for…",
-     "link": "https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/06/zhipu-ai-logo-wall-nano-banana-pro.jpg",
-     "published": "2026-11-23T15:13:03.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Chinese military fears AI could let the US find and destroy its nuclear missiles",
-     "summary": "Chinese military researchers fear that AI advances could give the US an edge in the nuclear balance of power. The article Chinese military fears AI could let the US find and destroy its nuclear missiles appeared first on The Decoder .",
-     "link": "https://the-decoder.com/chinese-military-fears-ai-could-let-the-us-find-and-destroy-its-nuclear-missiles/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/03/AI-Fake-Carrier-Iran-small.png",
-     "published": "2026-11-23T14:43:23.000Z",
-     "topics": [
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Nvidia tried life without Jensen Huang and it lasted about two weeks",
-     "summary": "Nvidia's board of directors has reinstated Jensen Huang as president, CEO, and board member, effective immediately. The article Nvidia tried life without Jensen Huang and it lasted about two weeks appeared first on The Decoder .",
-     "link": "https://the-decoder.com/nvidia-tried-life-without-jensen-huang-and-it-lasted-about-two-weeks/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/05/huang_sccp_ai_screenshot-scaled.png",
-     "published": "2026-11-23T14:24:47.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": []
-    }
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "headline": "Why data centers are at the center of the Big Tech backlash",
-     "summary": "Journalist Paris Marx unpacks his new book \"Hyperscale.\"",
-     "link": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/08/GettyImages-2283113936-maller.jpg?w=1024",
-     "published": "2026-11-22T18:08:43.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Binding of Isaac developer removes AI music from Repentance Plus",
-     "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music. Reddit user ShweetsStuff discovered the songs used during a Grand…",
-     "link": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/j7yPmbNCP4I-HD.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-22T17:25:20.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "AI coding agents ace isolated tests but complete fewer than one in ten tasks in a simulated workplace",
-     "summary": "A new real-world test puts AI coding agents in a simulated developer job with colleagues, project boards, and incomplete handoffs, where they have to keep developing software on their own and reliably close open tickets in a messy daily…",
-     "link": "https://the-decoder.com/ai-coding-agents-ace-isolated-tests-but-complete-fewer-than-one-in-ten-tasks-in-a-simulated-workplace/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/11/cowork-benchmark-chatgpt-5-6.jpg",
-     "published": "2026-11-22T15:15:48.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Perplexity's new Monitor API turns web search from a one-off query into a nonstop watchdog",
-     "summary": "Perplexity is launching a Monitor API that searches the web on a schedule and alerts agents via webhook only when relevant changes occur. Its own decision model filters out unimportant results. For Perplexity, the API is part of a broader…",
-     "link": "https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/06/Perplexity-Logo-Silhouette-Nano-Banana-Pro.jpg",
-     "published": "2026-11-22T14:20:28.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "AI is getting better faster than experts can reliably test whether new systems are safe, METR warns",
-     "summary": "METR reports that leading AI models like Opus 5.5 and GPT-6 Astra are improving rapidly at research tasks but getting harder to measure. Current data can't rule out a dangerous acceleration in AI development, the organization warns, though…",
-     "link": "https://the-decoder.com/ai-is-getting-better-faster-than-experts-can-reliably-test-whether-new-systems-are-safe-metr-warns/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/06/metr_logo.png",
-     "published": "2026-11-22T13:00:43.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The vibe-coding revolution is coming to all the gadgets",
-     "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the vibe-hacking of everything, follow David Pierce. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in…",
-     "link": "https://www.theverge.com/column/1039139/vibe-coding-gadgets-tv-camera",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/AI_vibe_coding_hacker_hardware.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-22T13:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Banks Have Had It Up to Here With Your AI Agent",
-     "summary": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
-     "link": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b0080a25f35c47a5c116087/master/pass/GettyImages-2285133719.jpg",
-     "published": "2026-11-22T11:00:00.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Perplexity and Intelligence",
-     "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-     "link": "https://openai.com/index/perplexity-and-intelligence",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/6rIIhCRSKrhIfe385Onmcz/aca2d190553c62fd5d49efb5d5ce1eb6/perplexity-and-intelligence-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-22T00:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-     "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-     "link": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/05/signal-app-icon-phone.jpg?resize=1200,800",
-     "published": "2026-11-21T21:37:10.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "A tale of two Nvidias",
-     "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-     "link": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
-     "published": "2026-11-21T21:07:42.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The UN fails to agree on rules regulating ‘killer robots’",
-     "summary": "One of the items on the agenda for UN diplomats meeting in Geneva this week was working towards rules regarding the use of autonomous weapons, or so-called \"killer robots.\" Eventually, representatives left the meetings agreeing to \"start…",
-     "link": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13611631/503831564.jpg.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-21T20:03:37.000Z",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-05T15:00:00.000Z",
      "topics": [
       "Robotics",
+      "Business",
+      "How-to"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Vagueposting Is Fueling AI-Related Encryption Panic",
+     "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+     "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/master/pass/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+     "published": "2026-12-05T13:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+     "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-05T09:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+     "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+     "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg",
+     "published": "2026-12-04T20:37:49.000Z",
+     "topics": [
+      "Business",
       "Policy & safety"
      ],
      "also": []
@@ -482,255 +485,153 @@
    ]
   },
   {
-   "date": "2026-11-21",
+   "date": "2026-12-04",
    "items": [
     {
-     "headline": "Here are the top AI agents that can live in your text messages",
-     "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-     "link": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2017/12/gettyimages-673436934.jpg?resize=1200,813",
-     "published": "2026-11-21T17:00:00.000Z",
+     "headline": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+     "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open…",
+     "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-04T16:37:31.000Z",
      "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-     "summary": "An actor has licensed his face to a microdrama startup — in a trend that's already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-     "link": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Inevitable-Key-Art_3x4-full-size.jpg?resize=899,1200",
-     "published": "2026-11-21T16:00:00.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Can Anthropic afford to put safety first?",
-     "summary": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers…",
-     "link": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/VRG_DCD_1121_Site.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-11-21T15:00:00.000Z",
-     "topics": [
-      "Policy & safety",
       "Models",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The Outages Are Just Getting Started",
-     "summary": "AI is forcing companies to patch their systems faster as attackers race to exploit newly discovered vulnerabilities. Welcome to internet outage hell.",
-     "link": "https://www.wired.com/story/brace-yourself-for-years-of-outage-chaos/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b00ba06fb286bb31d23be2b/master/pass/Kernel-Panic-Brace-for-More-Outages-Security.jpg",
-     "published": "2026-11-21T13:00:00.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Cops Are Pushing Extremely Corny ‘Grand Theft Auto 6’ Slop",
-     "summary": "The blockbuster game makes no secret of its contempt for law enforcement. Real police departments using it to recruit new members and scold the public apparently didn’t get the memo.",
-     "link": "https://www.wired.com/story/cops-are-being-extremely-corny-about-gta-vi/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b008734209518b1b255d3f5/master/pass/Law-Enforcement-GTA-Recruitment-Culture-Lucia_Caminos_05.jpg",
-     "published": "2026-11-20T23:24:02.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google rolls out new search homepage with AI chat history and no search button",
-     "summary": "Google search is making it even easier to access AI tools on the search page.",
-     "link": "https://arstechnica.com/ai/2026/11/googles-latest-search-page-redesign-drops-the-search-button-adds-ai-sidebar/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/google-sign-logo-1152x648.jpg",
-     "published": "2026-11-20T21:58:29.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Meta reconsiders 2030 net-zero goal amid record emissions from AI data centers",
-     "summary": "Meta is “re-evaluating” 2030 sustainability goals. Will others follow?",
-     "link": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Meta-El-Paso-data-center-1152x648.jpg",
-     "published": "2026-11-20T21:47:10.000Z",
-     "topics": [
       "Infra & MLOps"
      ],
      "also": []
     },
     {
-     "headline": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-     "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-     "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/ai-privacy-leakage-1152x648.jpg",
-     "published": "2026-11-20T20:59:08.000Z",
+     "headline": "Expanding AI access for California’s public servants",
+     "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+     "link": "https://openai.com/index/expanding-ai-access-california-government",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/6wcHLEkeEtCghCAbtZsWQS/f4328839de693e50df949dce0aeb57d9/expanding-ai-access-california-public-servants-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-04T16:00:00.000Z",
      "topics": [
-      "Research",
-      "Policy & safety"
+      "How-to"
      ],
      "also": []
     },
     {
-     "headline": "Daniel Ek backs AI researcher’s fusion power startup. Here’s what they’re building.",
-     "summary": "Spotify founder Daniel Ek is backing Europa Fusion, a fusion power startup founded by an AI researcher. Here's what the startup is building.",
-     "link": "https://techcrunch.com/2026/11/20/daniel-ek-backs-ai-researchers-fusion-power-startup-heres-what-theyre-building/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2023/07/GettyImages-1500013882.jpg?resize=1200,812",
-     "published": "2026-11-20T19:53:41.000Z",
-     "topics": [
-      "Research",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Jensen Huang’s ‘Lying’ Alarmed Nvidia Board Ahead of His Resignation",
-     "summary": "Amid allegations of multiple affairs, including with a direct report and an alleged Chinese intelligence asset, sources tell WIRED the Nvidia board’s main issue was the former CEO’s “lack of candor.”",
-     "link": "https://www.wired.com/story/jensen-huangs-lying-alarmed-nvidia-board-ahead-of-his-resignation/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b007b4f6873ef9746910ee1/master/pass/GettyImages-2298479100.jpg",
-     "published": "2026-11-20T19:52:21.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Business"
-     ],
-     "also": []
-    }
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "items": [
-    {
-     "headline": "The most misunderstood graph in AI just got a major update",
-     "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are…",
-     "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/metr2a.jpg?resize=1200,600",
-     "published": "2026-11-20T18:15:15.000Z",
+     "headline": "Ash: a leading Physical AI model built for the edge",
+     "summary": "",
+     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+     "source": "Hugging Face",
+     "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png",
+     "published": "2026-12-04T15:30:06.000Z",
      "topics": [
       "Industry"
      ],
      "also": []
     },
     {
-     "headline": "Chips can survive the space environment — can their financing?",
-     "summary": "Lenders don't want SpaceX shooting their collateral into orbit. What does that mean for space data centers writ large?",
-     "link": "https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/06/SpaceXAIsatrender.jpg?resize=1200,639",
-     "published": "2026-11-20T17:40:01.000Z",
+     "headline": "AI Kids Toys Are Close to Extinction This Christmas",
+     "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+     "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg",
+     "published": "2026-12-04T11:00:00.000Z",
      "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+     "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 open-weight MoE model with 3B active parameters, native 1M-token context and text, image and video input. It beats Qwen3.8-27B on 8 charted benchmarks. The post Alibaba Releases…",
+     "link": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-04T10:50:28.000Z",
+     "topics": [
+      "Models",
       "Infra & MLOps"
      ],
      "also": []
     },
     {
-     "headline": "Six AI-powered gadgets that could make your home office smarter",
-     "summary": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace.",
-     "link": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2023/08/GettyImages-1348850409.jpg?resize=1200,800",
-     "published": "2026-11-20T14:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Combatting adversarial distillation",
-     "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-     "link": "https://openai.com/index/combatting-adversarial-distillation",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/5SUtPGdssrttC7LfP1yoJ1/b6b000846ab3576c1735c29534ab20b0/combatting-adversarial-distillation-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-20T10:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Apple may be developing its own AI agent that runs your Mac",
-     "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots.",
-     "link": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/06/iphone-usb-cable.jpg?resize=1200,800",
-     "published": "2026-11-20T00:56:01.000Z",
-     "topics": [
-      "Agents",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-     "summary": "",
-     "link": "https://huggingface.co/blog/inkling2mini",
-     "source": "Hugging Face",
-     "image": "https://huggingface.co/blog/assets/inkling2mini/thumbnail.png",
-     "published": "2026-11-20T00:00:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-     "summary": "",
-     "link": "https://huggingface.co/blog/harness-adapters-at-scale",
-     "source": "Hugging Face",
-     "image": "https://huggingface.co/blog/assets/harness-adapters-at-scale/thumbnail.png",
-     "published": "2026-11-20T00:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Hebbia sees improvements in financial research with GPT-6 Astra",
-     "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-     "link": "https://openai.com/business/customer-stories/hebbia",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/70gWqYyqb096it9EoD7OqI/5df8cad1c7fdf2a4e942c3183a10f405/hebbia-smoked-depth-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-20T00:00:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Can AI help scientists identify promising drug candidates?",
-     "summary": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-     "link": "https://openai.com/index/introducing-medchembench",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/37ZvKdwVigsgJ7G3FMr4Nb/12854063a79d19d63278704bf54e3010/introducing-medchembench-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-20T00:00:00.000Z",
+     "headline": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+     "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+     "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg",
+     "published": "2026-12-04T10:30:00.000Z",
      "topics": [
       "Research"
      ],
      "also": []
     },
     {
-     "headline": "Traumatized teens sue school, cops after Doritos bag triggers AI gun alert",
-     "summary": "Lawsuit: Over 99% of school system’s AI gun alerts were false positives.",
-     "link": "https://arstechnica.com/tech-policy/2026/11/traumatized-teens-sue-school-cops-after-doritos-bag-triggers-ai-gun-alert/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-458680569-1152x648-1795115965.jpg",
-     "published": "2026-11-19T20:19:28.000Z",
+     "headline": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+     "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI…",
+     "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-04T08:17:08.000Z",
      "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+     "summary": "",
+     "link": "https://huggingface.co/blog/qwen4",
+     "source": "Hugging Face",
+     "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+     "published": "2026-12-04T00:00:00.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Sierra completes 3 months of work in 2 days with Codex",
+     "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+     "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/5mpKOX08Mu3GehDy7Tc9Ts/67d3138e9e55851fb909c1ff4a566710/Sierra-SEO-1920.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-04T00:00:00.000Z",
+     "topics": [
+      "Agents",
+      "AI at work"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Jensen Huang’s Story Keeps Changing",
+     "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+     "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg",
+     "published": "2026-12-03T22:13:08.000Z",
+     "topics": [
+      "Infra & MLOps",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+     "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp",
+     "published": "2026-12-03T21:38:30.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+     "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+     "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg",
+     "published": "2026-12-03T18:39:06.000Z",
+     "topics": [
+      "Infra & MLOps",
       "Policy & safety"
      ],
      "also": []
@@ -738,113 +639,150 @@
    ]
   },
   {
-   "date": "2026-11-19",
+   "date": "2026-12-03",
    "items": [
     {
-     "headline": "Introducing Tool Retrieval in the Gemini API",
-     "summary": "Give your agents access to hundreds of tools while using fewer tokens with Tool Retrieval, now in preview in the Gemini API.",
-     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+     "headline": "Introducing mid-conversation instructions in the Gemini API",
+     "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+     "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
      "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp",
-     "published": "2026-11-19T18:00:00.000Z",
-     "topics": [
-      "RAG & search",
-      "Models",
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Walter Isaacson on curiosity and creativity in the AI age.",
-     "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-     "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-     "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp",
-     "published": "2026-11-19T17:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-     "summary": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-     "link": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/1GmNPxrS3qwhYU0t43dsaa/0df53811b9acf8f9699ace630362f112/performance-factory-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-19T08:00:00.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Deploying Daybreak Red",
-     "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-     "link": "https://openai.com/business/learn/deploying-daybreak-red",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/3oYqbsFOI2UIoDU3S2uqWu/0611437db2ca3c09777cb5ef36c2a812/deploying-daybreak-red-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-19T00:00:00.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "See PR scans in action",
-     "summary": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-     "link": "https://openai.com/business/learn/pr-scans-demo",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/6pUIP8aRHn6eGeRGBWd0B0/c447f22952fcb14b3c43104989c1e739/pr-scans-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-11-19T00:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Introducing Gemini 4 Neon",
-     "summary": "",
-     "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-     "source": "Google DeepMind",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png",
-     "published": "2026-11-18T21:35:43.000Z",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+     "published": "2026-12-03T18:00:00.000Z",
      "topics": [
       "Models"
      ],
      "also": []
     },
     {
-     "headline": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
-     "summary": "",
-     "link": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/6aeabf9f2efd990530425e58/faP4Su889q_DIgN3wmU9M.png",
-     "published": "2026-11-18T19:54:56.000Z",
+     "headline": "The latest AI news we announced in November 2026",
+     "summary": "Here are Google’s latest AI updates from November 2026",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp",
+     "published": "2026-12-03T17:00:00.000Z",
      "topics": [
       "Industry"
      ],
      "also": []
     },
     {
-     "headline": "Muse privacy invasions are freaking out Meta staffers, internal chats show",
-     "summary": "Erratic Muse outputs sharing random bank, bitcoin balances aren’t real, Meta says.",
-     "link": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299665210-1024x648.jpg",
-     "published": "2026-11-18T19:19:33.000Z",
+     "headline": "NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model",
+     "summary": "NVIDIA released CodonFM 5B and 5B-CDWT, two open 4.85B-parameter codon-level RNA models for mRNA design and variant scoring. The post NVIDIA Releases CodonFM 5B, an Open Codon-Level RNA Foundation Model appeared first on MarkTechPost .",
+     "link": "https://www.marktechpost.com/2026/12/03/nvidia-codonfm-5b-rna-foundation-model/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-03T16:11:33.000Z",
      "topics": [
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+     "summary": "",
+     "link": "https://huggingface.co/blog/allenai/molmo3",
+     "source": "Hugging Face",
+     "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+     "published": "2026-12-03T15:55:32.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Rethinking governance for AI at scale",
+     "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine…",
+     "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+     "source": "MIT Technology Review",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-e-Brief-cover.png",
+     "published": "2026-12-03T14:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Building for two complementary modes of AI work",
+     "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies…",
+     "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+     "source": "MIT Technology Review",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/iStock-2242086687_c42369.jpg",
+     "published": "2026-12-03T14:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+     "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+     "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG",
+     "published": "2026-12-03T14:00:00.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "3 Gemini holiday trends — and prompts to try",
+     "summary": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+     "link": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp",
+     "published": "2026-12-03T14:00:00.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+     "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+     "link": "https://openai.com/business/customer-stories/intuit",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-03T14:00:00.000Z",
+     "topics": [
+      "Policy & safety",
+      "How-to"
+     ],
+     "also": []
+    },
+    {
+     "headline": "How we measure alignment",
+     "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+     "link": "https://openai.com/index/how-we-measure-alignment",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-03T12:00:00.000Z",
+     "topics": [
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The Jensen Huang Scandal Has Only Gotten Worse",
+     "summary": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+     "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg",
+     "published": "2026-12-03T10:00:00.000Z",
+     "topics": [
+      "Infra & MLOps",
+      "Business",
       "Policy & safety"
      ],
      "also": []
     },
     {
-     "headline": "Why your fine-tuning job takes longer than the FLOPs say",
-     "summary": "",
-     "link": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/J6DIf4Len_31Tj-CQlQXY.png",
-     "published": "2026-11-18T18:53:43.000Z",
+     "headline": "NVIDIA Open-Sources Kumo Engine to Train GNNs on Relational Databases",
+     "summary": "NVIDIA Kumo Engine is an Apache 2.0 Python and Rust engine that turns relational tables into an on-disk graph, samples time-correct neighborhoods from NVMe, and trains GNNs on billion-row enterprise data. The post NVIDIA Open-Sources Kumo…",
+     "link": "https://www.marktechpost.com/2026/12/03/nvidia-kumo-engine-open-source-relational-graph-learning/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-03T08:52:35.000Z",
      "topics": [
       "Infra & MLOps"
      ],
@@ -853,102 +791,41 @@
    ]
   },
   {
-   "date": "2026-11-18",
+   "date": "2026-12-02",
    "items": [
     {
-     "headline": "Genie 4 is now available",
+     "headline": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
      "summary": "",
-     "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-     "source": "Google DeepMind",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png",
-     "published": "2026-11-18T18:13:42.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Will Wright's next simulation will use AI to mine content from your memories",
-     "summary": "With MyMems , Wright says he wants to \"turn the simulation inward.\"",
-     "link": "https://arstechnica.com/gaming/2026/11/will-wrights-next-simulation-will-use-ai-to-mine-content-from-your-memories/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Moonlit-walk-1152x648.png",
-     "published": "2026-11-18T18:10:33.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The Gemini app is now available on lower-memory Android devices.",
-     "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-     "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-     "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp",
-     "published": "2026-11-18T17:00:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Time-Series Models in the Streamhouse: A New Frontier and Use Cases",
-     "summary": "",
-     "link": "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse",
+     "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
      "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/64e8143f6de557454220921e/yf6E9vJHIkGHG_toGSasb.gif",
-     "published": "2026-11-18T15:00:23.000Z",
+     "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png",
+     "published": "2026-12-02T15:06:47.000Z",
      "topics": [
       "Industry"
      ],
      "also": []
     },
     {
-     "headline": "The AI Hype Index: AI is everywhere",
-     "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered…",
-     "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/11-Hype-thumb2.jpg?resize=1200,600",
-     "published": "2026-11-18T14:42:44.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "This smell startup says its AI nose is as good as a human’s",
-     "summary": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical…",
-     "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Copy-of-Copy-of-BH1_6183_Ben_Hider_250430.jpg?w=840",
-     "published": "2026-11-18T10:20:30.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Copilot is \"the new OS for work,\" and now Office runs inside of it",
-     "summary": "Word, Excel, and PowerPoint now live inside Copilot; always-on agents are next.",
-     "link": "https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/MS_Ignite_Perception.png",
-     "published": "2026-11-18T00:27:29.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+     "headline": "Voice Code Bench joins the Open ASR Leaderboard",
      "summary": "",
-     "link": "https://huggingface.co/blog/moe-expert-streaming",
+     "link": "https://huggingface.co/blog/voice-code-bench",
      "source": "Hugging Face",
-     "image": "https://huggingface.co/blog/assets/moe-expert-streaming/thumbnail.png",
-     "published": "2026-11-18T00:00:00.000Z",
+     "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png",
+     "published": "2026-12-02T00:00:00.000Z",
      "topics": [
-      "Models",
-      "Infra & MLOps"
+      "Voice AI"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+     "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+     "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg",
+     "published": "2026-12-01T19:17:08.000Z",
+     "topics": [
+      "Research"
      ],
      "also": []
     }
@@ -957,134 +834,231 @@
  ],
  "papers": [
   {
-   "title": "cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction",
-   "summary": "Constraining residual stream mixing within the Birkhoff polytope via geometric contraction improves stability and scalability of hyper-connections in large-scale dense and mixture-of-experts model pretraining.",
-   "link": "https://huggingface.co/papers/2611.27193",
-   "upvotes": 94,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27193.png",
-   "published": "2026-11-23T00:00:00.000Z"
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "summary": "A programmable driving world model couples city-scale traffic simulation with video generation to ground both streets and traffic, enabling what-if questions about real cities.",
+   "link": "https://huggingface.co/papers/2612.11222",
+   "upvotes": 100,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11222.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Non-penetrating World Models",
-   "summary": "A benchmark and lightweight framework leverage hidden states from frozen diffusion transformers to detect and prevent object penetration in interactive video world models, reducing physical violations and generalizing…",
-   "link": "https://huggingface.co/papers/2611.27963",
-   "upvotes": 55,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.27963.png",
-   "published": "2026-11-23T00:00:00.000Z"
+   "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+   "summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths…",
+   "link": "https://huggingface.co/papers/2612.11533",
+   "upvotes": 56,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11533.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Learning Video Foresight Reasoning from Unlabeled Videos via On-Policy Self-Distillation",
-   "summary": "Future-OPSD trains vision-language models via on-policy self-distillation and a contrastive privilege advantage derived from a foresight score, improving video foresight prediction and planning without extra annotations…",
-   "link": "https://huggingface.co/papers/2611.26954",
-   "upvotes": 37,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26954.png",
-   "published": "2026-11-23T00:00:00.000Z"
+   "title": "ManyUp: Multi-View Any Feature Upsampling",
+   "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch…",
+   "link": "https://huggingface.co/papers/2612.10935",
+   "upvotes": 44,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10935.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Clover-35B-A3B-Preview Technical Report",
-   "summary": "We introduce Clover-35B-A3B-Preview (Clover), a mixture-of-experts diffusion language model with 35 billion total parameters and 3 billion activated parameters, supporting thinking-mode generation. Clover adapts Gated…",
-   "link": "https://huggingface.co/papers/2611.24636",
-   "upvotes": 36,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.24636.png",
-   "published": "2026-11-23T00:00:00.000Z"
+   "title": "Unified Continuous Diffusion for Multimodal Modeling",
+   "summary": "Unified Continuous Diffusion, a unified multimodal model that generates text and images via continuous diffusion, eases joint optimization and improves visual generation while excelling at vision-centric VQA but trailing…",
+   "link": "https://huggingface.co/papers/2612.06732",
+   "upvotes": 31,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06732.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Duopra: From Full-Duplex Conversation to Full-Duplex Agency",
-   "summary": "Full-duplex interaction models exhibit strong conversational agency, enabling natural, low-latency turn-taking, backchannels, and interruptions. However, completing tasks further requires task agency: timely tool…",
-   "link": "https://huggingface.co/papers/2611.25773",
-   "upvotes": 26,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.25773.png",
-   "published": "2026-11-23T00:00:00.000Z"
+   "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+   "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer…",
+   "link": "https://huggingface.co/papers/2612.11007",
+   "upvotes": 31,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11007.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Plan4D: Generative Plannable 4D Worlds",
-   "summary": "Most world models for future prediction prioritize aestetic quality of generated videos, but offer only weak physical grounding and limited geometric consistency over time, due to the lack of explicit 4D modeling. In…",
-   "link": "https://huggingface.co/papers/2611.26516",
-   "upvotes": 23,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26516.png",
-   "published": "2026-11-24T00:00:00.000Z"
+   "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+   "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic…",
+   "link": "https://huggingface.co/papers/2612.02290",
+   "upvotes": 29,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02290.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "Language Models Can Rewrite Their Own Weights",
-   "summary": "Language models are trained once, frozen and deployed: improving one again takes another training run, and a prompt, a scaffold or extra computation at inference is gone once the task ends. A frontier model has been…",
-   "link": "https://huggingface.co/papers/2611.21885",
-   "upvotes": 23,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.21885.png",
-   "published": "2026-11-20T00:00:00.000Z"
+   "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+   "summary": "A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.",
+   "link": "https://huggingface.co/papers/2612.10884",
+   "upvotes": 16,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10884.png",
+   "published": "2026-12-08T00:00:00.000Z"
   },
   {
-   "title": "RL Post-Training in Diffusion Transformers Is Activation Steering",
-   "summary": "A fixed set of steering vectors added to a frozen diffusion transformer recovers most of the quality gains from reinforcement learning post-training, indicating that much of the improvement comes from a constant shift…",
-   "link": "https://huggingface.co/papers/2611.26627",
-   "upvotes": 22,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.26627.png",
-   "published": "2026-11-20T00:00:00.000Z"
+   "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+   "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes)…",
+   "link": "https://huggingface.co/papers/2612.11709",
+   "upvotes": 13,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11709.png",
+   "published": "2026-12-08T00:00:00.000Z"
   }
  ],
  "releases": [
   {
-   "repo": "openai/openai-agents-python",
-   "tag": "v0.26.0",
-   "name": "v0.26.0",
-   "link": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.0",
-   "published": "2026-11-24T03:15:47Z",
+   "repo": "vllm-project/vllm",
+   "tag": "v0.35.0",
+   "name": "v0.35.0",
+   "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+   "published": "2026-12-08T11:07:57Z",
    "prerelease": false
   },
   {
    "repo": "anthropics/claude-code",
-   "tag": "v2.1.331",
-   "name": "v2.1.331",
-   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
-   "published": "2026-11-23T21:34:41Z",
+   "tag": "v2.1.339",
+   "name": "v2.1.339",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "published": "2026-12-07T21:23:46Z",
    "prerelease": false
   },
   {
-   "repo": "pipecat-ai/pipecat",
-   "tag": "v1.17.0",
-   "name": "v1.17.0",
-   "link": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.17.0",
-   "published": "2026-11-22T23:54:45Z",
-   "prerelease": false
+   "repo": "openai/openai-agents-python",
+   "tag": "v1.0.0-alpha.5",
+   "name": "OpenAI Agents SDK v1.0.0-alpha.5",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5",
+   "published": "2026-12-07T19:05:24Z",
+   "prerelease": true
   },
   {
    "repo": "huggingface/transformers",
-   "tag": "v5.24.0",
-   "name": "Release v5.24.0",
-   "link": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
-   "published": "2026-11-21T12:28:26Z",
+   "tag": "v5.27.0",
+   "name": "Release v5.27.0",
+   "link": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+   "published": "2026-12-07T17:05:26Z",
    "prerelease": false
   },
   {
    "repo": "langchain-ai/langgraph",
-   "tag": "1.2.24",
-   "name": "langgraph==1.2.24",
-   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.24",
-   "published": "2026-11-20T01:10:26Z",
-   "prerelease": false
-  },
-  {
-   "repo": "livekit/agents",
-   "tag": "livekit-agents@1.8.13",
-   "name": "livekit-agents@1.8.13",
-   "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.8.13",
-   "published": "2026-11-18T21:41:53Z",
-   "prerelease": false
-  },
-  {
-   "repo": "vllm-project/vllm",
-   "tag": "v0.34.0",
-   "name": "v0.34.0",
-   "link": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
-   "published": "2026-11-16T23:22:00Z",
+   "tag": "cli==0.5.0",
+   "name": "langgraph-cli==0.5.0",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+   "published": "2026-12-07T14:57:46Z",
    "prerelease": false
   },
   {
    "repo": "ollama/ollama",
-   "tag": "v0.40.17",
-   "name": "v0.40.17",
-   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.17",
-   "published": "2026-11-10T22:25:00Z",
+   "tag": "v0.40.22-rc0",
+   "name": "v0.40.22",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+   "published": "2026-12-05T16:41:42Z",
+   "prerelease": true
+  },
+  {
+   "repo": "pipecat-ai/pipecat",
+   "tag": "v1.18.0",
+   "name": "v1.18.0",
+   "link": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.18.0",
+   "published": "2026-12-05T06:26:55Z",
    "prerelease": false
+  },
+  {
+   "repo": "livekit/agents",
+   "tag": "livekit-agents@1.9.1",
+   "name": "livekit-agents@1.9.1",
+   "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.1",
+   "published": "2026-12-02T18:37:13Z",
+   "prerelease": false
+  }
+ ],
+ "practice": [
+  {
+   "headline": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find…",
+   "link": "https://latent.space/p/apify/",
+   "source": "Latent Space",
+   "image": "https://i.ytimg.com/vi/RgKcyG61-3Y/maxresdefault.jpg",
+   "published": "2026-12-08T16:00:00.000Z",
+   "topics": [
+    "Agents",
+    "Business"
+   ]
+  },
+  {
+   "headline": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "link": "https://latent.space/p/time-travel/",
+   "source": "Latent Space",
+   "image": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/d0e5076b-740d-4d62-9cf1-a799bbf5c00a/time-travel-feature3.png?t=1796655540",
+   "published": "2026-12-08T15:00:00.000Z",
+   "topics": [
+    "Agents"
+   ]
+  },
+  {
+   "headline": "A web app for running live transcription through Cohere Transcribe 2",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models…",
+   "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "source": "Simon Willison",
+   "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+   "published": "2026-12-07T21:46:56.000Z",
+   "topics": [
+    "Voice AI",
+    "Models"
+   ]
+  },
+  {
+   "headline": "Your LinkedIn Data Knows More About You Than You Think. Here's How to Use It.",
+   "summary": "Download your LinkedIn data before December 20, explore inferred credibility scores and topical profile data, and use ChatGPT or Claude to build a smarter LinkedIn content strategy.",
+   "link": "https://www.saadmaz.com/blog/linkedin-data-personal-brand-ai-content-strategy",
+   "source": "Saad Mazhar",
+   "image": "https://firebasestorage.googleapis.com/v0/b/saadportfolio03.firebasestorage.app/o/blog%2Fcovers%2Flinkedin-data-knows-you-better-1671w-mxd2lltf.webp?alt=media&token=8c6d7bac-e92a-408a-862c-6fa091d7fad5",
+   "published": "2026-12-07T09:37:13.000Z",
+   "topics": [
+    "Careers & brand",
+    "How-to",
+    "Models"
+   ]
+  },
+  {
+   "headline": "The Organizational AI Gap",
+   "summary": "Single-player AIs in a multiplayer world",
+   "link": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "source": "One Useful Thing",
+   "image": "https://substackcdn.com/image/fetch/$s_!XU5y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22485fdb-55c4-414b-bacb-6a0819912be8_2400x1260.png",
+   "published": "2026-11-30T22:03:20.000Z",
+   "topics": [
+    "Industry"
+   ]
+  },
+  {
+   "headline": "Designing AI employees that hand work to each other",
+   "summary": "Lessons from building AgentiveX's AI employees: one job per agent, strict output contracts, a verifier between agents and human approval for sensitive actions.",
+   "link": "https://www.saadmaz.com/blog/designing-ai-employees-handoffs",
+   "source": "Saad Mazhar",
+   "image": "https://firebasestorage.googleapis.com/v0/b/saadportfolio03.firebasestorage.app/o/blog%2Fcovers%2Fdesigning-ai-employees-handoffs-1600w-mwzigva2.webp?alt=media&token=7c2ac7df-cf84-473b-b9fe-8498c2403d07",
+   "published": "2026-11-30T03:30:00.000Z",
+   "topics": [
+    "AI at work",
+    "Agents",
+    "How-to"
+   ]
+  },
+  {
+   "headline": "Lenny's Podcast: Coding is solved—now what do we do?",
+   "summary": "I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months…",
+   "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "source": "Simon Willison",
+   "image": "https://img.youtube.com/vi/izuAcwXLDso/maxresdefault.jpg",
+   "published": "2026-11-29T23:58:09.000Z",
+   "topics": [
+    "Voice AI"
+   ]
+  },
+  {
+   "headline": "Lessons from 12 Evals: Where They Break and What to Measure Instead",
+   "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
+   "link": "https://eugeneyan.com/writing/public-evals",
+   "source": "Eugene Yan",
+   "image": "https://eugeneyan.com/assets/og_image/public-evals.jpg",
+   "published": "2026-11-22T00:00:00.000Z",
+   "topics": [
+    "Infra & MLOps",
+    "How-to"
+   ]
   }
  ]
 }
