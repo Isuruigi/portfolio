@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T14:59:30.625Z",
+ "generated_at": "2026-12-13T13:44:17.310Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,8 +16,173 @@
  ],
  "days": [
   {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "headline": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+     "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle…",
+     "link": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+     "published": "2026-12-13T13:22:12.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+     "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+     "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+     "source": "Wired",
+     "image": "https://media.wired.com/clips/6b1bfdf0faf9889495c55e3f/master/pass/nano-banana____live-text-editing__silver-soda-can-text-3840x2160%20(1).mp4",
+     "published": "2026-12-13T11:30:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+     "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The…",
+     "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/image-d2067490-150x150.png",
+     "published": "2026-12-13T11:27:32.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+     "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing…",
+     "link": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+     "published": "2026-12-13T11:22:52.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "How decades of human management research could guide the design of AI agent teams",
+     "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35…",
+     "link": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+     "published": "2026-12-13T10:41:16.000Z",
+     "topics": [
+      "Agents",
+      "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+     "summary": "Google DeepMind released AlphaFold Kinome, an AlphaFold 3 based model that ranks which serine/threonine kinase phosphorylates a protein site. It ships 154.7M predictions across 6 species in the AlphaFold Database. The post Google DeepMind…",
+     "link": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-13T10:25:40.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+     "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3…",
+     "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-13T03:17:46.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google may have paused its work with data labeling startup Mercor",
+     "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+     "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+     "published": "2026-12-12T20:50:56.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Researchers derailed AI cyberattacks with video games",
+     "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-12T19:13:02.000Z",
+     "topics": [
+      "Research",
+      "Policy & safety",
+      "Agents"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-12",
    "items": [
+    {
+     "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+     "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+     "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+     "published": "2026-12-12T18:00:00.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI reportedly sees major revenue slowdown",
+     "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+     "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+     "published": "2026-12-12T17:27:55.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI’s new water and power numbers are missing the big picture",
+     "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single…",
+     "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-12T17:24:57.000Z",
+     "topics": [
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+     "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave…",
+     "link": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png",
+     "published": "2026-12-12T17:18:55.000Z",
+     "topics": [
+      "Models",
+      "Policy & safety"
+     ],
+     "also": []
+    },
     {
      "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’",
      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
@@ -67,20 +232,6 @@
      "also": []
     },
     {
-     "headline": "Real-world business test shows leading AI agents still cannot turn a profit",
-     "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the…",
-     "link": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg",
-     "published": "2026-12-12T11:58:53.000Z",
-     "topics": [
-      "Agents",
-      "Models",
-      "Business"
-     ],
-     "also": []
-    },
-    {
      "headline": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
@@ -125,44 +276,6 @@
      "published": "2026-12-11T23:13:05.000Z",
      "topics": [
       "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-     "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-     "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
-     "published": "2026-12-11T20:57:05.000Z",
-     "topics": [
-      "Infra & MLOps",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-     "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-11T19:00:00.000Z",
-     "topics": [
-      "Voice AI",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Introducing GPT‑6.3 Astra",
-     "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-     "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-     "source": "OpenAI",
-     "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
-     "published": "2026-12-11T19:00:00.000Z",
-     "topics": [
-      "Models"
      ],
      "also": []
     }
@@ -922,131 +1035,6 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-06",
-   "items": [
-    {
-     "headline": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
-     "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good…",
-     "link": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/radiology_beats_AI.png",
-     "published": "2026-12-06T17:34:57.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-     "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI-detection tool as “infallible.”",
-     "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/09/Max-Headshot.png?resize=1200,675",
-     "published": "2026-12-06T16:32:36.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "YouTube is demonetizing AI music",
-     "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-06T16:21:15.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Less news coverage pushed Claude users to seek more voting guidance",
-     "summary": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude…",
-     "link": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png",
-     "published": "2026-12-06T14:01:43.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
-     "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand…",
-     "link": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png",
-     "published": "2026-12-06T13:00:23.000Z",
-     "topics": [
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
-     "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
-     "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
-     "published": "2026-12-06T12:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
-     "summary": "Amazon released Chronos-3, an Apache 2.0 time series foundation model family from 25M to 1.5B parameters. It forecasts zero-shot with 32K context and can be steered with plain-text notes about holidays or launches. The post Amazon Releases…",
-     "link": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/",
-     "source": "MarkTechPost",
-     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-8922-8-scaled.png",
-     "published": "2026-12-06T04:15:25.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-     "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-05T22:46:47.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-     "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-     "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg?resize=1200,686",
-     "published": "2026-12-05T20:22:40.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-     "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-     "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
-     "published": "2026-12-05T18:51:03.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
@@ -1054,31 +1042,31 @@
    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
    "summary": "3D coding unifies programmatic representations of spatial and dynamic content, surveys generation and evaluation methods, and outlines applications and open challenges for editable, simulatable, and manufacturable 3D…",
    "link": "https://huggingface.co/papers/2612.17181",
-   "upvotes": 127,
+   "upvotes": 133,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17181.png",
-   "published": "2026-12-11T00:00:00.000Z"
-  },
-  {
-   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-   "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
-   "link": "https://huggingface.co/papers/2612.17246",
-   "upvotes": 86,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17246.png",
    "published": "2026-12-11T00:00:00.000Z"
   },
   {
    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
    "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action…",
    "link": "https://huggingface.co/papers/2612.17172",
-   "upvotes": 51,
+   "upvotes": 93,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
+   "published": "2026-12-11T00:00:00.000Z"
+  },
+  {
+   "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+   "summary": "Latent knowledge in large foundation models is defined and examined through behavioral comparisons, probes, interventions, and reuse tests to determine when models access, use, or acquire information.",
+   "link": "https://huggingface.co/papers/2612.17246",
+   "upvotes": 89,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17246.png",
    "published": "2026-12-11T00:00:00.000Z"
   },
   {
    "title": "StruC: Structured SVG Generation via Contour Latent Flow",
    "summary": "StruC generates editable SVGs from raster images by learning layered contour occupancy and local contour fragments with structured latent flow models, improving structural recovery and editability.",
    "link": "https://huggingface.co/papers/2612.15910",
-   "upvotes": 40,
+   "upvotes": 41,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15910.png",
    "published": "2026-12-11T00:00:00.000Z"
   },
@@ -1086,7 +1074,7 @@
    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
    "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data…",
    "link": "https://huggingface.co/papers/2612.16918",
-   "upvotes": 36,
+   "upvotes": 37,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16918.png",
    "published": "2026-12-11T00:00:00.000Z"
   },
@@ -1094,7 +1082,7 @@
    "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
    "summary": "A training-free framework uses language model programs to edit pixels at an intermediate diffusion step, enabling precise text-to-image generation and drift-free multi-turn editing without fine-tuning.",
    "link": "https://huggingface.co/papers/2612.17346",
-   "upvotes": 36,
+   "upvotes": 37,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17346.png",
    "published": "2026-12-11T00:00:00.000Z"
   },
@@ -1102,16 +1090,16 @@
    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
    "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web…",
    "link": "https://huggingface.co/papers/2612.15230",
-   "upvotes": 33,
+   "upvotes": 35,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15230.png",
    "published": "2026-12-11T00:00:00.000Z"
   },
   {
-   "title": "JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
-   "summary": "JoyAI-Retail-VL is a family of retail-focused multimodal language models in 27B dense, 35B-A3B mixture-of-experts, and 4B dense sizes that combines e-commerce domain data, progressive training, and efficient…",
-   "link": "https://huggingface.co/papers/2612.16321",
+   "title": "Can Coding Agents Build Search Engines?",
+   "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to…",
+   "link": "https://huggingface.co/papers/2612.16984",
    "upvotes": 32,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16321.png",
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16984.png",
    "published": "2026-12-11T00:00:00.000Z"
   }
  ],
