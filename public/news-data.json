@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:43:29.357Z",
+ "generated_at": "2026-12-15T19:45:16.416Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,8 +16,334 @@
  ],
  "days": [
   {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "headline": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
+     "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share…",
+     "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
+     "published": "2026-12-15T19:27:47.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google opens background Computer Use to free Gemini Mac users",
+     "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows…",
+     "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+     "published": "2026-12-15T19:20:13.000Z",
+     "topics": [
+      "Agents",
+      "Models",
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "AI is getting smarter — and better at hiding what it’s up to",
+     "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-15T19:00:00.000Z",
+     "topics": [
+      "Agents",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+     "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+     "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+     "published": "2026-12-15T18:49:20.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Deepseek's newest model beat rivals on hacking performance and price",
+     "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the…",
+     "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
+     "published": "2026-12-15T18:47:30.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Muse AI now has a Windows app",
+     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months…",
+     "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-15T18:46:25.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "headline": "Google’s Lyria 4 lays out a song’s structure before generating it",
+     "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-lyria-4-editing.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-15T18:12:17.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Lyria 4: Evolving music generation into co-production",
+     "summary": "",
+     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+     "source": "Google DeepMind",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png",
+     "published": "2026-12-15T18:01:30.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+     "summary": "",
+     "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+     "source": "Hugging Face",
+     "image": "https://cdn-uploads.huggingface.co/production/uploads/6a3a5406ee74945e9f5fa547/u9vCeCzVpPfYz-xp9lgbe.png",
+     "published": "2026-12-15T18:00:53.000Z",
+     "topics": [
+      "Models",
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google announces Lyria 4 music AI with more \"creative control\"",
+     "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+     "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
+     "published": "2026-12-15T18:00:31.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "A more helpful creative agent in Google Flow",
+     "summary": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp",
+     "published": "2026-12-15T18:00:00.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The judgement bubble",
+     "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+     "link": "https://openai.com/index/the-judgement-bubble",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-15T18:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Dynamic Weird Machine Programming",
+     "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+     "link": "https://openai.com/index/dynamic-weird-machine-programming",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-15T18:00:00.000Z",
+     "topics": [
+      "Models",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+     "summary": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI…",
+     "link": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/klingai.png",
+     "published": "2026-12-15T17:31:38.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "How Gemini 4 is helping scientists accelerate their research",
+     "summary": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp",
+     "published": "2026-12-15T17:30:00.000Z",
+     "topics": [
+      "Models",
+      "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+     "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/acastro_STK013_02.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-15T16:46:04.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
+     "summary": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
+     "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg",
+     "published": "2026-12-15T16:42:22.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+     "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Galileo_03_Knowledge-Pages.png?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-15T16:30:00.000Z",
+     "topics": [
+      "Agents",
+      "Models"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-14",
    "items": [
+    {
+     "headline": "DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool Calls",
+     "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds…",
+     "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-14T18:23:33.000Z",
+     "topics": [
+      "Agents",
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "We might be easier to clone than we think",
+     "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist…",
+     "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+     "source": "MIT Technology Review",
+     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/medical-care2a.jpg?resize=1200,600",
+     "published": "2026-12-14T18:07:49.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Meet Skydive",
+     "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+     "link": "https://openai.com/index/meet-skydive",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-14T18:00:00.000Z",
+     "topics": [
+      "Voice AI"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Is insurance the answer?",
+     "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+     "link": "https://openai.com/index/is-insurance-the-answer",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-14T18:00:00.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google Takes on Meta’s Muse With Gemini Agent",
+     "summary": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+     "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b200a5bf54a8d59471f1e84/master/pass/GettyImages-2266464544.jpg",
+     "published": "2026-12-14T17:01:57.000Z",
+     "topics": [
+      "Agents",
+      "Models"
+     ],
+     "also": [
+      {
+       "source": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+      }
+     ]
+    },
+    {
+     "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+     "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg",
+     "published": "2026-12-14T17:00:04.000Z",
+     "topics": [
+      "Agents",
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+     "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+     "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450",
+     "published": "2026-12-14T17:00:00.000Z",
+     "topics": [
+      "Infra & MLOps",
+      "Business"
+     ],
+     "also": []
+    },
     {
      "headline": "South Korea launches free, government-backed AI service to rival ChatGPT",
      "summary": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT. The article South Korea launches free, government-backed AI service to rival ChatGPT appeared first on The Decoder .",
@@ -67,76 +393,14 @@
      "also": []
     },
     {
-     "headline": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-     "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-     "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b1c9a723b120d6c3db81a91/master/pass/Tell-You-AI-Worker-I-Love-You-Business.jpg",
-     "published": "2026-12-14T11:30:00.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-     "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them…",
-     "link": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2025/05/gameboy_retro_vibes_neural_Network.png",
-     "published": "2026-12-14T11:25:38.000Z",
+     "headline": "Preserving human understanding in the age of superintelligence",
+     "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+     "link": "https://openai.com/index/preserving-human-understanding",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-14T12:00:00.000Z",
      "topics": [
       "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-     "summary": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-     "link": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/master/pass/JensenFeature-1214-v7.jpg",
-     "published": "2026-12-14T11:00:00.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-     "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview…",
-     "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_DoctorsTrainingClones.jpg?resize=1200,600",
-     "published": "2026-12-14T10:00:00.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
-     "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-     "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
-     "published": "2026-12-13T21:51:05.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Claude users’ biggest request is AI safety",
-     "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-     "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
-     "published": "2026-12-13T19:33:17.000Z",
-     "topics": [
-      "Models",
-      "Policy & safety",
-      "Agents"
      ],
      "also": []
     }
@@ -194,12 +458,7 @@
       "Research",
       "Policy & safety"
      ],
-     "also": [
-      {
-       "source": "The Verge",
-       "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
-      }
-     ]
+     "also": []
     },
     {
      "headline": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
@@ -263,7 +522,7 @@
      "also": []
     },
     {
-     "headline": "Google may have paused its work with data labeling startup Mercor",
+     "headline": "Google may have paused its work with data-labeling startup Mercor",
      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
      "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
      "source": "TechCrunch",
@@ -567,7 +826,7 @@
      "summary": "Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster. The post Zyphra Releases…",
      "link": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-1-scaled.png",
      "published": "2026-12-11T12:02:45.000Z",
      "topics": [
       "Models"
@@ -693,7 +952,7 @@
      "summary": "Mend.io surveyed 500 security practitioners for its 2026 State of AI in AppSec report. AI is lifting code output, but findings, dependencies and backlogs are growing too, and AppSec rarely owns AI security. The post AI Writes the Code…",
      "link": "https://www.marktechpost.com/2026/12/10/mend-io-2026-state-of-ai-in-appsec-report/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-scaled.png",
      "published": "2026-12-10T15:32:23.000Z",
      "topics": [
       "Industry"
@@ -726,400 +985,114 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-09",
-   "items": [
-    {
-     "headline": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
-     "summary": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin…",
-     "link": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-09T18:20:18.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-     "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-     "link": "https://openai.com/index/violence-interventions-in-chatgpt",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-12-09T18:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
-     "summary": "Google is rolling out its Gemini agent to businesses worldwide, allowing it to use Anthropic's Claude and OpenAI models alongside its own. New \"Minis\" are designed to act as AI teammates with their own company email addresses. The article…",
-     "link": "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-     "published": "2026-12-09T17:59:47.000Z",
-     "topics": [
-      "Agents",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
-     "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
-     "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
-     "published": "2026-12-09T17:50:19.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-     "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-     "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
-     "published": "2026-12-09T17:47:47.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The transition to post-quantum cryptography is urgent but confusing",
-     "summary": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-09T17:34:17.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
-     "summary": "According to Epoch AI, AI models are improving substantially through practice for the first time: Gemini 4 Carbon completes 7.2 additional objectives after eight practice rounds of the board game Earthborne Rangers, matching 80 percent of…",
-     "link": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/epoch_ai_ebr_bench.jpg",
-     "published": "2026-12-09T17:17:03.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-     "summary": "",
-     "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-     "source": "Hugging Face",
-     "image": "https://cdn-uploads.huggingface.co/production/uploads/649d9ad1500fd8d51a675a93/bU3HqSuURgkn_11rg9haM.png",
-     "published": "2026-12-09T17:04:49.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-     "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-     "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800",
-     "published": "2026-12-09T17:00:00.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "We’re co-designing an AI research assistant for policymakers.",
-     "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-     "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp",
-     "published": "2026-12-09T17:00:00.000Z",
-     "topics": [
-      "Agents",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "How Mazda and OpenAI are rethinking automotive design with Astra",
-     "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-     "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-12-09T16:00:00.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-     "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its…",
-     "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/predictions1b.jpg?resize=1200,600",
-     "published": "2026-12-09T14:54:05.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    }
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "items": [
-    {
-     "headline": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
-     "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift legislative action as…",
-     "link": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-08T18:21:20.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-     "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-     "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/duo-01-timeline.jpg?resize=1200,733",
-     "published": "2026-12-08T18:04:02.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Canva’s new AI agent can design across its entire platform",
-     "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's creative suite to generate…",
-     "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-08T18:00:00.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-     "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-     "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cora.jpeg?resize=1200,675",
-     "published": "2026-12-08T18:00:00.000Z",
-     "topics": [
-      "Agents",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Scaling a coordinated response to critical vulnerabilities",
-     "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-     "link": "https://openai.com/index/vulnerability-response-with-ai",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-12-08T18:00:00.000Z",
-     "topics": [
-      "Policy & safety",
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
-     "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
-     "link": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lincoln-SUVs-for-sale-1152x648.jpg",
-     "published": "2026-12-08T17:53:05.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google unveils Nano Banana 3 image model supporting transparency and layers",
-     "summary": "The new model rolls out across Google's Gemini ecosystem today.",
-     "link": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
-     "published": "2026-12-08T17:14:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-     "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-     "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2015/11/nyc_-_new_york_county_supreme_courthouse.jpg?resize=1200,801",
-     "published": "2026-12-08T17:00:38.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-     "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile…",
-     "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/vega_neural-map.png?resize=1200,600",
-     "published": "2026-12-08T17:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort",
-     "summary": "Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.",
-     "link": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-     "source": "Wired",
-     "image": "https://media.wired.com/clips/6b17e36548f713d899154a7e/master/pass/nano-banana__spatial-demo-drag-to-move__16-9%20(1).mp4",
-     "published": "2026-12-08T17:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-     "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-     "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-     "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp",
-     "published": "2026-12-08T17:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-     "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-     "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-     "source": "Google AI",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp",
-     "published": "2026-12-08T17:00:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-   "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while…",
-   "link": "https://huggingface.co/papers/2612.16318",
-   "upvotes": 122,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16318.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+   "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
+   "link": "https://huggingface.co/papers/2612.21728",
+   "upvotes": 43,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21728.png",
+   "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-   "summary": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
-   "link": "https://huggingface.co/papers/2612.17072",
-   "upvotes": 60,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17072.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
+   "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
+   "link": "https://huggingface.co/papers/2612.18082",
+   "upvotes": 34,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18082.png",
+   "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-   "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought…",
-   "link": "https://huggingface.co/papers/2612.18627",
-   "upvotes": 50,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18627.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+   "summary": "A pretrained video-diffusion 3D point tracker is repurposed as a manipulation policy that forecasts dense 3D scene motion and predicts robot actions, enabling zero-shot real-world transfer and adaptation from few…",
+   "link": "https://huggingface.co/papers/2612.22942",
+   "upvotes": 26,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22942.png",
+   "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
-   "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing…",
-   "link": "https://huggingface.co/papers/2612.17541",
-   "upvotes": 38,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17541.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
+   "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS…",
+   "link": "https://huggingface.co/papers/2612.20551",
+   "upvotes": 26,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20551.png",
+   "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
-   "summary": "An action-conditioned video world model is adapted into a robotic data platform that generates audited clips with commanded actions and provenance, improving video quality and action-following while supporting…",
-   "link": "https://huggingface.co/papers/2612.18985",
-   "upvotes": 33,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18985.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and…",
+   "link": "https://huggingface.co/papers/2612.22396",
+   "upvotes": 25,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22396.png",
+   "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
-   "summary": "SuperArt jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds by alternating attention within and across states, improving reconstruction consistency and articulation…",
-   "link": "https://huggingface.co/papers/2612.10413",
-   "upvotes": 24,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10413.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+   "summary": "CoGrow is a self-evolving framework that jointly refines a high-level planner and low-level controllers through execution feedback and online reinforcement learning, improving long-horizon task performance across several…",
+   "link": "https://huggingface.co/papers/2612.18192",
+   "upvotes": 23,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18192.png",
+   "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
-   "summary": "StreamJIT decouples answer preparation from notification delivery using a duplex architecture and temporal notification module to enable low-latency proactive streaming video monitoring, improving request fulfillment…",
-   "link": "https://huggingface.co/papers/2612.15490",
-   "upvotes": 22,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15490.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
+   "summary": "LiveSpace is a training-free framework that incrementally builds online spatial memory from continuous video and uses query-aware plan-retrieve-answer with a frozen MLLM to answer spatial questions accurately and with…",
+   "link": "https://huggingface.co/papers/2612.18693",
+   "upvotes": 17,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18693.png",
+   "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
-   "summary": "CoWISE jointly trains a shared-backbone world model and agent so task outcomes shape the world model’s predictions, improving agent decisions and robustness with small 7B/9B models.",
-   "link": "https://huggingface.co/papers/2612.18226",
-   "upvotes": 19,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18226.png",
-   "published": "2026-12-14T00:00:00.000Z"
+   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+   "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a…",
+   "link": "https://huggingface.co/papers/2612.21970",
+   "upvotes": 12,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21970.png",
+   "published": "2026-12-15T00:00:00.000Z"
   }
  ],
  "releases": [
   {
-   "repo": "mlflow/mlflow",
-   "tag": "v3.12.2",
-   "name": "MLflow 3.12.2",
-   "link": "https://github.com/mlflow/mlflow/releases/tag/v3.12.2",
-   "published": "2026-12-14T09:51:14Z",
+   "repo": "langchain-ai/langgraph",
+   "tag": "cli==0.5.2",
+   "name": "langgraph-cli==0.5.2",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+   "published": "2026-12-15T17:57:10Z",
    "prerelease": false
   },
   {
-   "repo": "langchain-ai/langgraph",
-   "tag": "1.3.3",
-   "name": "langgraph==1.3.3",
-   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
-   "published": "2026-12-12T00:30:23Z",
+   "repo": "livekit/agents",
+   "tag": "livekit-agents@1.9.3",
+   "name": "livekit-agents@1.9.3",
+   "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.3",
+   "published": "2026-12-14T22:03:46Z",
    "prerelease": false
+  },
+  {
+   "repo": "ollama/ollama",
+   "tag": "v0.40.23-rc0",
+   "name": "v0.40.23",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "published": "2026-12-14T20:48:44Z",
+   "prerelease": true
   },
   {
    "repo": "anthropics/claude-code",
-   "tag": "v2.1.346",
-   "name": "v2.1.346",
-   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-   "published": "2026-12-11T19:54:56Z",
+   "tag": "v2.1.347",
+   "name": "v2.1.347",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+   "published": "2026-12-14T19:55:28Z",
    "prerelease": false
+  },
+  {
+   "repo": "openai/openai-agents-python",
+   "tag": "v1.0.0-alpha.7",
+   "name": "OpenAI Agents SDK v1.0.0-alpha.7",
+   "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.7",
+   "published": "2026-12-14T18:53:29Z",
+   "prerelease": true
   },
   {
    "repo": "huggingface/transformers",
@@ -1130,35 +1103,11 @@
    "prerelease": false
   },
   {
-   "repo": "livekit/agents",
-   "tag": "livekit-agents@1.9.2",
-   "name": "livekit-agents@1.9.2",
-   "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.2",
-   "published": "2026-12-10T19:21:57Z",
-   "prerelease": false
-  },
-  {
-   "repo": "openai/openai-agents-python",
-   "tag": "v1.0.0-alpha.6",
-   "name": "OpenAI Agents SDK v1.0.0-alpha.6",
-   "link": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
-   "published": "2026-12-09T05:58:13Z",
-   "prerelease": true
-  },
-  {
    "repo": "vllm-project/vllm",
    "tag": "v0.35.0",
    "name": "v0.35.0",
    "link": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
    "published": "2026-12-08T11:07:57Z",
-   "prerelease": false
-  },
-  {
-   "repo": "ollama/ollama",
-   "tag": "v0.40.22",
-   "name": "v0.40.22",
-   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-   "published": "2026-12-05T16:41:42Z",
    "prerelease": false
   },
   {
