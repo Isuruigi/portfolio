@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:45:16.416Z",
+ "generated_at": "2026-12-16T11:52:05.324Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -19,79 +19,175 @@
    "date": "2026-12-16",
    "items": [
     {
-     "headline": "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says",
-     "summary": "The top 10 percent of companies generate 8.1 times as many output tokens per user as companies in the middle of the pack, up from 4.9 times as many in May, according to OpenAI. AI agents like Codex and Dots are the main drivers: their share…",
-     "link": "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_wall-2.png",
-     "published": "2026-12-15T19:27:47.000Z",
+     "headline": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+     "summary": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+     "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg",
+     "published": "2026-12-16T11:45:00.000Z",
      "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google opens background Computer Use to free Gemini Mac users",
-     "summary": "Google has opened up Computer Use in the free Gemini app for Mac. The AI can fill out web forms or edit photos in the background, leaving your screen and mouse free. The update also adds Apple Mail integration, file creation, and a Windows…",
-     "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
-     "published": "2026-12-15T19:20:13.000Z",
-     "topics": [
-      "Agents",
-      "Models",
       "Infra & MLOps"
      ],
      "also": []
     },
     {
-     "headline": "AI is getting smarter — and better at hiding what it’s up to",
-     "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK414_AI_CVIRGINIA_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-15T19:00:00.000Z",
+     "headline": "ChatGPT and Claude often keep using personal details after agreeing to forget them",
+     "summary": "Using a benchmark called MemCtrl, researchers found that ChatGPT and Claude failed to honor requests to delete personal data in 40 to 65 percent of cases. In one test, ChatGPT filled out forms using 16 of the 24 details it had been asked to…",
+     "link": "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/chatbot-eraser-memory-nano-banana-3.webp",
+     "published": "2026-12-16T11:42:54.000Z",
      "topics": [
-      "Agents",
-      "Policy & safety"
+      "Models",
+      "Infra & MLOps",
+      "Research"
      ],
      "also": []
     },
     {
-     "headline": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
-     "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
-     "link": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
-     "published": "2026-12-15T18:49:20.000Z",
+     "headline": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents",
+     "summary": "NVIDIA has released Nemotron 3.5 Decision, an open 8B decision model for AI agents. It returns a probability for each option in 1 forward pass and scores 66 on the Artificial Analysis Decision Index. The post NVIDIA Releases Nemotron 3.5…",
+     "link": "https://www.marktechpost.com/2026/12/16/nvidia-nemotron-3-5-decision-open-8b-model/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-16T11:04:07.000Z",
+     "topics": [
+      "Agents",
+      "Infra & MLOps"
+     ],
+     "also": [
+      {
+       "source": "TechCrunch",
+       "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+      }
+     ]
+    },
+    {
+     "headline": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+     "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+     "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg",
+     "published": "2026-12-16T11:00:00.000Z",
+     "topics": [
+      "Models",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google's new music model Lyria 4 can weave your guitar riffs and hummed melodies into full songs",
+     "summary": "Google Deepmind has released Lyria 4, a new AI music model that lets users edit individual song sections, lyrics, and stems with text prompts without regenerating the entire track. Users can upload their own recordings, such as guitar…",
+     "link": "https://the-decoder.com/googles-new-music-model-lyria-4-can-weave-your-guitar-riffs-and-hummed-melodies-into-full-songs/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/lyria_4.jpg",
+     "published": "2026-12-16T09:08:30.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": [
+      {
+       "source": "Ars Technica",
+       "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+      }
+     ]
+    },
+    {
+     "headline": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+     "summary": "Muse app will be available only on iOS in India at launch",
+     "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+     "published": "2026-12-16T03:42:00.000Z",
      "topics": [
       "Industry"
      ],
      "also": []
     },
     {
-     "headline": "Deepseek's newest model beat rivals on hacking performance and price",
-     "summary": "Deepseek V4.1 Flash 1214 tops the Blackbox Arena leaderboard. The open-weights model solved 37 of 100 hacking tasks, beating Amazon's Ergo 1.0 and Anthropic's Claude Opus 5. At $1.08 per solution, it's also the cheapest model in the…",
-     "link": "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/deepseek_whale_cyber.png",
-     "published": "2026-12-15T18:47:30.000Z",
+     "headline": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+     "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial. The post Base Labs Releases…",
+     "link": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-16T02:12:42.000Z",
      "topics": [
-      "Models"
+      "Models",
+      "Infra & MLOps"
      ],
      "also": []
     },
     {
-     "headline": "Muse AI now has a Windows app",
-     "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months…",
-     "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-15T18:46:25.000Z",
+     "headline": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+     "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks…",
+     "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-16T01:13:58.000Z",
+     "topics": [
+      "Agents",
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "How Deutsche Telekom turns conversation into connection",
+     "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+     "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+     "source": "OpenAI",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&h=900&fit=fill",
+     "published": "2026-12-16T00:00:00.000Z",
      "topics": [
       "Agents"
      ],
      "also": []
+    },
+    {
+     "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+     "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+     "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/allstate.jpg?resize=1200,628",
+     "published": "2026-12-15T23:48:41.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+     "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+     "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2023/01/GettyImages-1399944506.jpg?resize=1200,701",
+     "published": "2026-12-15T23:35:00.000Z",
+     "topics": [
+      "Business",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Gemini’s computer use is now free on Mac",
+     "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-15T21:45:14.000Z",
+     "topics": [
+      "Agents",
+      "Models"
+     ],
+     "also": [
+      {
+       "source": "The Decoder",
+       "link": "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users/"
+      },
+      {
+       "source": "MarkTechPost",
+       "link": "https://www.marktechpost.com/2026/12/15/openai-skydive-brings-real-time-voice-computer-use-to-chatgpt-on-mac/"
+      }
+     ]
     }
    ]
   },
@@ -132,18 +228,6 @@
      "topics": [
       "Models",
       "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google announces Lyria 4 music AI with more \"creative control\"",
-     "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-     "link": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lyria-4-Flow-Music-copy-1152x648.jpg",
-     "published": "2026-12-15T18:00:31.000Z",
-     "topics": [
-      "Industry"
      ],
      "also": []
     },
@@ -245,6 +329,18 @@
       "Models"
      ],
      "also": []
+    },
+    {
+     "headline": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+     "summary": "",
+     "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+     "source": "Hugging Face",
+     "image": "https://cdn-uploads.huggingface.co/production/uploads/668e37fd9c9aa124a3c867e8/B6XIdSgjxasvDx-HgSSHe.png",
+     "published": "2026-12-15T15:47:52.000Z",
+     "topics": [
+      "Robotics"
+     ],
+     "also": []
     }
    ]
   },
@@ -256,7 +352,7 @@
      "summary": "DeepSeek-V4.1-Flash-1214 is an MIT-licensed update to V4.1-Flash that adds desktop computer use and parallel tool calls. It scores 61.1 on Terminal-Bench 4.1, up from 39.2, at unchanged API prices. The post DeepSeek-V4.1-Flash-1214 Adds…",
      "link": "https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1902-2-scaled.png",
      "published": "2026-12-14T18:23:33.000Z",
      "topics": [
       "Agents",
@@ -414,7 +510,7 @@
      "summary": "Aleph Alpha released Bienenelfe-Mini, an 11.9B English-German MoE model with 0.65B active parameters. It runs on 1 GPU, ships under Apache 2.0, and comes with open checkpoints from every training stage. The post Aleph Alpha Releases…",
      "link": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1902-1-scaled.png",
      "published": "2026-12-13T16:54:20.000Z",
      "topics": [
       "Models",
@@ -652,7 +748,7 @@
      "summary": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research. The post Thinking Machines…",
      "link": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
      "source": "MarkTechPost",
-     "image": "",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-2-scaled.png",
      "published": "2026-12-12T00:56:45.000Z",
      "topics": [
       "Models"
@@ -989,71 +1085,79 @@
  ],
  "papers": [
   {
-   "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-   "summary": "AuxGeoWAM uses an auxiliary geometry diffusion transformer to supervise a robotic policy backbone with ground-truth XYZ point maps, improving manipulation success without requiring geometric inputs at inference.",
-   "link": "https://huggingface.co/papers/2612.21728",
-   "upvotes": 43,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21728.png",
-   "published": "2026-12-15T00:00:00.000Z"
-  },
-  {
-   "title": "CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications",
-   "summary": "CAMEL is a modular multi-agent framework designed to support research on scaling laws of agents through scaling agents, environments, and evolution, and it is empirically validated across over 30 benchmarks.",
-   "link": "https://huggingface.co/papers/2612.18082",
-   "upvotes": 34,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18082.png",
-   "published": "2026-12-15T00:00:00.000Z"
-  },
-  {
-   "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-   "summary": "A pretrained video-diffusion 3D point tracker is repurposed as a manipulation policy that forecasts dense 3D scene motion and predicts robot actions, enabling zero-shot real-world transfer and adaptation from few…",
-   "link": "https://huggingface.co/papers/2612.22942",
-   "upvotes": 26,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22942.png",
-   "published": "2026-12-15T00:00:00.000Z"
-  },
-  {
-   "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-   "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS…",
-   "link": "https://huggingface.co/papers/2612.20551",
-   "upvotes": 26,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.20551.png",
-   "published": "2026-12-15T00:00:00.000Z"
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "summary": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+   "link": "https://huggingface.co/papers/2612.22573",
+   "upvotes": 140,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22573.png",
+   "published": "2026-12-16T00:00:00.000Z"
   },
   {
    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
    "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and…",
    "link": "https://huggingface.co/papers/2612.22396",
-   "upvotes": 25,
+   "upvotes": 59,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22396.png",
    "published": "2026-12-15T00:00:00.000Z"
   },
   {
-   "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
-   "summary": "CoGrow is a self-evolving framework that jointly refines a high-level planner and low-level controllers through execution feedback and online reinforcement learning, improving long-horizon task performance across several…",
-   "link": "https://huggingface.co/papers/2612.18192",
-   "upvotes": 23,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18192.png",
-   "published": "2026-12-15T00:00:00.000Z"
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "summary": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
+   "link": "https://huggingface.co/papers/2612.22951",
+   "upvotes": 54,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.22951.png",
+   "published": "2026-12-16T00:00:00.000Z"
   },
   {
-   "title": "LiveSpace: Online Spatial Memory and Real-Time Reasoning for Streaming Spatial Intelligence",
-   "summary": "LiveSpace is a training-free framework that incrementally builds online spatial memory from continuous video and uses query-aware plan-retrieve-answer with a frozen MLLM to answer spatial questions accurately and with…",
-   "link": "https://huggingface.co/papers/2612.18693",
-   "upvotes": 17,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.18693.png",
-   "published": "2026-12-15T00:00:00.000Z"
+   "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+   "summary": "AV-DuplexBench provides a unified full-duplex audio-visual benchmark evaluating whether assistants should change or preserve behavior across speaking/silent states and audio/visual cues, while revealing gaps in current…",
+   "link": "https://huggingface.co/papers/2612.11004",
+   "upvotes": 34,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11004.png",
+   "published": "2026-12-16T00:00:00.000Z"
   },
   {
-   "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-   "summary": "Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. As the policy improves, more fixed tasks become trivially solved, while those out of reach stay unsolved; neither provides a…",
-   "link": "https://huggingface.co/papers/2612.21970",
-   "upvotes": 12,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21970.png",
-   "published": "2026-12-15T00:00:00.000Z"
+   "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
+   "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public…",
+   "link": "https://huggingface.co/papers/2612.21257",
+   "upvotes": 30,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21257.png",
+   "published": "2026-12-16T00:00:00.000Z"
+  },
+  {
+   "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
+   "summary": "A large-scale vision-tactile-language-action dataset and a hierarchical visuo-tactile world action model with tactile feedback at execution and prediction levels improve real-world manipulation success, robustness, and…",
+   "link": "https://huggingface.co/papers/2612.13532",
+   "upvotes": 27,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13532.png",
+   "published": "2026-12-16T00:00:00.000Z"
+  },
+  {
+   "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+   "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or…",
+   "link": "https://huggingface.co/papers/2612.24800",
+   "upvotes": 27,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.24800.png",
+   "published": "2026-12-16T00:00:00.000Z"
+  },
+  {
+   "title": "Finding scientific opportunities for artificial intelligence",
+   "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to…",
+   "link": "https://huggingface.co/papers/2612.23625",
+   "upvotes": 16,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.23625.png",
+   "published": "2026-12-16T00:00:00.000Z"
   }
  ],
  "releases": [
+  {
+   "repo": "anthropics/claude-code",
+   "tag": "v2.1.348",
+   "name": "v2.1.348",
+   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348",
+   "published": "2026-12-15T20:07:02Z",
+   "prerelease": false
+  },
   {
    "repo": "langchain-ai/langgraph",
    "tag": "cli==0.5.2",
@@ -1072,19 +1176,11 @@
   },
   {
    "repo": "ollama/ollama",
-   "tag": "v0.40.23-rc0",
+   "tag": "v0.40.23-rc2",
    "name": "v0.40.23",
-   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+   "link": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
    "published": "2026-12-14T20:48:44Z",
    "prerelease": true
-  },
-  {
-   "repo": "anthropics/claude-code",
-   "tag": "v2.1.347",
-   "name": "v2.1.347",
-   "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-   "published": "2026-12-14T19:55:28Z",
-   "prerelease": false
   },
   {
    "repo": "openai/openai-agents-python",
