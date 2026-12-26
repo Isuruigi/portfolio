@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:45:33.438Z",
+ "generated_at": "2026-12-26T06:28:00.575Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,8 +16,107 @@
  ],
  "days": [
   {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "headline": "2026 was the year AI pace-quitting became a thing",
+     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
+     "published": "2026-12-25T23:25:29.000Z",
+     "topics": [
+      "Research",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+     "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in…",
+     "link": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+     "published": "2026-12-25T19:35:47.000Z",
+     "topics": [
+      "Agents",
+      "Models",
+      "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+     "summary": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new…",
+     "link": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+     "published": "2026-12-25T18:45:28.000Z",
+     "topics": [
+      "Agents",
+      "Infra & MLOps"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "items": [
+    {
+     "headline": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+     "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without…",
+     "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+     "published": "2026-12-25T14:43:05.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": [
+      {
+       "source": "The Verge",
+       "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+     "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers…",
+     "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
+     "published": "2026-12-25T14:32:20.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Jensen Huang and the dark side of the founder myth",
+     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-25T12:00:00.000Z",
+     "topics": [
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+     "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks…",
+     "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+     "published": "2026-12-25T10:15:53.000Z",
+     "topics": [
+      "Agents",
+      "Research"
+     ],
+     "also": []
+    },
     {
      "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -794,228 +893,83 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-19",
-   "items": [
-    {
-     "headline": "The year AI got better, and the backlash got worse",
-     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models…",
-     "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-19T15:00:00.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-     "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are…",
-     "link": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png",
-     "published": "2026-12-19T14:30:32.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-     "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs…",
-     "link": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
-     "published": "2026-12-19T14:17:14.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Of course AI can’t make GTA VI",
-     "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement…",
-     "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-19T14:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Our favorite Installer things of 2026",
-     "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been…",
-     "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-19T13:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-     "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-     "link": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b25bd962bdb6e6f9d6ba7c1/master/pass/Kernel-Panic-Data-Exposure-Risk-Security.jpg",
-     "published": "2026-12-19T13:00:00.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-     "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared…",
-     "link": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg",
-     "published": "2026-12-19T12:48:12.000Z",
-     "topics": [
-      "Agents",
-      "Research",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-     "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-     "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b185250bd095ab69d2dd6bb/master/pass/What-Dune-Teaches-Us-About-AI-Warfare-Culture.jpg",
-     "published": "2026-12-19T11:00:00.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
-     "summary": "Liquid AI released ParaTTT, a method that parallelizes test-time training layers with deep MLP memories. Its 340M model trains 7.3× faster than TTT-MLP and beats Gated DeltaNet and Mamba-2 on SWDE and FDA document extraction. The post…",
-     "link": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
-     "source": "MarkTechPost",
-     "image": "",
-     "published": "2026-12-19T09:26:59.000Z",
-     "topics": [
-      "RAG & search"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
-     "summary": "Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index. The post Meta Releases Muse…",
-     "link": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
-     "source": "MarkTechPost",
-     "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f399.png",
-     "published": "2026-12-19T01:33:27.000Z",
-     "topics": [
-      "Voice AI",
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-     "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2024/11/Martin-Casado-a16z.jpg?resize=1200,800",
-     "published": "2026-12-18T23:43:27.000Z",
-     "topics": [
-      "Business",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-     "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
-     "published": "2026-12-18T22:19:44.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference…",
-   "link": "https://huggingface.co/papers/2612.39766",
-   "upvotes": 206,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39766.png",
-   "published": "2026-12-24T00:00:00.000Z"
-  },
-  {
-   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-   "summary": "A gradient-projection method for LoRA-based multimodal continual instruction tuning reduces catastrophic forgetting by attenuating update components aligned with dominant recent gradient directions.",
-   "link": "https://huggingface.co/papers/2612.32044",
-   "upvotes": 64,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32044.png",
-   "published": "2026-12-24T00:00:00.000Z"
-  },
-  {
-   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental…",
-   "link": "https://huggingface.co/papers/2612.39353",
-   "upvotes": 43,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39353.png",
+   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken…",
+   "link": "https://huggingface.co/papers/2612.41291",
+   "upvotes": 134,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
    "published": "2026-12-25T00:00:00.000Z"
   },
   {
-   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives…",
-   "link": "https://huggingface.co/papers/2612.32186",
-   "upvotes": 41,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32186.png",
-   "published": "2026-12-25T00:00:00.000Z"
-  },
-  {
-   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-   "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm…",
-   "link": "https://huggingface.co/papers/2612.34004",
-   "upvotes": 38,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34004.png",
-   "published": "2026-12-24T00:00:00.000Z"
-  },
-  {
-   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
-   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without…",
-   "link": "https://huggingface.co/papers/2612.39578",
-   "upvotes": 29,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39578.png",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
+   "link": "https://huggingface.co/papers/2612.41450",
+   "upvotes": 103,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
    "published": "2026-12-25T00:00:00.000Z"
   },
   {
    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
    "summary": "General intelligence is reframed as a persistent, self-evolving organization of foundation-model agents that adapts roles, communication, shared memory, and safety rules, with evidence of gains over fixed pipelines and…",
    "link": "https://huggingface.co/papers/2612.31967",
-   "upvotes": 26,
+   "upvotes": 79,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.31967.png",
    "published": "2026-12-25T00:00:00.000Z"
   },
   {
-   "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-   "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must…",
-   "link": "https://huggingface.co/papers/2612.39200",
-   "upvotes": 23,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39200.png",
-   "published": "2026-12-24T00:00:00.000Z"
+   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+   "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives…",
+   "link": "https://huggingface.co/papers/2612.32186",
+   "upvotes": 72,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.32186.png",
+   "published": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+   "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental…",
+   "link": "https://huggingface.co/papers/2612.39353",
+   "upvotes": 47,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39353.png",
+   "published": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+   "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without…",
+   "link": "https://huggingface.co/papers/2612.39578",
+   "upvotes": 36,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39578.png",
+   "published": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+   "summary": "LLaVA-OneVision-2.5 unifies offline and streaming video understanding using codec-based tokenization and a fork-and-commit duplex inference architecture, enabling efficient full-frame-rate perception and competitive…",
+   "link": "https://huggingface.co/papers/2612.38897",
+   "upvotes": 32,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.38897.png",
+   "published": "2026-12-25T00:00:00.000Z"
+  },
+  {
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We…",
+   "link": "https://huggingface.co/papers/2612.41368",
+   "upvotes": 31,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41368.png",
+   "published": "2026-12-25T00:00:00.000Z"
   }
  ],
  "releases": [
+  {
+   "repo": "vllm-project/vllm",
+   "tag": "v0.36.0",
+   "name": "v0.36.0",
+   "link": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+   "published": "2026-12-25T10:21:27Z",
+   "prerelease": false
+  },
   {
    "repo": "openai/openai-agents-python",
    "tag": "v0.30.0",
@@ -1070,14 +1024,6 @@
    "name": "v1.19.0",
    "link": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
    "published": "2026-12-18T04:07:17Z",
-   "prerelease": false
-  },
-  {
-   "repo": "huggingface/transformers",
-   "tag": "v5.27.1",
-   "name": "Patch release v5.27.1",
-   "link": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
-   "published": "2026-12-11T15:38:15Z",
    "prerelease": false
   }
  ]
