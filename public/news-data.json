@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:13:20.092Z",
+ "generated_at": "2026-12-29T07:33:32.854Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,57 +16,240 @@
  ],
  "days": [
   {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "items": [
     {
-     "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "headline": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
+     "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is…",
+     "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-29T03:48:13.000Z",
+     "topics": [
+      "Models",
+      "Research"
+     ],
+     "also": [
+      {
+       "source": "The Decoder",
+       "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
+      },
+      {
+       "source": "Google DeepMind",
+       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      }
+     ]
+    },
+    {
+     "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
-     "published": "2026-12-27T22:15:00.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+     "published": "2026-12-28T22:30:28.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "What Is a Token Factory? How It Works, Costs and Limits",
+     "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and…",
+     "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning-150x150.png",
+     "published": "2026-12-28T21:47:17.000Z",
      "topics": [
       "Infra & MLOps"
      ],
      "also": []
     },
     {
-     "headline": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
-     "summary": "A field guide to 12 voice AI technologies that defined 2026, from full-duplex models to deepfake detection. Each section covers how it works, the best tools and where it breaks. The post From Full-Duplex Models to Voice Computer Use: Top 12…",
-     "link": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
-     "source": "MarkTechPost",
-     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/voice-ai-technologies-2026-01-full-duplex-voice-models-150x150.png",
-     "published": "2026-12-27T21:30:22.000Z",
-     "topics": [
-      "Voice AI",
-      "Agents",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-     "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-     "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "headline": "Can a word-guessing game keep AI under control?",
+     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
-     "published": "2026-12-27T19:32:22.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+     "published": "2026-12-28T21:27:00.000Z",
      "topics": [
-      "Models",
-      "Policy & safety"
+      "Industry"
      ],
      "also": []
     },
     {
-     "headline": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
-     "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA…",
-     "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2025/05/google_gemini_logo_variations-2.png",
-     "published": "2026-12-27T18:35:03.000Z",
+     "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
+     "published": "2026-12-28T20:33:01.000Z",
      "topics": [
-      "Models",
-      "Policy & safety"
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+     "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count…",
+     "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
+     "published": "2026-12-28T18:41:12.000Z",
+     "topics": [
+      "Agents",
+      "Infra & MLOps",
+      "Models"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "headline": "What Is MCP? How It Works, What It Costs and Where It Fails",
+     "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and…",
+     "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
+     "published": "2026-12-28T16:51:35.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "6 ways to stick to your 2027 resolutions with Search",
+     "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+     "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+     "published": "2026-12-28T16:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Anthropic faces criticism over hidden data collection in Claude apps",
+     "summary": "Anthropic has shut down a device verification test in Claude Desktop after a user reported that a module called \"Umber Finch\" ran 153 system queries and tracked keyboard and mouse activity during testing. Anthropic's Addy Osmani said the…",
+     "link": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png",
+     "published": "2026-12-28T15:38:17.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Users could be liable for what AI agents do, even when they have little control over them",
+     "summary": "AI providers can act as \"shadow principals,\" steering software behind the scenes while leaving users on the hook for its mistakes, researchers at Harvard, Stanford, and MIT warn. About 40 percent of 88 system prompts reviewed contained…",
+     "link": "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_net_steering_control_agents.jpg",
+     "published": "2026-12-28T15:14:57.000Z",
+     "topics": [
+      "Agents",
+      "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+     "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-28T15:13:10.000Z",
+     "topics": [
+      "Policy & safety",
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "2026 was the year that AI changed security forever",
+     "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+     "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
+     "published": "2026-12-28T13:00:38.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "I’m ready to hand my inbox over to AI",
+     "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-28T13:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The year AI broke our faith in the written world",
+     "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of…",
+     "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-28T12:30:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+     "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there's no blanket ban on AI agents. The article Google will ban AI…",
+     "link": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png",
+     "published": "2026-12-28T11:45:23.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Math Drama Is Officially the Sexiest Drama",
+     "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+     "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b230a3af4cec4f5c1498e0e/master/pass/Spicy%20math%20final.jpg",
+     "published": "2026-12-28T11:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The Most Dangerous People on the Internet in 2026",
+     "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+     "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b2983a50d537a7a1bfab817/master/pass/Security_The%20Most%20Dangerous%20People%20on%20the%20Internet%20in%202026_v1.jpg",
+     "published": "2026-12-28T10:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "What Is a Decision Model? How It Works, Best Models and Limits",
+     "summary": "A decision model is an AI model that picks from answers you define and returns a probability for each one. This guide explains how decision models work, how they compare with LLMs, which models lead and where they fail. The post What Is a…",
+     "link": "https://www.marktechpost.com/2026/12/28/what-is-a-decision-model/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-decision-model-01-meaning-150x150.png",
+     "published": "2026-12-28T09:55:58.000Z",
+     "topics": [
+      "Models"
      ],
      "also": []
     }
@@ -97,18 +280,6 @@
      "topics": [
       "Models",
       "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Dedicated cryptanalysis safeguards for Gemini",
-     "summary": "",
-     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-     "source": "Google DeepMind",
-     "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
-     "published": "2026-12-27T14:50:31.000Z",
-     "topics": [
-      "Models"
      ],
      "also": []
     },
@@ -200,7 +371,7 @@
     },
     {
      "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+     "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
      "source": "TechCrunch",
      "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
@@ -250,6 +421,18 @@
      "topics": [
       "Models",
       "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+     "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI…",
+     "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992818-scaled.png",
+     "published": "2026-12-26T11:16:24.000Z",
+     "topics": [
+      "Robotics"
      ],
      "also": []
     },
@@ -317,12 +500,7 @@
      "topics": [
       "Policy & safety"
      ],
-     "also": [
-      {
-       "source": "The Verge",
-       "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"
-      }
-     ]
+     "also": []
     },
     {
      "headline": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
@@ -476,12 +654,7 @@
       "Models",
       "Policy & safety"
      ],
-     "also": [
-      {
-       "source": "MarkTechPost",
-       "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/"
-      }
-     ]
+     "also": []
     },
     {
      "headline": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
@@ -690,174 +863,14 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-22",
-   "items": [
-    {
-     "headline": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-     "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-     "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b296a6cc60b182103d62d2b/master/pass/Security_Exclusive-Anthropic.gif",
-     "published": "2026-12-22T18:00:43.000Z",
-     "topics": [
-      "Models",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-     "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-     "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305160328-1024x648.jpg",
-     "published": "2026-12-22T17:20:26.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-     "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-     "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
-     "published": "2026-12-22T16:41:50.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-     "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-     "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
-     "published": "2026-12-22T15:45:15.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Are we in the middle of the next crypto war?",
-     "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-     "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/04/nsa-surveillance-525618310.jpg?resize=1200,800",
-     "published": "2026-12-22T15:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic filters out select training data that could turn Claude against the company",
-     "summary": "Anthropic says in its own system card that it filters out training data that \"could turn Claude against Anthropic.\" That includes criticism of the company's stance on model welfare. Anthropic researcher Samuel Marks says the filters are…",
-     "link": "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png",
-     "published": "2026-12-22T14:47:18.000Z",
-     "topics": [
-      "Models",
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Amazon opens its product catalog to AI assistant Instinct",
-     "summary": "US startup Instinct is bringing Amazon's \"Alexa for Shopping\" AI service to iMessage and RCS to deliver product recommendations right in the chat. The suggestions draw on personal details from past conversations, like your budget and…",
-     "link": "https://the-decoder.com/amazon-opens-its-product-catalog-to-ai-assistant-instinct/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/amazon_instinct.jpg",
-     "published": "2026-12-22T14:16:48.000Z",
-     "topics": [
-      "Agents",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
-     "summary": "Moonshot's Kimi K3.2 Flash scores 43 points on the Intelligence Index, matching the company's Pro model. Moonshot plans to charge just $0.30 per million input tokens, but Flash generates an average of 277,000 output tokens per task, eating…",
-     "link": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/06/kimi_logo.png",
-     "published": "2026-12-22T14:12:59.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Bringing real-time security oversight to AI agents",
-     "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-     "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-     "source": "Google DeepMind",
-     "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
-     "published": "2026-12-22T14:02:46.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
-     "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine…",
-     "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-22T13:27:18.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "An update on OpenAI’s approach to safety cases",
-     "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-     "link": "https://openai.com/index/openai-safety-cases-update",
-     "source": "OpenAI",
-     "image": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
-     "published": "2026-12-22T12:00:00.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-     "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
-     "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b230a3c937e836bbabb52b7/master/pass/Practical%20effects%20final.jpg",
-     "published": "2026-12-22T11:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-   "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken…",
-   "link": "https://huggingface.co/papers/2612.41291",
-   "upvotes": 238,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41291.png",
-   "published": "2026-12-25T00:00:00.000Z"
-  },
-  {
    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
    "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
    "link": "https://huggingface.co/papers/2612.41450",
-   "upvotes": 189,
+   "upvotes": 194,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
    "published": "2026-12-25T00:00:00.000Z"
   },
@@ -865,7 +878,7 @@
    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
    "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and…",
    "link": "https://huggingface.co/papers/2612.41456",
-   "upvotes": 47,
+   "upvotes": 91,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
    "published": "2026-12-28T00:00:00.000Z"
   },
@@ -873,44 +886,60 @@
    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
    "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal…",
    "link": "https://huggingface.co/papers/2612.34357",
-   "upvotes": 37,
+   "upvotes": 56,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34357.png",
    "published": "2026-12-28T00:00:00.000Z"
-  },
-  {
-   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-   "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We…",
-   "link": "https://huggingface.co/papers/2612.41368",
-   "upvotes": 34,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41368.png",
-   "published": "2026-12-25T00:00:00.000Z"
   },
   {
    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
    "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
    "link": "https://huggingface.co/papers/2612.37610",
-   "upvotes": 16,
+   "upvotes": 30,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37610.png",
    "published": "2026-12-28T00:00:00.000Z"
   },
   {
-   "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-   "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two…",
-   "link": "https://huggingface.co/papers/2612.40502",
-   "upvotes": 15,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.40502.png",
-   "published": "2026-12-25T00:00:00.000Z"
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+   "summary": "A declarative temporal policy language with precomputed checks and corrective feedback steers LLM agents toward policy-compliant task completion, improving accuracy on benchmarks.",
+   "link": "https://huggingface.co/papers/2612.39241",
+   "upvotes": 16,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39241.png",
+   "published": "2026-12-28T00:00:00.000Z"
   },
   {
-   "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
-   "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the…",
-   "link": "https://huggingface.co/papers/2612.41441",
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+   "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across…",
+   "link": "https://huggingface.co/papers/2612.41334",
    "upvotes": 15,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41441.png",
-   "published": "2026-12-25T00:00:00.000Z"
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41334.png",
+   "published": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
+   "link": "https://huggingface.co/papers/2612.37545",
+   "upvotes": 14,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37545.png",
+   "published": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+   "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either…",
+   "link": "https://huggingface.co/papers/2612.27098",
+   "upvotes": 14,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27098.png",
+   "published": "2026-12-28T00:00:00.000Z"
   }
  ],
  "releases": [
+  {
+   "repo": "langchain-ai/langgraph",
+   "tag": "checkpointpostgres==3.3.1",
+   "name": "langgraph-checkpoint-postgres==3.3.1",
+   "link": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+   "published": "2026-12-29T05:17:54Z",
+   "prerelease": false
+  },
   {
    "repo": "vllm-project/vllm",
    "tag": "v0.36.0",
@@ -949,14 +978,6 @@
    "name": "livekit-agents@1.9.7",
    "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
    "published": "2026-12-22T21:06:19Z",
-   "prerelease": false
-  },
-  {
-   "repo": "langchain-ai/langgraph",
-   "tag": "1.3.6",
-   "name": "langgraph==1.3.6",
-   "link": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
-   "published": "2026-12-22T18:54:43Z",
    "prerelease": false
   },
   {
