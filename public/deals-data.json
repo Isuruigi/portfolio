@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:33:35.578Z",
+  "generated_at": "2026-12-30T06:59:36.791Z",
   "window_days": 14,
   "free_tiers": [
     {
@@ -45,13 +45,6 @@
       "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
     },
     {
-      "name": "ogcut",
-      "url": "https://ogcut.rjdp.space",
-      "line": "Screenshots and Open Graph images from a URL. 100 renders a month free, and cached repeats do not count.",
-      "category": "APIs & data",
-      "via": "https://github.com/ripienaar/free-for-dev#apis-data-and-ml"
-    },
-    {
       "name": "Valinvo",
       "url": "https://valinvo.bmk-hub.com",
       "line": "API that creates and validates XRechnung, ZUGFeRD / Factur-X and Peppol BIS invoices. Free for 100 documents a month with a free key, or 2 invoices a day without a key.",
@@ -64,13 +57,6 @@
       "line": "Ultra cheap ci runners, 5x cheaper then github with great performance. Free plan includes up to 12,000 vCPU-minutes every month (6,000 minutes on a 2 vCPU machine), no…",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#ci-and-cd"
-    },
-    {
-      "name": "defectly.ai",
-      "url": "https://defectly.ai",
-      "line": "AI browser tester for staging or any lower environment, which you own and pull request… Public repositories scan free; private repositories start with free welcome…",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#testing"
     },
     {
       "name": "Peekgate",
@@ -108,46 +94,11 @@
       "via": "https://github.com/ripienaar/free-for-dev#monitoring"
     },
     {
-      "name": "Ralue",
-      "url": "https://ralue.app",
-      "line": "Centralized career profile syncing LinkedIn, GitHub, Credly, WordPress, and Jira, with… Free tier includes 1 watermark-free active resume, 5 templates, and AI credits.",
-      "category": "Learning",
-      "via": "https://github.com/ripienaar/free-for-dev#education-and-career-development"
-    },
-    {
-      "name": "automasend",
-      "url": "https://automasend.com",
-      "line": "Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Microsoft… Free tier includes 2 custom domains, unlimited aliases, 1,000 forwarded…",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#email"
-    },
-    {
       "name": "ValidBounce",
       "url": "https://validbounce.io/",
       "line": "Email verification by web app, bulk upload and REST API. Free tier: 100 free credits after email confirmation, then 100 more renewed automatically each month, no credit…",
       "category": "Dev tools",
       "via": "https://github.com/ripienaar/free-for-dev#email"
-    },
-    {
-      "name": "VerificarEmails",
-      "url": "https://www.verificaremails.com/en/",
-      "line": "Email verification service, you can validate each email address by form, on bulk by using… Free without register.",
-      "category": "Dev tools",
-      "via": "https://github.com/ripienaar/free-for-dev#email"
-    },
-    {
-      "name": "Claix",
-      "url": "https://www.claix.dev/",
-      "line": "SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting… Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1…",
-      "category": "AI & ML",
-      "via": "https://github.com/ripienaar/free-for-dev#generative-ai"
-    },
-    {
-      "name": "Weflayr",
-      "url": "https://weflayr.com/",
-      "line": "Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is…",
-      "category": "AI & ML",
-      "via": "https://github.com/ripienaar/free-for-dev#generative-ai"
     },
     {
       "name": "Railway",
@@ -169,13 +120,6 @@
       "line": "Deploy Python or Node.js applications on a Swiss infrastructure for absolutely free, no credit card needed. The free tier gives you 0.25vCPU 256MiB RAM and 2GiB Storage…",
       "category": "Cloud & hosting",
       "via": "https://github.com/ripienaar/free-for-dev#paas"
-    },
-    {
-      "name": "BitHut",
-      "url": "https://bithut.app",
-      "line": "Smart hosting for sites, bots and scripts with one shared memory for the whole team. Free plan: one static site with no time limit, a custom domain with HTTPS and CDN…",
-      "category": "Cloud & hosting",
-      "via": "https://github.com/ripienaar/free-for-dev#web-hosting"
     },
     {
       "name": "Hoody",
@@ -220,15 +164,7 @@
       "via": "https://github.com/ripienaar/free-for-dev#storage-and-media-processing"
     }
   ],
-  "hacker_news": [
-    {
-      "title": "Paraph – Self-hosted Google Docs-style collaboration for Markdown",
-      "url": "https://github.com/mr-karan/paraph",
-      "discussion": "https://news.ycombinator.com/item?id=51010129",
-      "points": 71,
-      "date": "2026-12-22"
-    }
-  ],
+  "hacker_news": [],
   "in_the_news": [
     {
       "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
@@ -238,89 +174,80 @@
     }
   ],
   "link_check": {
-    "checked_at": "2026-12-29",
+    "checked_at": "2026-12-30",
     "results": {
       "https://developers.cloudflare.com/workers-ai/platform/pricing/": "ok",
       "https://developers.cloudflare.com/workers/platform/pricing/": "ok",
-      "https://huggingface.co/pricing": "ok",
       "https://console.groq.com/docs/rate-limits": "ok",
-      "https://ollama.com": "ok",
+      "https://huggingface.co/pricing": "ok",
       "https://supabase.com/pricing": "ok",
-      "https://qdrant.tech/pricing/": "ok",
+      "https://ollama.com": "ok",
       "https://neon.com/pricing": "ok",
       "https://cloud.google.com/startup": "ok",
       "https://www.jetbrains.com/academy/student-pack/": "ok",
+      "https://qdrant.tech/pricing/": "ok",
       "https://www.deeplearning.ai/courses/": "ok",
       "https://huggingface.co/learn": "ok",
-      "https://www.kaggle.com/learn": "ok",
-      "https://www.microsoft.com/en-us/startups": "ok",
-      "https://aws.amazon.com/startups/credits": "ok",
-      "https://openrouter.ai/docs/api/reference/limits": "ok",
-      "https://course.fast.ai": "ok",
       "https://www.nvidia.com/en-us/startups/": "ok",
+      "https://course.fast.ai": "ok",
+      "https://www.kaggle.com/learn": "ok",
+      "https://aws.amazon.com/startups/credits": "ok",
       "https://livekit.io/pricing": "ok",
+      "https://openrouter.ai/docs/api/reference/limits": "ok",
+      "https://www.microsoft.com/en-us/startups": "ok",
       "https://ai.google.dev/gemini-api/docs/pricing": "ok",
       "https://azure.microsoft.com/en-us/free/students": "ok",
       "https://education.github.com/pack": "ok"
     }
   },
   "icons": {
-    "carimageryapi.com": true,
-    "hyjobs.io": true,
     "netapi.com": true,
-    "valinvo.bmk-hub.com": true,
-    "defectly.ai": true,
-    "usewolfsms.com": true,
-    "ralue.app": true,
-    "automasend.com": true,
     "railway.com": true,
-    "claix.dev": true,
-    "weflayr.com": true,
-    "verificaremails.com": true,
-    "zexahost.org": true,
-    "reverhost.com": false,
-    "bithut.app": true,
-    "hoody.com": true,
-    "docs.yugabyte.com": true,
     "upstash.com": true,
-    "getunderpass.com": true,
-    "github.com": true,
     "wired.com": true,
     "ai.google.dev": true,
     "console.groq.com": true,
-    "openrouter.ai": true,
     "developers.cloudflare.com": true,
+    "openrouter.ai": true,
+    "zipline.fast": false,
     "ollama.com": true,
-    "qdrant.tech": true,
-    "livekit.io": true,
     "supabase.com": true,
-    "azure.microsoft.com": true,
-    "jetbrains.com": true,
-    "neon.com": true,
-    "aws.amazon.com": true,
-    "cloud.google.com": true,
     "huggingface.co": true,
+    "qdrant.tech": true,
+    "neon.com": true,
+    "livekit.io": true,
+    "azure.microsoft.com": true,
+    "aws.amazon.com": true,
+    "jetbrains.com": true,
     "microsoft.com": true,
     "nvidia.com": true,
-    "education.github.com": true,
+    "cloud.google.com": true,
     "course.fast.ai": false,
-    "deeplearning.ai": false,
-    "kaggle.com": true,
-    "mailpeel.com": false,
-    "mockapi.com": true,
-    "prontaro.com": true,
+    "education.github.com": true,
     "peekgate.com": true,
+    "mailpeel.com": false,
+    "deeplearning.ai": false,
+    "mockapi.com": true,
     "urlchart.com": false,
-    "zipline.fast": false,
-    "ogcut.rjdp.space": false,
+    "docs.yugabyte.com": true,
+    "prontaro.com": true,
+    "kaggle.com": true,
+    "usewolfsms.com": true,
+    "hoody.com": true,
+    "reverhost.com": false,
+    "getunderpass.com": true,
     "aceituno.io": true,
     "hollowbeat.com": false,
+    "valinvo.bmk-hub.com": true,
+    "carimageryapi.com": true,
     "validbounce.io": true,
+    "zexahost.org": true,
+    "amonit.dev": false,
     "ezdis.net": true,
-    "amonit.dev": false
+    "hyjobs.io": true
   },
   "sources": {
-    "free_for_dev": "ok (e6e4dd2 (1424 entries) -> today (1462), since 2026-12-15)",
+    "free_for_dev": "ok (01badaa (1433 entries) -> today (1461), since 2026-12-16)",
     "hacker_news": "ok",
     "news": "ok",
     "links": "ok"

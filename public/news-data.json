@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:33:32.854Z",
+ "generated_at": "2026-12-30T06:59:33.649Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,89 +16,230 @@
  ],
  "days": [
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "items": [
     {
-     "headline": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon",
-     "summary": "Google DeepMind is rolling out Gemini cryptanalysis safeguards on Carbon and Neon to stop help with breaking widely used cryptography. Post-quantum migration, security reviews and textbook study stay allowed, but no refusal rate is…",
-     "link": "https://www.marktechpost.com/2026/12/28/google-deepmind-gemini-cryptanalysis-safeguards/",
-     "source": "MarkTechPost",
-     "image": "",
-     "published": "2026-12-29T03:48:13.000Z",
-     "topics": [
-      "Models",
-      "Research"
-     ],
-     "also": [
-      {
-       "source": "The Decoder",
-       "link": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/"
-      },
-      {
-       "source": "Google DeepMind",
-       "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-      }
-     ]
-    },
-    {
-     "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
-     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-     "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+     "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+     "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
-     "published": "2026-12-28T22:30:28.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "What Is a Token Factory? How It Works, Costs and Limits",
-     "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and…",
-     "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
-     "source": "MarkTechPost",
-     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-a-token-factory-01-meaning-150x150.png",
-     "published": "2026-12-28T21:47:17.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Can a word-guessing game keep AI under control?",
-     "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-     "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
-     "published": "2026-12-28T21:27:00.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+     "published": "2026-12-30T00:02:26.000Z",
      "topics": [
       "Industry"
      ],
      "also": []
     },
     {
-     "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-     "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-     "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+     "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+     "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
      "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800",
-     "published": "2026-12-28T20:33:01.000Z",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
+     "published": "2026-12-29T23:23:56.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-29T22:44:41.000Z",
      "topics": [
       "Business"
      ],
      "also": []
     },
     {
-     "headline": "Vague prompts are holding your AI coding agent back, new benchmark shows",
-     "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions for programming tasks instead of detailed hints. Even the top performer, Claude Fable 5, scores just 34.6 percent when both correctness and code quality count…",
-     "link": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png",
-     "published": "2026-12-28T18:41:12.000Z",
+     "headline": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+     "summary": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech…",
+     "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-29T22:26:25.000Z",
      "topics": [
-      "Agents",
+      "Voice AI"
+     ],
+     "also": []
+    },
+    {
+     "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+     "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+     "published": "2026-12-29T20:15:00.000Z",
+     "topics": [
+      "Robotics",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+     "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The…",
+     "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
+     "published": "2026-12-29T19:06:07.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "headline": "Hacker steals code from two of Google's Gemini AI models",
+     "summary": "Google says an attacker exploited a vulnerability involving an employee's credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs…",
+     "link": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg",
+     "published": "2026-12-29T17:35:23.000Z",
+     "topics": [
+      "Models",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+     "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+     "published": "2026-12-29T16:05:00.000Z",
+     "topics": [
+      "Robotics",
       "Infra & MLOps",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+     "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+     "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+     "published": "2026-12-29T15:45:00.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "60 of our biggest announcements in 2026",
+     "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+     "published": "2026-12-29T15:00:00.000Z",
+     "topics": [
       "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The latest AI news we announced in December 2026",
+     "summary": "Here are Google’s latest AI updates from December 2026",
+     "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+     "source": "Google AI",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+     "published": "2026-12-29T15:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+     "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent…",
+     "link": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg",
+     "published": "2026-12-29T14:02:07.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "PlayStation has been training AI on your personal data for months",
+     "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation…",
+     "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-29T13:57:14.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Claude’s office suite is a logical step toward workplace slopification",
+     "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-29T13:00:00.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "A guide to Congress’ big plans for Big Tech",
+     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and…",
+     "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-29T13:00:00.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+     "summary": "OpenAI is telling employees to prioritize revenue over user growth as it targets an IPO in the first half of 2027, according to the Financial Times. President Greg Brockman is urging staff to use computing power more efficiently, while most…",
+     "link": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png",
+     "published": "2026-12-29T11:00:10.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Get Ready for AI in Your Brain",
+     "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
+     "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b230a3af4f7a34065314ac7/master/pass/Ai%20in%20your%20brain%20final.jpg",
+     "published": "2026-12-29T11:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The Worst Hacks of 2026",
+     "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+     "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+     "published": "2026-12-29T10:00:00.000Z",
+     "topics": [
+      "Agents"
      ],
      "also": []
     }
@@ -280,6 +421,18 @@
      "topics": [
       "Models",
       "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Dedicated cryptanalysis safeguards for Gemini",
+     "summary": "",
+     "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+     "source": "Google DeepMind",
+     "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+     "published": "2026-12-27T14:50:31.000Z",
+     "topics": [
+      "Models"
      ],
      "also": []
     },
@@ -706,229 +859,72 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-23",
-   "items": [
-    {
-     "headline": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-     "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-     "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
-     "published": "2026-12-23T18:12:10.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-     "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-     "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
-     "published": "2026-12-23T17:22:03.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "See the data behind our investigation of deaths at the border",
-     "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for…",
-     "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
-     "published": "2026-12-23T17:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-     "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the…",
-     "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-     "published": "2026-12-23T17:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-     "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-     "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2022/06/GettyImages-1186369127.jpeg?resize=1200,800",
-     "published": "2026-12-23T16:43:29.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-     "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-23T16:07:21.000Z",
-     "topics": [
-      "Research",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "US AI regulations, from principles to (a lack of) actions",
-     "summary": "Dr. Alondra Nelson talks about how the US might handle AI regulation.",
-     "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-     "published": "2026-12-23T16:01:07.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google Creative Lab open-sources eight skills that teach AI agents music theory and browser audio",
-     "summary": "Google Creative Lab has released GemJam, an open-source package on GitHub that gives AI agents eight music skills developers can mix and match, from music theory and notation to MIDI control. Developers can use them to build apps like a…",
-     "link": "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_music_tools.jpg",
-     "published": "2026-12-23T15:45:06.000Z",
-     "topics": [
-      "Voice AI",
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Claude is refusing to do a ton of math now",
-     "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-23T15:13:22.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Coding agents can pause their own work to rewrite the software that runs them",
-     "summary": "With Boxbox, Microsoft researchers gave an AI coding agent the ability to rework its own harness on the fly. In tests on real-world software projects, the agent produced faster code at a lower cost than most alternatives. But it still lacks…",
-     "link": "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/boxbox-ai-agent-harness-improvement-nano-banana-pro.jpg",
-     "published": "2026-12-23T15:06:09.000Z",
-     "topics": [
-      "Agents",
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Friend’s AI pendant is now $999 per month",
-     "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-23T14:03:21.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": [
-      {
-       "source": "TechCrunch",
-       "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-      }
-     ]
-    },
-    {
-     "headline": "Shanghai launches automatic monthly AI-token subsidies of up to 5,000 yuan for microbusinesses",
-     "summary": "Shanghai is subsidizing AI tokens for microbusinesses, offering up to 5,000 yuan a month through a central cloud platform. The credits kick in as companies use the tokens, with no application required. The city is also building a library of…",
-     "link": "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/07/china_flag_visual-2.png",
-     "published": "2026-12-23T12:10:16.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "summary": "A benchmark tests whether language-model agents can recursively revise their own harnesses and whether those improvements generalize to held-out tasks, revealing model-dependent and uneven transfer.",
-   "link": "https://huggingface.co/papers/2612.41450",
-   "upvotes": 194,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41450.png",
-   "published": "2026-12-25T00:00:00.000Z"
+   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+   "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between…",
+   "link": "https://huggingface.co/papers/2612.45408",
+   "upvotes": 58,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45408.png",
+   "published": "2026-12-29T00:00:00.000Z"
   },
   {
-   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-   "summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and…",
-   "link": "https://huggingface.co/papers/2612.41456",
-   "upvotes": 91,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41456.png",
-   "published": "2026-12-28T00:00:00.000Z"
+   "title": "When Agents Can Rewrite Model Weights",
+   "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously…",
+   "link": "https://huggingface.co/papers/2612.44245",
+   "upvotes": 47,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
+   "published": "2026-12-30T00:00:00.000Z"
   },
   {
-   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-   "summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal…",
-   "link": "https://huggingface.co/papers/2612.34357",
-   "upvotes": 56,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.34357.png",
-   "published": "2026-12-28T00:00:00.000Z"
+   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+   "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
+   "link": "https://huggingface.co/papers/2612.45409",
+   "upvotes": 45,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
+   "published": "2026-12-30T00:00:00.000Z"
   },
   {
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
-   "link": "https://huggingface.co/papers/2612.37610",
-   "upvotes": 30,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37610.png",
-   "published": "2026-12-28T00:00:00.000Z"
+   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
+   "summary": "HandCrafter reconstructs 3D hand motion from monocular hand-object interaction videos by generating complementary viewpoints with a geometry foundation model and video diffusion, then decoding MANO parameters from…",
+   "link": "https://huggingface.co/papers/2612.45443",
+   "upvotes": 29,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45443.png",
+   "published": "2026-12-30T00:00:00.000Z"
   },
   {
-   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-   "summary": "A declarative temporal policy language with precomputed checks and corrective feedback steers LLM agents toward policy-compliant task completion, improving accuracy on benchmarks.",
-   "link": "https://huggingface.co/papers/2612.39241",
-   "upvotes": 16,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39241.png",
-   "published": "2026-12-28T00:00:00.000Z"
+   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
+   "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined…",
+   "link": "https://huggingface.co/papers/2612.43788",
+   "upvotes": 24,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43788.png",
+   "published": "2026-12-30T00:00:00.000Z"
   },
   {
-   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-   "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across…",
-   "link": "https://huggingface.co/papers/2612.41334",
-   "upvotes": 15,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.41334.png",
-   "published": "2026-12-28T00:00:00.000Z"
+   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
+   "summary": "CodeWorld-Bench evaluates code-to-video generation by pairing intended shot recordings with editable reference programs, measuring task satisfaction and guide fidelity across coding agents and video generators.",
+   "link": "https://huggingface.co/papers/2612.45348",
+   "upvotes": 20,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45348.png",
+   "published": "2026-12-30T00:00:00.000Z"
   },
   {
-   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
-   "summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
-   "link": "https://huggingface.co/papers/2612.37545",
-   "upvotes": 14,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.37545.png",
-   "published": "2026-12-28T00:00:00.000Z"
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+   "summary": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion models.",
+   "link": "https://huggingface.co/papers/2612.45136",
+   "upvotes": 19,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45136.png",
+   "published": "2026-12-29T00:00:00.000Z"
   },
   {
-   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-   "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either…",
-   "link": "https://huggingface.co/papers/2612.27098",
-   "upvotes": 14,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.27098.png",
-   "published": "2026-12-28T00:00:00.000Z"
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "summary": "A screening method for generated robot videos filters out action-incompatible examples, improving manipulation success across visual shifts and embodiments.",
+   "link": "https://huggingface.co/papers/2612.43752",
+   "upvotes": 18,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43752.png",
+   "published": "2026-12-30T00:00:00.000Z"
   }
  ],
  "releases": [
