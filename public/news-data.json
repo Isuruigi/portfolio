@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:59:33.649Z",
+ "generated_at": "2026-12-31T07:04:25.051Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,8 +16,160 @@
  ],
  "days": [
   {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "headline": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+     "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared…",
+     "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking-150x150.png",
+     "published": "2026-12-30T22:40:23.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-30",
    "items": [
+    {
+     "headline": "Medical journal NEJM AI makes AI checks a standard part of peer review",
+     "summary": "Starting in 2027, NEJM AI will require just one outside review instead of two and make AI-assisted editorial checks a standard part of peer review. The change comes as the journal struggles to find enough reviewers to keep up with a surge…",
+     "link": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/stethoskop_medical.png",
+     "published": "2026-12-30T18:17:47.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+     "summary": "SpannerCG is an open-source code graph from Google Cloud that AI coding agents query over MCP instead of searching files. Google claims up to 50% fewer tokens, but outside tests are mixed. The post Google Cloud Open-Sources SpannerCG, a…",
+     "link": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2026-12-30T18:15:29.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+     "summary": "For more than a year, SpaceX secretly used Anthropic's models to train Grok, according to The New York Times. When Anthropic cut off access, SpaceX engineers turned to personal accounts and third-party providers. After Anthropic complained…",
+     "link": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png",
+     "published": "2026-12-30T17:35:15.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "When AI agents call, South Korea says it's OK to hang up",
+     "summary": "South Korea has issued emergency guidelines giving government employees discretion to hang up on AI agents. In less than two months, the number of people using one such app each week has grown roughly 50-fold to about 1.17 million. The…",
+     "link": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/south_korea_flag_logo.png",
+     "published": "2026-12-30T16:38:56.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "How to get the AI pop-ups in your Google Docs to go away",
+     "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+     "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/06/GettyImages-182884083.jpg?resize=1200,800",
+     "published": "2026-12-30T15:27:00.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is…",
+     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-30T14:28:47.000Z",
+     "topics": [
+      "Models",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+     "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-30T13:00:00.000Z",
+     "topics": [
+      "Infra & MLOps",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The year AI hacked it all",
+     "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-30T12:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+     "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+     "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b1c0a34053783f18a68be40/master/pass/Security_AIAgentsAreDestroyingPrivacyInWholeNewWays-ezgif.com-video-to-gif-converter.gif",
+     "published": "2026-12-30T11:00:00.000Z",
+     "topics": [
+      "Agents",
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "What Is an Agent Harness? How It Works, What It Costs and Where It Fails",
+     "summary": "An agent harness is the software around an AI model that lets it do work. It runs the loop, gives the model tools, checks each action and decides when to stop. This guide explains how one works, what it costs and where it fails. The post…",
+     "link": "https://www.marktechpost.com/2026/12/30/what-is-an-agent-harness/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-an-agent-harness-01-meaning-150x150.png",
+     "published": "2026-12-30T10:56:04.000Z",
+     "topics": [
+      "Agents"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing",
+     "summary": "Alibaba's Qwen team released Qwen-Image-3.5, a hosted image generation and editing model. It scores 1,481 on Arena's single image edit board, accepts 10 reference images, and charges $0.012 per 1K output. No weights are available. The post…",
+     "link": "https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/",
+     "source": "MarkTechPost",
+     "image": "https://www.youtube.com/embed/qyXYZVHlVHY",
+     "published": "2026-12-30T10:43:15.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
     {
      "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -25,67 +177,6 @@
      "source": "TechCrunch",
      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
      "published": "2026-12-30T00:02:26.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
-     "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-     "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/news-illustration-Getty.jpg?resize=1200,933",
-     "published": "2026-12-29T23:23:56.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-29T22:44:41.000Z",
-     "topics": [
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
-     "summary": "Telegram has moved TinyASR, its on-device speech recognition library, from GPL-3.0 to Apache 2.0. It covers 75 languages in 30 to 38 MiB packs, but Apple Speech still leads in English. The post Telegram Releases TinyASR, a 34 MB Speech…",
-     "link": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition/",
-     "source": "MarkTechPost",
-     "image": "",
-     "published": "2026-12-29T22:26:25.000Z",
-     "topics": [
-      "Voice AI"
-     ],
-     "also": []
-    },
-    {
-     "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
-     "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-     "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
-     "published": "2026-12-29T20:15:00.000Z",
-     "topics": [
-      "Robotics",
-      "Business"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
-     "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The…",
-     "link": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg",
-     "published": "2026-12-29T19:06:07.000Z",
      "topics": [
       "Industry"
      ],
@@ -249,18 +340,6 @@
    "date": "2026-12-28",
    "items": [
     {
-     "headline": "What Is MCP? How It Works, What It Costs and Where It Fails",
-     "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and…",
-     "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
-     "source": "MarkTechPost",
-     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/what-is-mcp-01-meaning-150x150.png",
-     "published": "2026-12-28T16:51:35.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
      "headline": "6 ways to stick to your 2027 resolutions with Search",
      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
      "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -391,6 +470,18 @@
      "published": "2026-12-28T09:55:58.000Z",
      "topics": [
       "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+     "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+     "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024",
+     "published": "2026-12-27T22:15:00.000Z",
+     "topics": [
+      "Infra & MLOps"
      ],
      "also": []
     }
@@ -705,226 +796,72 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-24",
-   "items": [
-    {
-     "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-24T18:00:00.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Why tech made us feel insane this year",
-     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-     "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/12/dumpster-fire-1480869940.jpg?resize=1200,788",
-     "published": "2026-12-24T16:01:28.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
-     "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and…",
-     "link": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_code_dog.png",
-     "published": "2026-12-24T15:01:33.000Z",
-     "topics": [
-      "Agents",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-     "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-     "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
-     "published": "2026-12-24T15:00:00.000Z",
-     "topics": [
-      "Models",
-      "Agents"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
-     "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft…",
-     "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
-     "source": "MarkTechPost",
-     "image": "",
-     "published": "2026-12-24T13:59:18.000Z",
-     "topics": [
-      "Agents",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-     "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_4_Meta.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-24T13:08:03.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The night sky is not your server farm",
-     "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in…",
-     "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-24T12:00:00.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Gemini Helium for cyber is Google's latest AI model for cyber defense",
-     "summary": "Google's new AI model for cyber defense, Gemini Helium for cyber, is designed to coordinate multiple subagents in parallel. Google says it patched security vulnerabilities nearly as well as the larger Neon model on CWE-Bench v2 at half the…",
-     "link": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png",
-     "published": "2026-12-24T11:46:27.000Z",
-     "topics": [
-      "Models",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-     "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field…",
-     "link": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/02/anthropic_logos-4.png",
-     "published": "2026-12-24T11:23:16.000Z",
-     "topics": [
-      "Models",
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-     "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-     "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b1c097eed50f32035b2bcaa/master/pass/12082026_The-Year-We-Stopped-Caring-About-Psyops.jpg",
-     "published": "2026-12-24T11:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
-     "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
-     "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b230a3c26d1998d714c75e2/master/pass/Religious%20AI%20final.jpg",
-     "published": "2026-12-24T11:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "AI is giving people an extreme case of future shock",
-     "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away…",
-     "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-     "source": "MIT Technology Review",
-     "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
-     "published": "2026-12-24T10:00:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-   "summary": "Real-time interactive world modeling requires reasoning about how the world evolves and rendering these changes with rich audiovisual detail while maintaining consistency across interactions. Bridging this gap between…",
-   "link": "https://huggingface.co/papers/2612.45408",
-   "upvotes": 58,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45408.png",
-   "published": "2026-12-29T00:00:00.000Z"
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
+   "link": "https://huggingface.co/papers/2612.47164",
+   "upvotes": 39,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47164.png",
+   "published": "2026-12-31T00:00:00.000Z"
   },
   {
-   "title": "When Agents Can Rewrite Model Weights",
-   "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously…",
-   "link": "https://huggingface.co/papers/2612.44245",
-   "upvotes": 47,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44245.png",
+   "title": "Omni Agents' Last Exam",
+   "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains…",
+   "link": "https://huggingface.co/papers/2612.48994",
+   "upvotes": 36,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
+   "published": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "title": "Learning the dynamics of clinical trajectories during hospitalization",
+   "summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling…",
+   "link": "https://huggingface.co/papers/2612.47620",
+   "upvotes": 32,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47620.png",
+   "published": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal…",
+   "link": "https://huggingface.co/papers/2612.47191",
+   "upvotes": 31,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47191.png",
+   "published": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "summary": "DesignX is a recommendation-based visual design agent that enables professional design creation and decomposes raster images into editable raster, vector, and text elements using a vision-language model, an RGBA…",
+   "link": "https://huggingface.co/papers/2612.43775",
+   "upvotes": 28,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43775.png",
    "published": "2026-12-30T00:00:00.000Z"
   },
   {
-   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-   "summary": "A family of interactive video generation models, starting with YiMu v1, enables real-time audiovisual avatar generation with synchronized speech and video controlled by text instructions.",
-   "link": "https://huggingface.co/papers/2612.45409",
-   "upvotes": 45,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45409.png",
-   "published": "2026-12-30T00:00:00.000Z"
+   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+   "summary": "A scalable framework synthesizes audio-visual full-duplex dialogue from real-world videos, and a benchmark with fine-tuned MiniCPM-o 4.5 shows improved visually grounded intent tracking and self-revision.",
+   "link": "https://huggingface.co/papers/2612.46430",
+   "upvotes": 22,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46430.png",
+   "published": "2026-12-31T00:00:00.000Z"
   },
   {
-   "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-   "summary": "HandCrafter reconstructs 3D hand motion from monocular hand-object interaction videos by generating complementary viewpoints with a geometry foundation model and video diffusion, then decoding MANO parameters from…",
-   "link": "https://huggingface.co/papers/2612.45443",
-   "upvotes": 29,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45443.png",
-   "published": "2026-12-30T00:00:00.000Z"
-  },
-  {
-   "title": "Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement",
-   "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined…",
-   "link": "https://huggingface.co/papers/2612.43788",
-   "upvotes": 24,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43788.png",
-   "published": "2026-12-30T00:00:00.000Z"
-  },
-  {
-   "title": "CodeWorld-Bench: Evaluating Code-to-Video Pipelines from Scene Construction to Video Synthesis",
-   "summary": "CodeWorld-Bench evaluates code-to-video generation by pairing intended shot recordings with editable reference programs, measuring task satisfaction and guide fidelity across coding agents and video generators.",
-   "link": "https://huggingface.co/papers/2612.45348",
+   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+   "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark…",
+   "link": "https://huggingface.co/papers/2612.45391",
    "upvotes": 20,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45348.png",
-   "published": "2026-12-30T00:00:00.000Z"
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45391.png",
+   "published": "2026-12-31T00:00:00.000Z"
   },
   {
-   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
-   "summary": "Code2Pref uses executable visual code constraints to construct multimodal preference data, improving reward model evaluation and reinforcement learning for text-to-image diffusion models.",
-   "link": "https://huggingface.co/papers/2612.45136",
-   "upvotes": 19,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45136.png",
-   "published": "2026-12-29T00:00:00.000Z"
-  },
-  {
-   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-   "summary": "A screening method for generated robot videos filters out action-incompatible examples, improving manipulation success across visual shifts and embodiments.",
-   "link": "https://huggingface.co/papers/2612.43752",
-   "upvotes": 18,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43752.png",
-   "published": "2026-12-30T00:00:00.000Z"
+   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+   "summary": "A generative line-art inbetweening framework predicts endpoint-constrained sparse point trajectories and uses motion sparse attention to preserve stroke continuity while reducing computation.",
+   "link": "https://huggingface.co/papers/2612.47616",
+   "upvotes": 13,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47616.png",
+   "published": "2026-12-31T00:00:00.000Z"
   }
  ],
  "releases": [
