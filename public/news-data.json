@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:04:25.051Z",
+ "generated_at": "2027-01-01T07:27:58.604Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,17 +16,147 @@
  ],
  "days": [
   {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "headline": "AI is coming up with math that even experts find strange",
+     "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+     "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+     "published": "2026-12-31T19:27:58.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+     "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2019/12/GettyImages-95927766-1.jpg?resize=1200,797",
+     "published": "2026-12-31T18:30:00.000Z",
+     "topics": [
+      "Business"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
    "date": "2026-12-31",
    "items": [
     {
-     "headline": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
-     "summary": "We ranked 15 agent harnesses on cost per solved task, permissions, model choice, license and prompt size. With the same model, one harness can cost 4 times more than another. Codex CLI comes 1st. The post 15 Best Agent Harnesses Compared…",
-     "link": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
+     "headline": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+     "summary": "Carnegie Mellon researchers introduce Latent Space Programming, a training-free method where an LLM edits a frozen generative model's latents. The authors report MiniMax-H3 rising from 39.8% to 64.9% on Physics-IQ Verified. The post CMU’s…",
+     "link": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
      "source": "MarkTechPost",
-     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/best-agent-harnesses-01-ranking-150x150.png",
-     "published": "2026-12-30T22:40:23.000Z",
+     "image": "https://www.youtube.com/embed/Kzend4JQKIk",
+     "published": "2026-12-31T17:58:14.000Z",
      "topics": [
-      "Agents"
+      "Models",
+      "Research"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+     "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar…",
+     "link": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png",
+     "published": "2026-12-31T13:59:56.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Claude made a biology problem more complicated than it needed to be, critics say",
+     "summary": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build…",
+     "link": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_critics_conjectures.png",
+     "published": "2026-12-31T13:31:12.000Z",
+     "topics": [
+      "Models",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+     "summary": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article…",
+     "link": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/12/pangram_logo.png",
+     "published": "2026-12-31T12:33:29.000Z",
+     "topics": [
+      "Models",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "2026’s biggest power play",
+     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet…",
+     "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2026-12-31T12:00:00.000Z",
+     "topics": [
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+     "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+     "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b258d3e940b33d1b4b60a7e/master/pass/2026-News-Quiz-Business%202%20(0-00-07-13).jpg",
+     "published": "2026-12-31T11:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "AI in 2027: What to Expect, and How We Got Here From 2020",
+     "summary": "In 2027, expect AI agents that work for longer, cost less for the same quality and need more checking. This guide shows how AI evolved from 2020 to 2026. It covers what OpenAI, Google, Anthropic, Kimi, DeepSeek and others did, and which…",
+     "link": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+     "source": "MarkTechPost",
+     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/ai-in-2027-v2-01-timeline-150x150.png",
+     "published": "2026-12-31T10:33:17.000Z",
+     "topics": [
+      "Agents",
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+     "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+     "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/6b1abfd1a3350a7aaacbc3d7/master/pass/GettyImages-1405875628.jpg",
+     "published": "2026-12-31T10:30:00.000Z",
+     "topics": [
+      "Voice AI"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Alibaba Qwen Releases Qwen-Audio-4 Live, ASR and TTS Voice Models",
+     "summary": "Alibaba Qwen has released Qwen-Audio-4, a series of 3 hosted speech models. Live handles full-duplex conversation at $0.039 per active minute, ASR covers 153 languages, and TTS covers 138 languages with separate voice and style control. The…",
+     "link": "https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/",
+     "source": "MarkTechPost",
+     "image": "https://www.youtube.com/embed/dldqwevCLcc",
+     "published": "2026-12-31T08:32:43.000Z",
+     "topics": [
+      "Voice AI",
+      "Models"
      ],
      "also": []
     }
@@ -730,72 +860,6 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-25",
-   "items": [
-    {
-     "headline": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-     "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without…",
-     "link": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
-     "published": "2026-12-25T14:43:05.000Z",
-     "topics": [
-      "Policy & safety"
-     ],
-     "also": []
-    },
-    {
-     "headline": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-     "summary": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers…",
-     "link": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
-     "published": "2026-12-25T14:32:20.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Jensen Huang and the dark side of the founder myth",
-     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to…",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "published": "2026-12-25T12:00:00.000Z",
-     "topics": [
-      "Infra & MLOps"
-     ],
-     "also": []
-    },
-    {
-     "headline": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-     "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks…",
-     "link": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
-     "published": "2026-12-25T10:15:53.000Z",
-     "topics": [
-      "Agents",
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-     "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
-     "published": "2026-12-24T22:32:42.000Z",
-     "topics": [
-      "Agents"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
@@ -803,68 +867,76 @@
    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
    "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
    "link": "https://huggingface.co/papers/2612.47164",
-   "upvotes": 39,
+   "upvotes": 108,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47164.png",
    "published": "2026-12-31T00:00:00.000Z"
   },
   {
-   "title": "Omni Agents' Last Exam",
-   "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains…",
-   "link": "https://huggingface.co/papers/2612.48994",
-   "upvotes": 36,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48994.png",
+   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action…",
+   "link": "https://huggingface.co/papers/2612.48821",
+   "upvotes": 51,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48821.png",
    "published": "2026-12-31T00:00:00.000Z"
   },
   {
-   "title": "Learning the dynamics of clinical trajectories during hospitalization",
-   "summary": "LYNIC is a medical world model pretrained on large-scale inpatient clinical event data that learns unified patient representations via self-supervised prediction of next-event timing and embeddings, enabling…",
-   "link": "https://huggingface.co/papers/2612.47620",
-   "upvotes": 32,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47620.png",
+   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly…",
+   "link": "https://huggingface.co/papers/2612.48633",
+   "upvotes": 45,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48633.png",
    "published": "2026-12-31T00:00:00.000Z"
   },
   {
-   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-   "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal…",
-   "link": "https://huggingface.co/papers/2612.47191",
-   "upvotes": 31,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47191.png",
+   "title": "R-DiT: Recursive Diffusion Transformers",
+   "summary": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and…",
+   "link": "https://huggingface.co/papers/2612.48479",
+   "upvotes": 25,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48479.png",
    "published": "2026-12-31T00:00:00.000Z"
   },
   {
-   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-   "summary": "DesignX is a recommendation-based visual design agent that enables professional design creation and decomposes raster images into editable raster, vector, and text elements using a vision-language model, an RGBA…",
-   "link": "https://huggingface.co/papers/2612.43775",
-   "upvotes": 28,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.43775.png",
-   "published": "2026-12-30T00:00:00.000Z"
-  },
-  {
-   "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
-   "summary": "A scalable framework synthesizes audio-visual full-duplex dialogue from real-world videos, and a benchmark with fine-tuned MiniCPM-o 4.5 shows improved visually grounded intent tracking and self-revision.",
-   "link": "https://huggingface.co/papers/2612.46430",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "summary": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen…",
+   "link": "https://huggingface.co/papers/2612.51192",
    "upvotes": 22,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.46430.png",
-   "published": "2026-12-31T00:00:00.000Z"
-  },
-  {
-   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-   "summary": "Reelvolve is a recursively self-evolving code-video agent framework that uses controlled experiments and hierarchical program evolution to improve spatiotemporal control and video quality, with a new benchmark…",
-   "link": "https://huggingface.co/papers/2612.45391",
-   "upvotes": 20,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.45391.png",
-   "published": "2026-12-31T00:00:00.000Z"
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51192.png",
+   "published": "2027-01-01T00:00:00.000Z"
   },
   {
    "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
    "summary": "A generative line-art inbetweening framework predicts endpoint-constrained sparse point trajectories and uses motion sparse attention to preserve stroke continuity while reducing computation.",
    "link": "https://huggingface.co/papers/2612.47616",
-   "upvotes": 13,
+   "upvotes": 19,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47616.png",
    "published": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but…",
+   "link": "https://huggingface.co/papers/2612.48731",
+   "upvotes": 14,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48731.png",
+   "published": "2026-12-31T00:00:00.000Z"
+  },
+  {
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+   "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of…",
+   "link": "https://huggingface.co/papers/2612.44359",
+   "upvotes": 11,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44359.png",
+   "published": "2027-01-01T00:00:00.000Z"
   }
  ],
  "releases": [
+  {
+   "repo": "livekit/agents",
+   "tag": "livekit-agents@1.9.8",
+   "name": "livekit-agents@1.9.8",
+   "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.8",
+   "published": "2026-12-31T19:42:52Z",
+   "prerelease": false
+  },
   {
    "repo": "langchain-ai/langgraph",
    "tag": "checkpointpostgres==3.3.1",
@@ -906,27 +978,11 @@
    "prerelease": false
   },
   {
-   "repo": "livekit/agents",
-   "tag": "livekit-agents@1.9.7",
-   "name": "livekit-agents@1.9.7",
-   "link": "https://github.com/livekit/agents/releases/tag/livekit-agents%401.9.7",
-   "published": "2026-12-22T21:06:19Z",
-   "prerelease": false
-  },
-  {
    "repo": "modelcontextprotocol/python-sdk",
    "tag": "v2.4.1",
    "name": "v2.4.1 - Bounded JSON decoding, elicitation lists, and Rich logging",
    "link": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
    "published": "2026-12-21T13:12:47Z",
-   "prerelease": false
-  },
-  {
-   "repo": "pipecat-ai/pipecat",
-   "tag": "v1.19.0",
-   "name": "v1.19.0",
-   "link": "https://github.com/pipecat-ai/pipecat/releases/tag/v1.19.0",
-   "published": "2026-12-18T04:07:17Z",
    "prerelease": false
   }
  ]
