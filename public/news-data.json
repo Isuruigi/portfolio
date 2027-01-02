@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:27:58.604Z",
+ "generated_at": "2027-01-02T06:56:32.749Z",
  "time_zone": "Asia/Colombo",
  "sources": [
   "The Decoder",
@@ -16,8 +16,134 @@
  ],
  "days": [
   {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually…",
+     "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2027-01-01T21:08:31.000Z",
+     "topics": [
+      "Voice AI"
+     ],
+     "also": []
+    }
+   ]
+  },
+  {
    "date": "2027-01-01",
    "items": [
+    {
+     "headline": "How to regain control of your feed if you’re sticking with social media",
+     "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+     "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+     "source": "TechCrunch",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/06/social-media-icons.jpg?resize=1200,798",
+     "published": "2027-01-01T18:00:00.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+     "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft's research shows how a single…",
+     "link": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png",
+     "published": "2027-01-01T17:12:50.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we…",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2027-01-01T16:56:47.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+     "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX's platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI…",
+     "link": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png",
+     "published": "2027-01-01T16:01:51.000Z",
+     "topics": [
+      "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+     "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article…",
+     "link": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+     "source": "The Decoder",
+     "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png",
+     "published": "2027-01-01T14:58:32.000Z",
+     "topics": [
+      "Models",
+      "Business"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+     "summary": "Sabi has detailed Nimbus-1, a non-contact EEG chip that reads brain signals through hair without gel. Its 0.5 pF input capacitance is 40x lower than TI's ADS1299, but the company has not published human recordings. The post Sabi Unveils…",
+     "link": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+     "source": "MarkTechPost",
+     "image": "",
+     "published": "2027-01-01T13:30:39.000Z",
+     "topics": [
+      "Infra & MLOps"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Meet the new tech laws of 2027",
+     "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds…",
+     "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "published": "2027-01-01T13:00:00.000Z",
+     "topics": [
+      "Policy & safety"
+     ],
+     "also": []
+    },
+    {
+     "headline": "What Is a Distillation Attack? How It Works and Defenses",
+     "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns…",
+     "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+     "source": "MarkTechPost",
+     "image": "https://www.youtube.com/embed/CKKCh9E50KM",
+     "published": "2027-01-01T12:28:34.000Z",
+     "topics": [
+      "Industry"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+     "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+     "link": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+     "published": "2027-01-01T12:00:59.000Z",
+     "topics": [
+      "Robotics"
+     ],
+     "also": []
+    },
     {
      "headline": "AI is coming up with math that even experts find strange",
      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
@@ -157,6 +283,18 @@
      "topics": [
       "Voice AI",
       "Models"
+     ],
+     "also": []
+    },
+    {
+     "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+     "summary": "",
+     "link": "https://huggingface.co/blog/agentic-resource-discovery",
+     "source": "Hugging Face",
+     "image": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+     "published": "2026-12-31T00:00:00.000Z",
+     "topics": [
+      "Agents"
      ],
      "also": []
     }
@@ -756,175 +894,71 @@
      "also": []
     }
    ]
-  },
-  {
-   "date": "2026-12-26",
-   "items": [
-    {
-     "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
-     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-     "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
-     "published": "2026-12-26T18:25:12.000Z",
-     "topics": [
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-     "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from…",
-     "link": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/red_cross.png",
-     "published": "2026-12-26T13:36:24.000Z",
-     "topics": [
-      "Research",
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-     "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields…",
-     "link": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_fake_citations.jpg",
-     "published": "2026-12-26T11:32:50.000Z",
-     "topics": [
-      "Models",
-      "Research"
-     ],
-     "also": []
-    },
-    {
-     "headline": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-     "summary": "A field guide to 20 AI technologies that defined 2026, from decision models to RL environments. Each section covers how it works, the best models and tools, and where it breaks. The post From Decision Models to World Models: Top 20 AI…",
-     "link": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
-     "source": "MarkTechPost",
-     "image": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-992818-scaled.png",
-     "published": "2026-12-26T11:16:24.000Z",
-     "topics": [
-      "Robotics"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-     "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-     "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b21cb93aba24828fc30b415/master/pass/GettyImages-2248947426.jpg",
-     "published": "2026-12-26T10:30:00.000Z",
-     "topics": [
-      "Models"
-     ],
-     "also": []
-    },
-    {
-     "headline": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
-     "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's…",
-     "link": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-     "source": "The Decoder",
-     "image": "https://the-decoder.com/wp-content/uploads/2026/12/happyshrimp-20-01-voice-imitation.jpg",
-     "published": "2026-12-26T10:19:36.000Z",
-     "topics": [
-      "Voice AI"
-     ],
-     "also": []
-    },
-    {
-     "headline": "You’ll Need to Update Your Phone More Often Now",
-     "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
-     "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b29b8dfd03fc3700ee14cf8/master/pass/Annoying-Reason-Keep-Updating-Phone-Security.jpg",
-     "published": "2026-12-26T10:00:00.000Z",
-     "topics": [
-      "Industry"
-     ],
-     "also": []
-    },
-    {
-     "headline": "2026 was the year AI pace-quitting became a thing",
-     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-     "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-     "source": "TechCrunch",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-     "published": "2026-12-25T23:25:29.000Z",
-     "topics": [
-      "Research",
-      "Policy & safety"
-     ],
-     "also": []
-    }
-   ]
   }
  ],
  "papers": [
   {
-   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-   "summary": "A compact 9B vision-language model trained in simulation achieves high robot-control success by remembering, reasoning, and acting via Adaptive Keypose while using far less training compute than PEAR.",
-   "link": "https://huggingface.co/papers/2612.47164",
-   "upvotes": 108,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47164.png",
-   "published": "2026-12-31T00:00:00.000Z"
-  },
-  {
-   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-   "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action…",
-   "link": "https://huggingface.co/papers/2612.48821",
-   "upvotes": 51,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48821.png",
-   "published": "2026-12-31T00:00:00.000Z"
-  },
-  {
-   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-   "summary": "We present Youtu-VL-GUI, an open GUI-only computer-use agent that uses a compact model and controls macOS, Windows, and Ubuntu through screenshots, a mouse, and a keyboard alone. Large language models are increasingly…",
-   "link": "https://huggingface.co/papers/2612.48633",
-   "upvotes": 45,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48633.png",
-   "published": "2026-12-31T00:00:00.000Z"
-  },
-  {
-   "title": "R-DiT: Recursive Diffusion Transformers",
-   "summary": "Recursive Diffusion Transformer adds recursion depth as a compute-scaling axis through shared Transformer blocks and time-adaptive recursion, improving quality-compute-parameter trade-offs across image, language, and…",
-   "link": "https://huggingface.co/papers/2612.48479",
-   "upvotes": 25,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48479.png",
-   "published": "2026-12-31T00:00:00.000Z"
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better…",
+   "link": "https://huggingface.co/papers/2612.39189",
+   "upvotes": 46,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.39189.png",
+   "published": "2027-01-01T00:00:00.000Z"
   },
   {
    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
    "summary": "A test-time self-improvement framework uses video generation and understanding from world-action models to imagine and select successful future videos for finetuning, improving robotic action generalization to unseen…",
    "link": "https://huggingface.co/papers/2612.51192",
-   "upvotes": 22,
+   "upvotes": 37,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51192.png",
    "published": "2027-01-01T00:00:00.000Z"
   },
   {
-   "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
-   "summary": "A generative line-art inbetweening framework predicts endpoint-constrained sparse point trajectories and uses motion sparse attention to preserve stroke continuity while reducing computation.",
-   "link": "https://huggingface.co/papers/2612.47616",
-   "upvotes": 19,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47616.png",
-   "published": "2026-12-31T00:00:00.000Z"
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "summary": "A framework improves open-weight vision-language models' indoor scene reconstruction by using a dedicated 3D object model for posed meshes and a coding agent for the remaining scene elements, yielding better rendering…",
+   "link": "https://huggingface.co/papers/2612.48539",
+   "upvotes": 32,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48539.png",
+   "published": "2027-01-01T00:00:00.000Z"
   },
   {
-   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-   "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but…",
-   "link": "https://huggingface.co/papers/2612.48731",
-   "upvotes": 14,
-   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.48731.png",
-   "published": "2026-12-31T00:00:00.000Z"
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor…",
+   "link": "https://huggingface.co/papers/2612.49973",
+   "upvotes": 28,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49973.png",
+   "published": "2027-01-01T00:00:00.000Z"
   },
   {
    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
    "summary": "A new execution-based benchmark evaluates whether large language models can reconstruct complete live applications from scratch via black-box interaction, revealing that current frontier models fall short of…",
    "link": "https://huggingface.co/papers/2612.44359",
-   "upvotes": 11,
+   "upvotes": 23,
    "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.44359.png",
+   "published": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "summary": "RoboITT improves vision-language-action policies by replaying failed trials with proactive and reactive takeovers, training on masked action and defect segments to increase success in simulated and physical tasks.",
+   "link": "https://huggingface.co/papers/2612.51119",
+   "upvotes": 22,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.51119.png",
+   "published": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+   "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a…",
+   "link": "https://huggingface.co/papers/2612.47935",
+   "upvotes": 13,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.47935.png",
+   "published": "2027-01-01T00:00:00.000Z"
+  },
+  {
+   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+   "summary": "A historical regularization method that randomly resamples masks per denoising step and applies unbiased dropout to historical values improves long-horizon autoregressive video generation by making models robust to…",
+   "link": "https://huggingface.co/papers/2612.49296",
+   "upvotes": 9,
+   "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.49296.png",
    "published": "2027-01-01T00:00:00.000Z"
   }
  ],
